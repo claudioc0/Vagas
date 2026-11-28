@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/11/2026 às 15:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1785 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 28/11/2026 às 15:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1786 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,8 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | Freelancer.com | Java Spring Boot & React Developer (Residing in India only) | INR 9500–10000 (fixo) · 24 propostas | 28/11 15:38 | [Ver projeto](https://www.freelancer.com/projects/java-spring/Java-Spring-Boot-React-Developer-40840271) |
 | 60% | Freelancer.com | Claude AI YouTube Production Specialist | USD 15–25 (por hora) · 30 propostas | 28/11 14:32 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/Claude-YouTube-Production-Specialist) |
-| 85% | Freelancer.com | Cybersecurity Experts for AI Training Data Review - US Remote Contract | USD 50 (por hora) · 3 propostas | 28/11 14:27 | [Ver projeto](https://www.freelancer.com/projects/python/Cybersecurity-Experts-for-Training-Data) |
+| 85% | Freelancer.com | Cybersecurity Experts for AI Training Data Review - US Remote Contract | USD 50 (por hora) · 4 propostas | 28/11 14:27 | [Ver projeto](https://www.freelancer.com/projects/python/Cybersecurity-Experts-for-Training-Data) |
 | 60% | Freelancer.com | Construction Management Reports Package | USD 30–250 (fixo) · 18 propostas | 28/11 14:16 | [Ver projeto](https://www.freelancer.com/projects/construction-engineering/Construction-Management-Reports-Package) |
 | 60% | Freelancer.com | Python API for CRM-Email Sync | USD 50 (por hora) · 30 propostas | 28/11 14:03 | [Ver projeto](https://www.freelancer.com/projects/flask/Python-API-for-CRM-Email) |
 | 55% | Workana | Site para marca de residências de alto padrão (Rio de Janeiro e Atenas) | USD 1.000 - 3.000 · 27 propostas | 28/11 13:39 | [Ver projeto](https://www.workana.com/job/site-para-marca-de-residencias-de-alto-padrao-rio-de-janeiro-e-atenas) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | Project: Mineral Property Valuation | USD 250–750 (fixo) · 30 propostas | 27/11 18:55 | [Ver projeto](https://www.freelancer.com/projects/financial-analysis/Project-Mineral-Property-Valuation) |
 | 55% | Freelancer.com | Comprehensive Mining Valuation Report | USD 30–250 (fixo) · 26 propostas | 27/11 18:49 | [Ver projeto](https://www.freelancer.com/projects/financial-analysis/Comprehensive-Mining-Valuation-Report) |
 | 80% | Workana | Desenvolvimento de Respostas Automáticas para Whatsapp | USD 100 - 250 · 10 propostas | 27/11 18:16 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-respostas-automaticas-para-whatsapp-1) |
-| 70% | Freelancer.com | Rust Backend Architect for AI Training | USD 50 (por hora) · 7 propostas | 27/11 17:14 | [Ver projeto](https://www.freelancer.com/projects/rust/Rust-Backend-Architect-for-Training) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
