@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/11/2026 às 14:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1784 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 28/11/2026 às 15:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1785 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | Claude AI YouTube Production Specialist | USD 15–25 (por hora) · 27 propostas | 28/11 14:32 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/Claude-YouTube-Production-Specialist) |
+| 60% | Freelancer.com | Claude AI YouTube Production Specialist | USD 15–25 (por hora) · 30 propostas | 28/11 14:32 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/Claude-YouTube-Production-Specialist) |
 | 85% | Freelancer.com | Cybersecurity Experts for AI Training Data Review - US Remote Contract | USD 50 (por hora) · 3 propostas | 28/11 14:27 | [Ver projeto](https://www.freelancer.com/projects/python/Cybersecurity-Experts-for-Training-Data) |
 | 60% | Freelancer.com | Construction Management Reports Package | USD 30–250 (fixo) · 16 propostas | 28/11 14:16 | [Ver projeto](https://www.freelancer.com/projects/construction-engineering/Construction-Management-Reports-Package) |
 | 60% | Freelancer.com | Python API for CRM-Email Sync | USD 50 (por hora) · 30 propostas | 28/11 14:03 | [Ver projeto](https://www.freelancer.com/projects/flask/Python-API-for-CRM-Email) |
