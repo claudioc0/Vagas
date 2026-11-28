@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/11/2026 às 18:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1802 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 28/11/2026 às 18:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1805 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,14 +68,16 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Freelancer.com | Instagram Growth for Dubai Page | INR 12000–18000 (fixo) · 10 propostas | 28/11 17:48 | [Ver projeto](https://www.freelancer.com/projects/instagram-marketing/Instagram-Growth-for-Dubai-Page) |
+| 65% | Freelancer.com | PLC Programming for iAi Robo Cylinders | USD 15–25 (por hora) · 1 propostas | 28/11 18:12 | [Ver projeto](https://www.freelancer.com/projects/automation/PLC-Programming-for-iAi-Robo) |
+| 100% | Workana | Desenvolvimento de Plataforma de Comunidade e Gestão Acadêmica com Ia | USD 250 - 500 · 14 propostas | 28/11 17:57 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-comunidade-e-gestao-academica-com-ia) |
+| 60% | Freelancer.com | Instagram Growth for Dubai Page | INR 12000–18000 (fixo) · 13 propostas | 28/11 17:48 | [Ver projeto](https://www.freelancer.com/projects/instagram-marketing/Instagram-Growth-for-Dubai-Page) |
 | 80% | Freelancer.com | Integração da Api de Ia do Tokenroute.app ao sistema de verificação de carga | USD 250–750 (fixo) · 9 propostas | 28/11 17:44 | [Ver projeto](https://www.freelancer.com/projects/api-integration/Integra-Api-Tokenroute-app-sistema) |
 | 65% | Freelancer.com | eBay Loose Diamond Photos | USD 30–250 (fixo) · 18 propostas | 28/11 17:28 | [Ver projeto](https://www.freelancer.com/projects/photography/eBay-Loose-Diamond-Photos) |
 | 55% | Freelancer.com | Android RPA Task Automation | INR 75000–150000 (fixo) · 29 propostas | 28/11 16:39 | [Ver projeto](https://www.freelancer.com/projects/rpa-development/Android-RPA-Task-Automation) |
 | 55% | Workana | Desenvolvedor para Manutenção e Evolução Contínua de Aplicativo Existente | Más de USD 45 / hora (por hora) · 26 propostas | 28/11 15:46 | [Ver projeto](https://www.workana.com/job/desenvolvedor-para-manutencao-e-evolucao-continua-de-aplicativo-existente) |
 | 65% | Freelancer.com | Java Spring Boot & React Developer (Residing in India only) | INR 9500–10000 (fixo) · 24 propostas | 28/11 15:38 | [Ver projeto](https://www.freelancer.com/projects/java-spring/Java-Spring-Boot-React-Developer-40840271) |
 | 60% | Freelancer.com | Claude AI YouTube Production Specialist | USD 15–25 (por hora) · 30 propostas | 28/11 14:32 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/Claude-YouTube-Production-Specialist) |
-| 85% | Freelancer.com | Cybersecurity Experts for AI Training Data Review - US Remote Contract | USD 50 (por hora) · 6 propostas | 28/11 14:27 | [Ver projeto](https://www.freelancer.com/projects/python/Cybersecurity-Experts-for-Training-Data) |
+| 85% | Freelancer.com | Cybersecurity Experts for AI Training Data Review - US Remote Contract | USD 50 (por hora) · 7 propostas | 28/11 14:27 | [Ver projeto](https://www.freelancer.com/projects/python/Cybersecurity-Experts-for-Training-Data) |
 | 60% | Freelancer.com | Construction Management Reports Package | USD 30–250 (fixo) · 19 propostas | 28/11 14:16 | [Ver projeto](https://www.freelancer.com/projects/construction-engineering/Construction-Management-Reports-Package) |
 | 60% | Freelancer.com | Python API for CRM-Email Sync | USD 50 (por hora) · 30 propostas | 28/11 14:03 | [Ver projeto](https://www.freelancer.com/projects/flask/Python-API-for-CRM-Email) |
 | 55% | Workana | Site para marca de residências de alto padrão (Rio de Janeiro e Atenas) | USD 1.000 - 3.000 · 27 propostas | 28/11 13:39 | [Ver projeto](https://www.workana.com/job/site-para-marca-de-residencias-de-alto-padrao-rio-de-janeiro-e-atenas) |
@@ -96,8 +98,6 @@
 | 70% | Freelancer.com | Choose Ideal Claude.ai Plan | USD 15–25 (por hora) · 28 propostas | 28/11 05:22 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Choose-Ideal-Claude-Plan) |
 | 65% | Freelancer.com | Desktop Thermometer App Field Trial(only from Uk) | USD 15–25 (por hora) · 6 propostas | 28/11 03:32 | [Ver projeto](https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial) |
 | 70% | 99Freelas | Automação completa com IA no WhatsApp (n8n), relatórios e monitoramento | Orçamento não informado · 30 propostas | 27/11 23:56 | [Ver projeto](https://www.99freelas.com.br/project/automacao-completa-com-ia-no-whatsapp-n8n-relatorios-e-monitoramento-801613) |
-| 55% | Workana | Desenvolvimento de Aplicativo de Empregos e Busca de Profissionais | USD 250 - 500 · 29 propostas | 27/11 22:16 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-empregos-e-busca-de-profissionais) |
-| 100% | Workana | Desenvolvimento de Robô de Automação Inteligente para Afiliados Shopee com Ia e Integrações | USD 100 - 250 · 18 propostas | 27/11 21:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-de-automacao-inteligente-para-afiliados-shopee-com-ia-e-integracoes) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
