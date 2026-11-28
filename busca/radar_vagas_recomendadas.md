@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/11/2026 às 21:43 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1826 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 28/11/2026 às 21:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1827 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 55% | Freelancer.com | Local Service Booking App Development - 28/11/2026 16:31 EST | USD 50 (por hora) · 22 propostas | 28/11 21:44 | [Ver projeto](https://www.freelancer.com/projects/android/Local-Service-Booking-App-Development-40840608) |
 | 65% | Freelancer.com | US Macro Forecasting Analyst Needed | USD 50–100 (por hora) · 1 propostas | 28/11 20:48 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Macro-Forecasting-Analyst-Needed) |
 | 60% | Freelancer.com | Full-Stack Energy Planner App Development | EUR 100–300 (fixo) · 25 propostas | 28/11 20:44 | [Ver projeto](https://www.freelancer.com/projects/fastapi/Full-Stack-Energy-Planner-App) |
 | 65% | Freelancer.com | Marketplace Shopping & Delivery App | INR 12500–37500 (fixo) · 30 propostas | 28/11 20:42 | [Ver projeto](https://www.freelancer.com/projects/flutter/Marketplace-Shopping-Delivery-App) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | Accurate PDF Tables to Excel | INR 12500–37500 (fixo) · 30 propostas | 28/11 09:34 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Accurate-PDF-Tables-Excel) |
 | 60% | 99Freelas | Apenas instalar o app e integrar IA+Wattssapp+APP+site+instagran | Orçamento não informado · 30 propostas | 28/11 09:10 | [Ver projeto](https://www.99freelas.com.br/project/apenas-instalar-o-app-e-integrar-ia-wattssapp-app-site-instagran-801650) |
 | 85% | Freelancer.com | Enhance Multilingual AI Assistant Platform | INR 12500–37500 (fixo) · 29 propostas | 28/11 08:58 | [Ver projeto](https://www.freelancer.com/projects/python/Enhance-Multilingual-Assistant-Platform) |
-| 65% | Freelancer.com | Desktop Thermometer App Field Trial(only from Uk) - | USD 15–25 (por hora) · 6 propostas | 28/11 08:12 | [Ver projeto](https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial-40839809) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
