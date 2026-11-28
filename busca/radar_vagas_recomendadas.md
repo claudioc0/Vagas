@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/11/2026 às 16:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1791 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 28/11/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1794 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Freelancer.com | Android RPA Task Automation | INR 75000–150000 (fixo) · 26 propostas | 28/11 16:39 | [Ver projeto](https://www.freelancer.com/projects/rpa-development/Android-RPA-Task-Automation) |
+| 55% | Freelancer.com | Android RPA Task Automation | INR 75000–150000 (fixo) · 29 propostas | 28/11 16:39 | [Ver projeto](https://www.freelancer.com/projects/rpa-development/Android-RPA-Task-Automation) |
 | 55% | Workana | Desenvolvedor para Manutenção e Evolução Contínua de Aplicativo Existente | Más de USD 45 / hora (por hora) · 26 propostas | 28/11 15:46 | [Ver projeto](https://www.workana.com/job/desenvolvedor-para-manutencao-e-evolucao-continua-de-aplicativo-existente) |
 | 65% | Freelancer.com | Java Spring Boot & React Developer (Residing in India only) | INR 9500–10000 (fixo) · 24 propostas | 28/11 15:38 | [Ver projeto](https://www.freelancer.com/projects/java-spring/Java-Spring-Boot-React-Developer-40840271) |
 | 60% | Freelancer.com | Claude AI YouTube Production Specialist | USD 15–25 (por hora) · 30 propostas | 28/11 14:32 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/Claude-YouTube-Production-Specialist) |
