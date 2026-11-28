@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/11/2026 às 17:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1798 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 28/11/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1799 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 80% | Freelancer.com | Integração da Api de Ia do Tokenroute.app ao sistema de verificação de carga | USD 250–750 (fixo) · 9 propostas | 28/11 17:44 | [Ver projeto](https://www.freelancer.com/projects/api-integration/Integra-Api-Tokenroute-app-sistema) |
 | 65% | Freelancer.com | eBay Loose Diamond Photos | USD 30–250 (fixo) · 18 propostas | 28/11 17:28 | [Ver projeto](https://www.freelancer.com/projects/photography/eBay-Loose-Diamond-Photos) |
 | 55% | Freelancer.com | Android RPA Task Automation | INR 75000–150000 (fixo) · 29 propostas | 28/11 16:39 | [Ver projeto](https://www.freelancer.com/projects/rpa-development/Android-RPA-Task-Automation) |
 | 55% | Workana | Desenvolvedor para Manutenção e Evolução Contínua de Aplicativo Existente | Más de USD 45 / hora (por hora) · 26 propostas | 28/11 15:46 | [Ver projeto](https://www.workana.com/job/desenvolvedor-para-manutencao-e-evolucao-continua-de-aplicativo-existente) |
@@ -81,7 +82,7 @@
 | 85% | Workana | Desenvolvimento de Sistema de Gestão Financeira com Integração Whatsapp e Ia | USD 500 - 1.000 · 29 propostas | 28/11 13:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-gestao-financeira-com-integracao-whatsapp-e-ia) |
 | 90% | Freelancer.com | Build B2B Trade Workflow Platform -- 2 | INR 12500–37500 (fixo) · 10 propostas | 28/11 12:14 | [Ver projeto](https://www.freelancer.com/projects/php/Build-Trade-Workflow-Platform) |
 | 60% | Freelancer.com | Global Software Business Expansion | INR 75000–150000 (fixo) · 13 propostas | 28/11 11:38 | [Ver projeto](https://www.freelancer.com/projects/saas/Global-Software-Business-Expansion) |
-| 65% | Freelancer.com | Desktop Thermometer App Field Trial(only from Uk | USD 15–25 (por hora) · 2 propostas | 28/11 11:26 | [Ver projeto](https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial-40840009) |
+| 65% | Freelancer.com | Desktop Thermometer App Field Trial(only from Uk | USD 15–25 (por hora) · 3 propostas | 28/11 11:26 | [Ver projeto](https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial-40840009) |
 | 55% | Freelancer.com | Economics Journal Manuscript Development | USD 30–250 (fixo) · 21 propostas | 28/11 10:44 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Economics-Journal-Manuscript-Development) |
 | 75% | Workana | Desenvolvimento de Inteligência Artificial para Otimização de Estudos e Preparação para Provas | USD 100 - 250 · 29 propostas | 28/11 10:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-inteligencia-artificial-para-otimizacao-de-estudos-e-preparacao-para-provas) |
 | 70% | Freelancer.com | Mobile Catering Operations Management App | USD 250–750 (fixo) · 1 propostas | 28/11 10:15 | [Ver projeto](https://www.freelancer.com/projects/mobile-app-development/Mobile-Catering-Operations-Management) |
@@ -97,7 +98,6 @@
 | 55% | Workana | Desenvolvimento de Aplicativo de Empregos e Busca de Profissionais | USD 250 - 500 · 29 propostas | 27/11 22:16 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-empregos-e-busca-de-profissionais) |
 | 100% | Workana | Desenvolvimento de Robô de Automação Inteligente para Afiliados Shopee com Ia e Integrações | USD 100 - 250 · 18 propostas | 27/11 21:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-de-automacao-inteligente-para-afiliados-shopee-com-ia-e-integracoes) |
 | 55% | Freelancer.com | Buy Existing Mobile Shop CRM/ERP | INR 12500–37500 (fixo) · 27 propostas | 27/11 19:58 | [Ver projeto](https://www.freelancer.com/projects/flutter/Buy-Existing-Mobile-Shop-CRM) |
-| 85% | Workana | Desenvolvimento de Bot de Respostas Automatizadas com Ia para Whatsapp | USD 100 - 250 · 28 propostas | 27/11 18:58 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-respostas-automatizadas-com-ia-para-whatsapp) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
