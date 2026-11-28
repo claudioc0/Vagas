@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/11/2026 às 23:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1834 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 28/11/2026 às 23:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1836 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 95% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 250 - 500 · 22 propostas | 28/11 22:51 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-310) |
+| 95% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 250 - 500 · 23 propostas | 28/11 22:51 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-310) |
 | 55% | Freelancer.com | Local Service Booking App Development - 28/11/2026 16:31 EST | USD 50 (por hora) · 22 propostas | 28/11 21:44 | [Ver projeto](https://www.freelancer.com/projects/android/Local-Service-Booking-App-Development-40840608) |
 | 60% | 99Freelas | Pesquisa e Cadastro de Dados Empresariais | Orçamento não informado · 14 propostas | 28/11 21:40 | [Ver projeto](https://www.99freelas.com.br/project/pesquisa-e-cadastro-de-dados-empresariais-801744) |
 | 65% | Freelancer.com | US Macro Forecasting Analyst Needed | USD 50–100 (por hora) · 1 propostas | 28/11 20:48 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Macro-Forecasting-Analyst-Needed) |
