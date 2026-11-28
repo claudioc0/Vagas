@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/11/2026 às 19:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1812 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 28/11/2026 às 20:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1813 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -95,7 +95,7 @@
 | 60% | 99Freelas | Apenas instalar o app e integrar IA+Wattssapp+APP+site+instagran | Orçamento não informado · 30 propostas | 28/11 09:10 | [Ver projeto](https://www.99freelas.com.br/project/apenas-instalar-o-app-e-integrar-ia-wattssapp-app-site-instagran-801650) |
 | 85% | Freelancer.com | Enhance Multilingual AI Assistant Platform | INR 12500–37500 (fixo) · 29 propostas | 28/11 08:58 | [Ver projeto](https://www.freelancer.com/projects/python/Enhance-Multilingual-Assistant-Platform) |
 | 65% | Freelancer.com | Desktop Thermometer App Field Trial(only from Uk) - | USD 15–25 (por hora) · 4 propostas | 28/11 08:12 | [Ver projeto](https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial-40839809) |
-| 65% | Freelancer.com | Desktop Thermometer App Field Trial(only from Uk) -- 2 | USD 15–25 (por hora) · 4 propostas | 28/11 07:14 | [Ver projeto](https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial-40839739) |
+| 65% | Freelancer.com | Desktop Thermometer App Field Trial(only from Uk) -- 2 | USD 15–25 (por hora) · 5 propostas | 28/11 07:14 | [Ver projeto](https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial-40839739) |
 | 70% | Freelancer.com | Choose Ideal Claude.ai Plan | USD 15–25 (por hora) · 28 propostas | 28/11 05:22 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Choose-Ideal-Claude-Plan) |
 | 65% | Freelancer.com | Desktop Thermometer App Field Trial(only from Uk) | USD 15–25 (por hora) · 6 propostas | 28/11 03:32 | [Ver projeto](https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial) |
 
