@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/11/2026 às 20:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1819 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 28/11/2026 às 21:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1821 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,11 +68,12 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | Freelancer.com | US Macro Forecasting Analyst Needed | USD 50–100 (por hora) · 1 propostas | 28/11 20:48 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Macro-Forecasting-Analyst-Needed) |
 | 60% | Freelancer.com | Full-Stack Energy Planner App Development | EUR 100–300 (fixo) · 25 propostas | 28/11 20:44 | [Ver projeto](https://www.freelancer.com/projects/fastapi/Full-Stack-Energy-Planner-App) |
 | 65% | Freelancer.com | Marketplace Shopping & Delivery App | INR 12500–37500 (fixo) · 30 propostas | 28/11 20:42 | [Ver projeto](https://www.freelancer.com/projects/flutter/Marketplace-Shopping-Delivery-App) |
 | 60% | 99Freelas | API e integração do ChatGPT com a Shopee | Orçamento não informado · 28 propostas | 28/11 18:21 | [Ver projeto](https://www.99freelas.com.br/project/api-e-integracao-do-chatgpt-com-a-shopee-801712) |
 | 55% | Freelancer.com | PLC Programming for iAi Robo Cylinders | USD 15–25 (por hora) · 21 propostas | 28/11 18:12 | [Ver projeto](https://www.freelancer.com/projects/automation/PLC-Programming-for-iAi-Robo) |
-| 95% | Workana | Desenvolvimento de Plataforma de Comunidade e Gestão Acadêmica com Ia | USD 250 - 500 · 23 propostas | 28/11 17:57 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-comunidade-e-gestao-academica-com-ia) |
+| 95% | Workana | Desenvolvimento de Plataforma de Comunidade e Gestão Acadêmica com Ia | USD 250 - 500 · 24 propostas | 28/11 17:57 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-comunidade-e-gestao-academica-com-ia) |
 | 60% | Freelancer.com | Instagram Growth for Dubai Page | INR 12000–18000 (fixo) · 18 propostas | 28/11 17:48 | [Ver projeto](https://www.freelancer.com/projects/instagram-marketing/Instagram-Growth-for-Dubai-Page) |
 | 80% | Freelancer.com | Integração da Api de Ia do Tokenroute.app ao sistema de verificação de carga | USD 250–750 (fixo) · 9 propostas | 28/11 17:44 | [Ver projeto](https://www.freelancer.com/projects/api-integration/Integra-Api-Tokenroute-app-sistema) |
 | 65% | Freelancer.com | eBay Loose Diamond Photos | USD 30–250 (fixo) · 18 propostas | 28/11 17:28 | [Ver projeto](https://www.freelancer.com/projects/photography/eBay-Loose-Diamond-Photos) |
@@ -97,7 +98,6 @@
 | 60% | 99Freelas | Apenas instalar o app e integrar IA+Wattssapp+APP+site+instagran | Orçamento não informado · 30 propostas | 28/11 09:10 | [Ver projeto](https://www.99freelas.com.br/project/apenas-instalar-o-app-e-integrar-ia-wattssapp-app-site-instagran-801650) |
 | 85% | Freelancer.com | Enhance Multilingual AI Assistant Platform | INR 12500–37500 (fixo) · 29 propostas | 28/11 08:58 | [Ver projeto](https://www.freelancer.com/projects/python/Enhance-Multilingual-Assistant-Platform) |
 | 65% | Freelancer.com | Desktop Thermometer App Field Trial(only from Uk) - | USD 15–25 (por hora) · 5 propostas | 28/11 08:12 | [Ver projeto](https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial-40839809) |
-| 65% | Freelancer.com | Desktop Thermometer App Field Trial(only from Uk) -- 2 | USD 15–25 (por hora) · 5 propostas | 28/11 07:14 | [Ver projeto](https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial-40839739) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
