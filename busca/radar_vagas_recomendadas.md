@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/11/2026 às 22:00 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 28/11/2026 às 22:15 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 1828 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 55% | Freelancer.com | Local Service Booking App Development - 28/11/2026 16:31 EST | USD 50 (por hora) · 22 propostas | 28/11 21:44 | [Ver projeto](https://www.freelancer.com/projects/android/Local-Service-Booking-App-Development-40840608) |
-| 60% | 99Freelas | Pesquisa e Cadastro de Dados Empresariais | Orçamento não informado · 13 propostas | 28/11 21:40 | [Ver projeto](https://www.99freelas.com.br/project/pesquisa-e-cadastro-de-dados-empresariais-801744) |
+| 60% | 99Freelas | Pesquisa e Cadastro de Dados Empresariais | Orçamento não informado · 14 propostas | 28/11 21:40 | [Ver projeto](https://www.99freelas.com.br/project/pesquisa-e-cadastro-de-dados-empresariais-801744) |
 | 65% | Freelancer.com | US Macro Forecasting Analyst Needed | USD 50–100 (por hora) · 1 propostas | 28/11 20:48 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Macro-Forecasting-Analyst-Needed) |
 | 60% | Freelancer.com | Full-Stack Energy Planner App Development | EUR 100–300 (fixo) · 25 propostas | 28/11 20:44 | [Ver projeto](https://www.freelancer.com/projects/fastapi/Full-Stack-Energy-Planner-App) |
 | 65% | Freelancer.com | Marketplace Shopping & Delivery App | INR 12500–37500 (fixo) · 30 propostas | 28/11 20:42 | [Ver projeto](https://www.freelancer.com/projects/flutter/Marketplace-Shopping-Delivery-App) |
@@ -83,7 +83,7 @@
 | 55% | Workana | Desenvolvedor para Manutenção e Evolução Contínua de Aplicativo Existente | Más de USD 45 / hora (por hora) · 26 propostas | 28/11 15:46 | [Ver projeto](https://www.workana.com/job/desenvolvedor-para-manutencao-e-evolucao-continua-de-aplicativo-existente) |
 | 65% | Freelancer.com | Java Spring Boot & React Developer (Residing in India only) | INR 9500–10000 (fixo) · 24 propostas | 28/11 15:38 | [Ver projeto](https://www.freelancer.com/projects/java-spring/Java-Spring-Boot-React-Developer-40840271) |
 | 60% | Freelancer.com | Claude AI YouTube Production Specialist | USD 15–25 (por hora) · 30 propostas | 28/11 14:32 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/Claude-YouTube-Production-Specialist) |
-| 85% | Freelancer.com | Cybersecurity Experts for AI Training Data Review - US Remote Contract | USD 50 (por hora) · 7 propostas | 28/11 14:27 | [Ver projeto](https://www.freelancer.com/projects/python/Cybersecurity-Experts-for-Training-Data) |
+| 85% | Freelancer.com | Cybersecurity Experts for AI Training Data Review - US Remote Contract | USD 50 (por hora) · 8 propostas | 28/11 14:27 | [Ver projeto](https://www.freelancer.com/projects/python/Cybersecurity-Experts-for-Training-Data) |
 | 60% | Freelancer.com | Construction Management Reports Package | USD 30–250 (fixo) · 19 propostas | 28/11 14:16 | [Ver projeto](https://www.freelancer.com/projects/construction-engineering/Construction-Management-Reports-Package) |
 | 60% | Freelancer.com | Python API for CRM-Email Sync | USD 50 (por hora) · 30 propostas | 28/11 14:03 | [Ver projeto](https://www.freelancer.com/projects/flask/Python-API-for-CRM-Email) |
 | 55% | Workana | Site para marca de residências de alto padrão (Rio de Janeiro e Atenas) | USD 1.000 - 3.000 · 27 propostas | 28/11 13:39 | [Ver projeto](https://www.workana.com/job/site-para-marca-de-residencias-de-alto-padrao-rio-de-janeiro-e-atenas) |
