@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/11/2026 às 18:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 28/11/2026 às 18:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 1809 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -68,10 +68,10 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | 99Freelas | API e integração do ChatGPT com a Shopee | Orçamento não informado · 14 propostas | 28/11 18:21 | [Ver projeto](https://www.99freelas.com.br/project/api-e-integracao-do-chatgpt-com-a-shopee-801712) |
-| 60% | Freelancer.com | PLC Programming for iAi Robo Cylinders | USD 15–25 (por hora) · 17 propostas | 28/11 18:12 | [Ver projeto](https://www.freelancer.com/projects/automation/PLC-Programming-for-iAi-Robo) |
+| 60% | 99Freelas | API e integração do ChatGPT com a Shopee | Orçamento não informado · 28 propostas | 28/11 18:21 | [Ver projeto](https://www.99freelas.com.br/project/api-e-integracao-do-chatgpt-com-a-shopee-801712) |
+| 60% | Freelancer.com | PLC Programming for iAi Robo Cylinders | USD 15–25 (por hora) · 19 propostas | 28/11 18:12 | [Ver projeto](https://www.freelancer.com/projects/automation/PLC-Programming-for-iAi-Robo) |
 | 100% | Workana | Desenvolvimento de Plataforma de Comunidade e Gestão Acadêmica com Ia | USD 250 - 500 · 17 propostas | 28/11 17:57 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-comunidade-e-gestao-academica-com-ia) |
-| 60% | Freelancer.com | Instagram Growth for Dubai Page | INR 12000–18000 (fixo) · 15 propostas | 28/11 17:48 | [Ver projeto](https://www.freelancer.com/projects/instagram-marketing/Instagram-Growth-for-Dubai-Page) |
+| 60% | Freelancer.com | Instagram Growth for Dubai Page | INR 12000–18000 (fixo) · 17 propostas | 28/11 17:48 | [Ver projeto](https://www.freelancer.com/projects/instagram-marketing/Instagram-Growth-for-Dubai-Page) |
 | 80% | Freelancer.com | Integração da Api de Ia do Tokenroute.app ao sistema de verificação de carga | USD 250–750 (fixo) · 9 propostas | 28/11 17:44 | [Ver projeto](https://www.freelancer.com/projects/api-integration/Integra-Api-Tokenroute-app-sistema) |
 | 65% | Freelancer.com | eBay Loose Diamond Photos | USD 30–250 (fixo) · 18 propostas | 28/11 17:28 | [Ver projeto](https://www.freelancer.com/projects/photography/eBay-Loose-Diamond-Photos) |
 | 55% | Freelancer.com | Android RPA Task Automation | INR 75000–150000 (fixo) · 29 propostas | 28/11 16:39 | [Ver projeto](https://www.freelancer.com/projects/rpa-development/Android-RPA-Task-Automation) |
