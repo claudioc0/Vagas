@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/11/2026 às 22:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1831 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 28/11/2026 às 23:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1832 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 100% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 250 - 500 · 17 propostas | 28/11 22:51 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-310) |
 | 55% | Freelancer.com | Local Service Booking App Development - 28/11/2026 16:31 EST | USD 50 (por hora) · 22 propostas | 28/11 21:44 | [Ver projeto](https://www.freelancer.com/projects/android/Local-Service-Booking-App-Development-40840608) |
 | 60% | 99Freelas | Pesquisa e Cadastro de Dados Empresariais | Orçamento não informado · 14 propostas | 28/11 21:40 | [Ver projeto](https://www.99freelas.com.br/project/pesquisa-e-cadastro-de-dados-empresariais-801744) |
 | 65% | Freelancer.com | US Macro Forecasting Analyst Needed | USD 50–100 (por hora) · 1 propostas | 28/11 20:48 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Macro-Forecasting-Analyst-Needed) |
@@ -97,7 +98,6 @@
 | 70% | Freelancer.com | Mobile Catering Operations Management App | USD 250–750 (fixo) · 1 propostas | 28/11 10:15 | [Ver projeto](https://www.freelancer.com/projects/mobile-app-development/Mobile-Catering-Operations-Management) |
 | 55% | Freelancer.com | Migrate Busy Data to Zoho | INR 12500–37500 (fixo) · 30 propostas | 28/11 09:52 | [Ver projeto](https://www.freelancer.com/projects/accounting/Migrate-Busy-Data-Zoho) |
 | 55% | Freelancer.com | Accurate PDF Tables to Excel | INR 12500–37500 (fixo) · 30 propostas | 28/11 09:34 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Accurate-PDF-Tables-Excel) |
-| 60% | 99Freelas | Apenas instalar o app e integrar IA+Wattssapp+APP+site+instagran | Orçamento não informado · 30 propostas | 28/11 09:10 | [Ver projeto](https://www.99freelas.com.br/project/apenas-instalar-o-app-e-integrar-ia-wattssapp-app-site-instagran-801650) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
