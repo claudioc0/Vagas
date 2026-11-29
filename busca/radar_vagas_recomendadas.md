@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 16:45 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 29/11/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 1934 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 95% | Workana | Desenvolvimento de Automação de Conteúdo e Produtos para Instagram com Ia e Integração Make/N8n | USD 250 - 500 · 24 propostas | 29/11 16:22 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-conteudo-e-produtos-para-instagram-com-ia-e-integracao-make-n8n) |
+| 95% | Workana | Desenvolvimento de Automação de Conteúdo e Produtos para Instagram com Ia e Integração Make/N8n | USD 250 - 500 · 28 propostas | 29/11 16:22 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-conteudo-e-produtos-para-instagram-com-ia-e-integracao-make-n8n) |
 | 70% | Freelancer.com | Acquire AI Knowledge Search Platform | INR 12500–37500 (fixo) · 25 propostas | 29/11 15:01 | [Ver projeto](https://www.freelancer.com/projects/postgresql/Acquire-Knowledge-Search-Platform) |
 | 100% | Workana | Desenvolvimento de Sistema Web de Gestão de Empréstimos com Ia e Automação via Whatsapp | USD 1.000 - 3.000 · 20 propostas | 29/11 14:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-de-gestao-de-emprestimos-com-ia-e-automacao-via-whatsapp) |
 | 95% | Workana | Desenvolvimento de Sistema de Emissão de Notas Fiscais Eletrônicas via Whatsapp com Áudio e Texto | USD 100 - 250 · 27 propostas | 29/11 14:19 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-emissao-de-notas-fiscais-eletronicas-via-whatsapp-com-audio-e-texto) |
