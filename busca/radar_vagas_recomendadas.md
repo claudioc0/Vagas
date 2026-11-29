@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 14:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1920 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 29/11/2026 às 14:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1922 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,9 +68,10 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 100% | Workana | Desenvolvimento de Sistema de Emissão de Notas Fiscais Eletrônicas via Whatsapp com Áudio e Texto | USD 100 - 250 · 13 propostas | 29/11 14:19 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-emissao-de-notas-fiscais-eletronicas-via-whatsapp-com-audio-e-texto) |
 | 55% | Freelancer.com | Flutter/React Native App + Laravel REST API for Existing Job Portal | INR 12500–37500 (fixo) · 29 propostas | 29/11 14:07 | [Ver projeto](https://www.freelancer.com/projects/flutter/Flutter-React-Native-App-Laravel) |
 | 60% | Freelancer.com | Photocatalytic Water Splitting Lab Analysis | GBP 20–250 (fixo) · 16 propostas | 29/11 13:53 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Photocatalytic-Water-Splitting-Lab) |
-| 90% | Workana | Desenvolvimento de Chatbot com Ia para Atendimento Automatizado no Whatsapp | USD 100 - 250 · 18 propostas | 29/11 13:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-atendimento-automatizado-no-whatsapp-18) |
+| 90% | Workana | Desenvolvimento de Chatbot com Ia para Atendimento Automatizado no Whatsapp | USD 100 - 250 · 19 propostas | 29/11 13:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-atendimento-automatizado-no-whatsapp-18) |
 | 65% | Freelancer.com | Crypto Trading Platform Development | INR 1250–2500 (por hora) · 10 propostas | 29/11 12:20 | [Ver projeto](https://www.freelancer.com/projects/api-developmet/Crypto-Trading-Platform-Development) |
 | 65% | Freelancer.com | Build a Dockerized Product Catalog Manager with PostgreSQL, JSON Import Preview and Rollback | USD 250–750 (fixo) · 26 propostas | 29/11 10:29 | [Ver projeto](https://www.freelancer.com/projects/docker/Build-Dockerized-Product-Catalog-Manager) |
 | 70% | Freelancer.com | Proxy Full-Stack Interview Specialist | USD 250–750 (fixo) · 28 propostas | 29/11 09:53 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Proxy-Full-Stack-Interview-Specialist-40841274) |
@@ -92,12 +93,11 @@
 | 60% | 99Freelas | API e integração do ChatGPT com a Shopee | Orçamento não informado · 28 propostas | 28/11 18:21 | [Ver projeto](https://www.99freelas.com.br/project/api-e-integracao-do-chatgpt-com-a-shopee-801712) |
 | 55% | Freelancer.com | PLC Programming for iAi Robo Cylinders | USD 15–25 (por hora) · 23 propostas | 28/11 18:12 | [Ver projeto](https://www.freelancer.com/projects/automation/PLC-Programming-for-iAi-Robo) |
 | 95% | Workana | Desenvolvimento de Plataforma de Comunidade e Gestão Acadêmica com Ia | USD 250 - 500 · 24 propostas | 28/11 17:57 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-comunidade-e-gestao-academica-com-ia) |
-| 55% | Freelancer.com | Instagram Growth for Dubai Page | INR 12000–18000 (fixo) · 26 propostas | 28/11 17:48 | [Ver projeto](https://www.freelancer.com/projects/instagram-marketing/Instagram-Growth-for-Dubai-Page) |
+| 55% | Freelancer.com | Instagram Growth for Dubai Page | INR 12000–18000 (fixo) · 27 propostas | 28/11 17:48 | [Ver projeto](https://www.freelancer.com/projects/instagram-marketing/Instagram-Growth-for-Dubai-Page) |
 | 80% | Freelancer.com | Integração da Api de Ia do Tokenroute.app ao sistema de verificação de carga | USD 250–750 (fixo) · 9 propostas | 28/11 17:44 | [Ver projeto](https://www.freelancer.com/projects/api-integration/Integra-Api-Tokenroute-app-sistema) |
 | 65% | Freelancer.com | eBay Loose Diamond Photos | USD 30–250 (fixo) · 18 propostas | 28/11 17:28 | [Ver projeto](https://www.freelancer.com/projects/photography/eBay-Loose-Diamond-Photos) |
 | 55% | Freelancer.com | Android RPA Task Automation | INR 75000–150000 (fixo) · 29 propostas | 28/11 16:39 | [Ver projeto](https://www.freelancer.com/projects/rpa-development/Android-RPA-Task-Automation) |
 | 55% | Workana | Desenvolvedor para Manutenção e Evolução Contínua de Aplicativo Existente | Más de USD 45 / hora (por hora) · 26 propostas | 28/11 15:46 | [Ver projeto](https://www.workana.com/job/desenvolvedor-para-manutencao-e-evolucao-continua-de-aplicativo-existente) |
-| 65% | Freelancer.com | Java Spring Boot & React Developer (Residing in India only) | INR 9500–10000 (fixo) · 24 propostas | 28/11 15:38 | [Ver projeto](https://www.freelancer.com/projects/java-spring/Java-Spring-Boot-React-Developer-40840271) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
