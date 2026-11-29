@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 21:00 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 29/11/2026 às 21:15 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 1954 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -68,8 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 90% | Workana | Desenvolvimento de Sistema de Respostas Automáticas com Ia para Whatsapp | USD 250 - 500 · 19 propostas | 29/11 20:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-respostas-automaticas-com-ia-para-whatsapp-285) |
-| 85% | Workana | Desenvolvimento de Sistema de Respostas Automatizadas para Educação Inovadora | USD 250 - 500 · 28 propostas | 29/11 20:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-respostas-automatizadas-para-educacao-inovadora) |
+| 85% | Workana | Desenvolvimento de Sistema de Respostas Automáticas com Ia para Whatsapp | USD 250 - 500 · 23 propostas | 29/11 20:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-respostas-automaticas-com-ia-para-whatsapp-285) |
+| 85% | Workana | Desenvolvimento de Sistema de Respostas Automatizadas para Educação Inovadora | USD 250 - 500 · 30 propostas | 29/11 20:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-respostas-automatizadas-para-educacao-inovadora) |
 | 100% | Workana | Desenvolvedor Full-Stack para Plataforma Saas de Chatbots Inteligentes para Whatsapp com Ia | USD 250 - 500 · 29 propostas | 29/11 19:54 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-para-plataforma-saas-de-chatbots-inteligentes-para-whatsapp-com-ia) |
 | 60% | 99Freelas | Desenvolvimento de sistema de gestão personalizado com IA | Orçamento não informado · 27 propostas | 29/11 19:53 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-de-gestao-personalizado-com-ia-801863) |
 | 60% | Workana | Analista de Segurança da Informação Pleno para Parceria Recorrente | USD 500 - 1.000 · 29 propostas | 29/11 19:37 | [Ver projeto](https://www.workana.com/job/analista-de-seguranca-da-informacao-pleno-para-parceria-recorrente) |
