@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 12:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 29/11/2026 às 12:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 1907 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Freelancer.com | Crypto Trading Platform Development | INR 1250–2500 (por hora) · 5 propostas | 29/11 12:20 | [Ver projeto](https://www.freelancer.com/projects/api-developmet/Crypto-Trading-Platform-Development) |
+| 65% | Freelancer.com | Crypto Trading Platform Development | INR 1250–2500 (por hora) · 7 propostas | 29/11 12:20 | [Ver projeto](https://www.freelancer.com/projects/api-developmet/Crypto-Trading-Platform-Development) |
 | 65% | Freelancer.com | Build a Dockerized Product Catalog Manager with PostgreSQL, JSON Import Preview and Rollback | USD 250–750 (fixo) · 26 propostas | 29/11 10:29 | [Ver projeto](https://www.freelancer.com/projects/docker/Build-Dockerized-Product-Catalog-Manager) |
 | 70% | Freelancer.com | Proxy Full-Stack Interview Specialist | USD 250–750 (fixo) · 28 propostas | 29/11 09:53 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Proxy-Full-Stack-Interview-Specialist-40841274) |
 | 80% | Freelancer.com | AI WhatsApp Order Automation | INR 12500–37500 (fixo) · 24 propostas | 29/11 09:27 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/WhatsApp-Order-Automation) |
