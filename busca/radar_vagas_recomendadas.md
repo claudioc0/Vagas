@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 23:15 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 29/11/2026 às 23:30 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 1965 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 80% | Freelancer.com | Mexican Spanish AI Interview Support | EUR 30–250 (fixo) · 2 propostas | 29/11 23:13 | [Ver projeto](https://www.freelancer.com/projects/english-translation/Mexican-Spanish-Interview-Support) |
+| 80% | Freelancer.com | Mexican Spanish AI Interview Support | EUR 30–250 (fixo) · 5 propostas | 29/11 23:13 | [Ver projeto](https://www.freelancer.com/projects/english-translation/Mexican-Spanish-Interview-Support) |
 | 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 6 propostas | 29/11 22:42 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801889) |
 | 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 1 propostas | 29/11 22:35 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801887) |
 | 60% | Freelancer.com | Saudi Consumer Phone List Needed | USD 30–250 (fixo) · 20 propostas | 29/11 21:20 | [Ver projeto](https://www.freelancer.com/projects/data-collection/Saudi-Consumer-Phone-List-Needed) |
