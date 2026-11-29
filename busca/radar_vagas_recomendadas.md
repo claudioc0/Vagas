@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 07:00 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 29/11/2026 às 07:15 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 1876 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -68,8 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Freelancer.com | Service-Selling Mobile App Development -- 2 | USD 15–25 (por hora) · 23 propostas | 29/11 06:51 | [Ver projeto](https://www.freelancer.com/projects/flutter/Service-Selling-Mobile-App-Development) |
-| 60% | Workana | Especialista em Automação Financeira com Make/N8n e Integração de Apis (Conta Azul, Asaas) | USD 250 - 500 · 20 propostas | 29/11 06:15 | [Ver projeto](https://www.workana.com/job/especialista-em-automacao-financeira-com-make-n8n-e-integracao-de-apis-conta-azul-asaas) |
+| 55% | Freelancer.com | Service-Selling Mobile App Development -- 2 | USD 15–25 (por hora) · 27 propostas | 29/11 06:51 | [Ver projeto](https://www.freelancer.com/projects/flutter/Service-Selling-Mobile-App-Development) |
+| 55% | Workana | Especialista em Automação Financeira com Make/N8n e Integração de Apis (Conta Azul, Asaas) | USD 250 - 500 · 21 propostas | 29/11 06:15 | [Ver projeto](https://www.workana.com/job/especialista-em-automacao-financeira-com-make-n8n-e-integracao-de-apis-conta-azul-asaas) |
 | 85% | Freelancer.com | Python Machine Learning Pipeline, Jupyter Notebook & Analysis Report | USD 30–250 (fixo) · 28 propostas | 29/11 06:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Python-Machine-Learning-Pipeline-Jupyter) |
 | 70% | Workana | Desenvolvimento de Aplicativos de Corrida para Motoristas e Passageiros | USD 500 - 1.000 · 23 propostas | 29/11 02:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativos-de-corrida-para-motoristas-e-passageiros) |
 | 75% | Workana | Desenvolvimento de Bot para Balcão de Milhas com Sistema de Compra e Negociação | USD 100 - 250 · 18 propostas | 29/11 02:39 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-balcao-de-milhas-com-sistema-de-compra-e-negociacao) |
