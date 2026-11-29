@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 14:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 29/11/2026 às 14:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 1922 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 100% | Workana | Desenvolvimento de Sistema de Emissão de Notas Fiscais Eletrônicas via Whatsapp com Áudio e Texto | USD 100 - 250 · 13 propostas | 29/11 14:19 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-emissao-de-notas-fiscais-eletronicas-via-whatsapp-com-audio-e-texto) |
+| 95% | Workana | Desenvolvimento de Sistema de Emissão de Notas Fiscais Eletrônicas via Whatsapp com Áudio e Texto | USD 100 - 250 · 21 propostas | 29/11 14:19 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-emissao-de-notas-fiscais-eletronicas-via-whatsapp-com-audio-e-texto) |
 | 55% | Freelancer.com | Flutter/React Native App + Laravel REST API for Existing Job Portal | INR 12500–37500 (fixo) · 29 propostas | 29/11 14:07 | [Ver projeto](https://www.freelancer.com/projects/flutter/Flutter-React-Native-App-Laravel) |
 | 60% | Freelancer.com | Photocatalytic Water Splitting Lab Analysis | GBP 20–250 (fixo) · 16 propostas | 29/11 13:53 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Photocatalytic-Water-Splitting-Lab) |
 | 90% | Workana | Desenvolvimento de Chatbot com Ia para Atendimento Automatizado no Whatsapp | USD 100 - 250 · 19 propostas | 29/11 13:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-atendimento-automatizado-no-whatsapp-18) |
