@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 23:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1964 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 29/11/2026 às 23:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1965 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 80% | Freelancer.com | Mexican Spanish AI Interview Support | EUR 30–250 (fixo) · 2 propostas | 29/11 23:13 | [Ver projeto](https://www.freelancer.com/projects/english-translation/Mexican-Spanish-Interview-Support) |
 | 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 6 propostas | 29/11 22:42 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801889) |
 | 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 1 propostas | 29/11 22:35 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801887) |
 | 60% | Freelancer.com | Saudi Consumer Phone List Needed | USD 30–250 (fixo) · 20 propostas | 29/11 21:20 | [Ver projeto](https://www.freelancer.com/projects/data-collection/Saudi-Consumer-Phone-List-Needed) |
@@ -97,7 +98,6 @@
 | 75% | Workana | Desenvolvimento de Bot para Balcão de Milhas com Sistema de Compra e Negociação | USD 100 - 250 · 18 propostas | 29/11 02:39 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-balcao-de-milhas-com-sistema-de-compra-e-negociacao) |
 | 70% | Freelancer.com | Build MedAspire EdTech Growth Platform | INR 37500–75000 (fixo) · 29 propostas | 28/11 23:54 | [Ver projeto](https://www.freelancer.com/projects/web-development/Build-MedAspire-EdTech-Growth-Platform) |
 | 70% | Freelancer.com | Create 60-Second Smart-Home Ad | AUD 250–750 (fixo) · 10 propostas | 28/11 23:44 | [Ver projeto](https://www.freelancer.com/projects/video-production/Create-Second-Smart-Home) |
-| 95% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 250 - 500 · 30 propostas | 28/11 22:51 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-310) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
