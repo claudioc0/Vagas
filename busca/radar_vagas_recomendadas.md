@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 09:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1889 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 29/11/2026 às 09:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1891 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -71,9 +71,9 @@
 | 80% | Freelancer.com | AI WhatsApp Order Automation | INR 12500–37500 (fixo) · 24 propostas | 29/11 09:27 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/WhatsApp-Order-Automation) |
 | 60% | Freelancer.com | Full-Stack / AI Developer & Growth Specialist for SwapLearn Platform (  Smart Hiring, Talent Assessments, Project-Based Hiring & Freelance Marketplace) (Project Available on Google -  swaplearn.me) | USD 250–750 (fixo) · 25 propostas | 29/11 07:41 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Full-Stack-Developer-Growth-Specialist) |
 | 55% | Freelancer.com | Service-Selling Mobile App Development -- 2 | USD 15–25 (por hora) · 29 propostas | 29/11 06:51 | [Ver projeto](https://www.freelancer.com/projects/flutter/Service-Selling-Mobile-App-Development) |
-| 55% | Workana | Especialista em Automação Financeira com Make/N8n e Integração de Apis (Conta Azul, Asaas) | USD 250 - 500 · 27 propostas | 29/11 06:15 | [Ver projeto](https://www.workana.com/job/especialista-em-automacao-financeira-com-make-n8n-e-integracao-de-apis-conta-azul-asaas) |
+| 55% | Workana | Especialista em Automação Financeira com Make/N8n e Integração de Apis (Conta Azul, Asaas) | USD 250 - 500 · 29 propostas | 29/11 06:15 | [Ver projeto](https://www.workana.com/job/especialista-em-automacao-financeira-com-make-n8n-e-integracao-de-apis-conta-azul-asaas) |
 | 85% | Freelancer.com | Python Machine Learning Pipeline, Jupyter Notebook & Analysis Report | USD 30–250 (fixo) · 28 propostas | 29/11 06:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Python-Machine-Learning-Pipeline-Jupyter) |
-| 70% | Workana | Desenvolvimento de Aplicativos de Corrida para Motoristas e Passageiros | USD 500 - 1.000 · 24 propostas | 29/11 02:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativos-de-corrida-para-motoristas-e-passageiros) |
+| 70% | Workana | Desenvolvimento de Aplicativos de Corrida para Motoristas e Passageiros | USD 500 - 1.000 · 25 propostas | 29/11 02:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativos-de-corrida-para-motoristas-e-passageiros) |
 | 75% | Workana | Desenvolvimento de Bot para Balcão de Milhas com Sistema de Compra e Negociação | USD 100 - 250 · 18 propostas | 29/11 02:39 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-balcao-de-milhas-com-sistema-de-compra-e-negociacao) |
 | 70% | Freelancer.com | Build MedAspire EdTech Growth Platform | INR 37500–75000 (fixo) · 29 propostas | 28/11 23:54 | [Ver projeto](https://www.freelancer.com/projects/web-development/Build-MedAspire-EdTech-Growth-Platform) |
 | 70% | Freelancer.com | Create 60-Second Smart-Home Ad | AUD 250–750 (fixo) · 10 propostas | 28/11 23:44 | [Ver projeto](https://www.freelancer.com/projects/video-production/Create-Second-Smart-Home) |
@@ -86,7 +86,7 @@
 | 60% | 99Freelas | API e integração do ChatGPT com a Shopee | Orçamento não informado · 28 propostas | 28/11 18:21 | [Ver projeto](https://www.99freelas.com.br/project/api-e-integracao-do-chatgpt-com-a-shopee-801712) |
 | 55% | Freelancer.com | PLC Programming for iAi Robo Cylinders | USD 15–25 (por hora) · 22 propostas | 28/11 18:12 | [Ver projeto](https://www.freelancer.com/projects/automation/PLC-Programming-for-iAi-Robo) |
 | 95% | Workana | Desenvolvimento de Plataforma de Comunidade e Gestão Acadêmica com Ia | USD 250 - 500 · 24 propostas | 28/11 17:57 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-comunidade-e-gestao-academica-com-ia) |
-| 55% | Freelancer.com | Instagram Growth for Dubai Page | INR 12000–18000 (fixo) · 22 propostas | 28/11 17:48 | [Ver projeto](https://www.freelancer.com/projects/instagram-marketing/Instagram-Growth-for-Dubai-Page) |
+| 55% | Freelancer.com | Instagram Growth for Dubai Page | INR 12000–18000 (fixo) · 23 propostas | 28/11 17:48 | [Ver projeto](https://www.freelancer.com/projects/instagram-marketing/Instagram-Growth-for-Dubai-Page) |
 | 80% | Freelancer.com | Integração da Api de Ia do Tokenroute.app ao sistema de verificação de carga | USD 250–750 (fixo) · 9 propostas | 28/11 17:44 | [Ver projeto](https://www.freelancer.com/projects/api-integration/Integra-Api-Tokenroute-app-sistema) |
 | 65% | Freelancer.com | eBay Loose Diamond Photos | USD 30–250 (fixo) · 18 propostas | 28/11 17:28 | [Ver projeto](https://www.freelancer.com/projects/photography/eBay-Loose-Diamond-Photos) |
 | 55% | Freelancer.com | Android RPA Task Automation | INR 75000–150000 (fixo) · 29 propostas | 28/11 16:39 | [Ver projeto](https://www.freelancer.com/projects/rpa-development/Android-RPA-Task-Automation) |
