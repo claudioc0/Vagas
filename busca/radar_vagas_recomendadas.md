@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 19:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1946 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 29/11/2026 às 20:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1947 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,9 +68,10 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Workana | Analista de Segurança da Informação Pleno para Parceria Recorrente | USD 500 - 1.000 · 17 propostas | 29/11 19:37 | [Ver projeto](https://www.workana.com/job/analista-de-seguranca-da-informacao-pleno-para-parceria-recorrente) |
+| 100% | Workana | Desenvolvedor Full-Stack para Plataforma Saas de Chatbots Inteligentes para Whatsapp com Ia | USD 250 - 500 · 20 propostas | 29/11 19:54 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-para-plataforma-saas-de-chatbots-inteligentes-para-whatsapp-com-ia) |
+| 60% | Workana | Analista de Segurança da Informação Pleno para Parceria Recorrente | USD 500 - 1.000 · 27 propostas | 29/11 19:37 | [Ver projeto](https://www.workana.com/job/analista-de-seguranca-da-informacao-pleno-para-parceria-recorrente) |
 | 85% | Workana | Desenvolvimento de Crm com Ia, Atendimento Whatsapp e Site para Imobiliária | USD 500 - 1.000 · 25 propostas | 29/11 18:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-crm-com-ia-atendimento-whatsapp-e-site-para-imobiliaria) |
-| 80% | Freelancer.com | Part-Time Social Media Manager for AI SaaS Startup | INR 12500–37500 (fixo) · 28 propostas | 29/11 18:07 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Part-Time-Social-Media-Manager) |
+| 80% | Freelancer.com | Part-Time Social Media Manager for AI SaaS Startup | INR 12500–37500 (fixo) · 29 propostas | 29/11 18:07 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Part-Time-Social-Media-Manager) |
 | 95% | Workana | Desenvolvimento de Automação de Conteúdo e Produtos para Instagram com Ia e Integração Make/N8n | USD 250 - 500 · 28 propostas | 29/11 16:22 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-conteudo-e-produtos-para-instagram-com-ia-e-integracao-make-n8n) |
 | 70% | Freelancer.com | Acquire AI Knowledge Search Platform | INR 12500–37500 (fixo) · 25 propostas | 29/11 15:01 | [Ver projeto](https://www.freelancer.com/projects/postgresql/Acquire-Knowledge-Search-Platform) |
 | 100% | Workana | Desenvolvimento de Sistema Web de Gestão de Empréstimos com Ia e Automação via Whatsapp | USD 1.000 - 3.000 · 20 propostas | 29/11 14:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-de-gestao-de-emprestimos-com-ia-e-automacao-via-whatsapp) |
@@ -97,7 +98,6 @@
 | 60% | Freelancer.com | Full-Stack Energy Planner App Development | EUR 100–300 (fixo) · 25 propostas | 28/11 20:44 | [Ver projeto](https://www.freelancer.com/projects/fastapi/Full-Stack-Energy-Planner-App) |
 | 65% | Freelancer.com | Marketplace Shopping & Delivery App | INR 12500–37500 (fixo) · 30 propostas | 28/11 20:42 | [Ver projeto](https://www.freelancer.com/projects/flutter/Marketplace-Shopping-Delivery-App) |
 | 60% | 99Freelas | API e integração do ChatGPT com a Shopee | Orçamento não informado · 28 propostas | 28/11 18:21 | [Ver projeto](https://www.99freelas.com.br/project/api-e-integracao-do-chatgpt-com-a-shopee-801712) |
-| 55% | Freelancer.com | PLC Programming for iAi Robo Cylinders | USD 15–25 (por hora) · 23 propostas | 28/11 18:12 | [Ver projeto](https://www.freelancer.com/projects/automation/PLC-Programming-for-iAi-Robo) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
