@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/11/2026 às 23:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1839 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 29/11/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1842 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,11 +68,12 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | Freelancer.com | Build MedAspire EdTech Growth Platform | INR 37500–75000 (fixo) · 17 propostas | 28/11 23:54 | [Ver projeto](https://www.freelancer.com/projects/web-development/Build-MedAspire-EdTech-Growth-Platform) |
 | 70% | Freelancer.com | Create 60-Second Smart-Home Ad | AUD 250–750 (fixo) · 10 propostas | 28/11 23:44 | [Ver projeto](https://www.freelancer.com/projects/video-production/Create-Second-Smart-Home) |
-| 95% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 250 - 500 · 23 propostas | 28/11 22:51 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-310) |
+| 95% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 250 - 500 · 25 propostas | 28/11 22:51 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-310) |
 | 55% | Freelancer.com | Local Service Booking App Development - 28/11/2026 16:31 EST | USD 50 (por hora) · 22 propostas | 28/11 21:44 | [Ver projeto](https://www.freelancer.com/projects/android/Local-Service-Booking-App-Development-40840608) |
 | 60% | 99Freelas | Pesquisa e Cadastro de Dados Empresariais | Orçamento não informado · 14 propostas | 28/11 21:40 | [Ver projeto](https://www.99freelas.com.br/project/pesquisa-e-cadastro-de-dados-empresariais-801744) |
-| 65% | Freelancer.com | US Macro Forecasting Analyst Needed | USD 50–100 (por hora) · 1 propostas | 28/11 20:48 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Macro-Forecasting-Analyst-Needed) |
+| 65% | Freelancer.com | US Macro Forecasting Analyst Needed | USD 50–100 (por hora) · 2 propostas | 28/11 20:48 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Macro-Forecasting-Analyst-Needed) |
 | 60% | Freelancer.com | Full-Stack Energy Planner App Development | EUR 100–300 (fixo) · 25 propostas | 28/11 20:44 | [Ver projeto](https://www.freelancer.com/projects/fastapi/Full-Stack-Energy-Planner-App) |
 | 65% | Freelancer.com | Marketplace Shopping & Delivery App | INR 12500–37500 (fixo) · 30 propostas | 28/11 20:42 | [Ver projeto](https://www.freelancer.com/projects/flutter/Marketplace-Shopping-Delivery-App) |
 | 60% | 99Freelas | API e integração do ChatGPT com a Shopee | Orçamento não informado · 28 propostas | 28/11 18:21 | [Ver projeto](https://www.99freelas.com.br/project/api-e-integracao-do-chatgpt-com-a-shopee-801712) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | Economics Journal Manuscript Development | USD 30–250 (fixo) · 21 propostas | 28/11 10:44 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Economics-Journal-Manuscript-Development) |
 | 75% | Workana | Desenvolvimento de Inteligência Artificial para Otimização de Estudos e Preparação para Provas | USD 100 - 250 · 29 propostas | 28/11 10:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-inteligencia-artificial-para-otimizacao-de-estudos-e-preparacao-para-provas) |
 | 70% | Freelancer.com | Mobile Catering Operations Management App | USD 250–750 (fixo) · 1 propostas | 28/11 10:15 | [Ver projeto](https://www.freelancer.com/projects/mobile-app-development/Mobile-Catering-Operations-Management) |
-| 55% | Freelancer.com | Migrate Busy Data to Zoho | INR 12500–37500 (fixo) · 30 propostas | 28/11 09:52 | [Ver projeto](https://www.freelancer.com/projects/accounting/Migrate-Busy-Data-Zoho) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
