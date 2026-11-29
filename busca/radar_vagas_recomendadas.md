@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 18:45 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 29/11/2026 às 19:00 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 1942 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 85% | Workana | Desenvolvimento de Crm com Ia, Atendimento Whatsapp e Site para Imobiliária | USD 500 - 1.000 · 25 propostas | 29/11 18:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-crm-com-ia-atendimento-whatsapp-e-site-para-imobiliaria) |
-| 80% | Freelancer.com | Part-Time Social Media Manager for AI SaaS Startup | INR 12500–37500 (fixo) · 22 propostas | 29/11 18:07 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Part-Time-Social-Media-Manager) |
+| 80% | Freelancer.com | Part-Time Social Media Manager for AI SaaS Startup | INR 12500–37500 (fixo) · 24 propostas | 29/11 18:07 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Part-Time-Social-Media-Manager) |
 | 95% | Workana | Desenvolvimento de Automação de Conteúdo e Produtos para Instagram com Ia e Integração Make/N8n | USD 250 - 500 · 28 propostas | 29/11 16:22 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-conteudo-e-produtos-para-instagram-com-ia-e-integracao-make-n8n) |
 | 70% | Freelancer.com | Acquire AI Knowledge Search Platform | INR 12500–37500 (fixo) · 25 propostas | 29/11 15:01 | [Ver projeto](https://www.freelancer.com/projects/postgresql/Acquire-Knowledge-Search-Platform) |
 | 100% | Workana | Desenvolvimento de Sistema Web de Gestão de Empréstimos com Ia e Automação via Whatsapp | USD 1.000 - 3.000 · 20 propostas | 29/11 14:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-de-gestao-de-emprestimos-com-ia-e-automacao-via-whatsapp) |
