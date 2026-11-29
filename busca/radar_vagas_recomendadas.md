@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 23:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1965 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 29/11/2026 às 23:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1968 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,6 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Workana | Contratação de Especialistas em Inteligência Artificial para Gravação de Cursos Online | USD 500 - 1.000 · pagamento verificado · 25 propostas | 29/11 23:32 | [Ver projeto](https://www.workana.com/job/contratacao-de-especialistas-em-inteligencia-artificial-para-gravacao-de-cursos-online) |
+| 100% | Workana | Implementação de Atendente Virtual com Ia para Automação de Atendimento via Whatsapp | USD 500 - 1.000 · 27 propostas | 29/11 23:29 | [Ver projeto](https://www.workana.com/job/implementacao-de-atendente-virtual-com-ia-para-automacao-de-atendimento-via-whatsapp) |
+| 100% | Workana | Desenvolvimento de Agente de Ia para Whatsapp com N8n + Chatgpt —Automação e Atendimento Inteligente | USD 100 - 250 · 13 propostas | 29/11 23:28 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-com-n8n-chatgpt-automacao-e-atendimento-inteligente) |
 | 80% | Freelancer.com | Mexican Spanish AI Interview Support | EUR 30–250 (fixo) · 5 propostas | 29/11 23:13 | [Ver projeto](https://www.freelancer.com/projects/english-translation/Mexican-Spanish-Interview-Support) |
 | 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 6 propostas | 29/11 22:42 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801889) |
 | 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 1 propostas | 29/11 22:35 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801887) |
@@ -95,9 +98,6 @@
 | 55% | Workana | Especialista em Automação Financeira com Make/N8n e Integração de Apis (Conta Azul, Asaas) | USD 250 - 500 · 30 propostas | 29/11 06:15 | [Ver projeto](https://www.workana.com/job/especialista-em-automacao-financeira-com-make-n8n-e-integracao-de-apis-conta-azul-asaas) |
 | 85% | Freelancer.com | Python Machine Learning Pipeline, Jupyter Notebook & Analysis Report | USD 30–250 (fixo) · 28 propostas | 29/11 06:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Python-Machine-Learning-Pipeline-Jupyter) |
 | 70% | Workana | Desenvolvimento de Aplicativos de Corrida para Motoristas e Passageiros | USD 500 - 1.000 · 25 propostas | 29/11 02:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativos-de-corrida-para-motoristas-e-passageiros) |
-| 75% | Workana | Desenvolvimento de Bot para Balcão de Milhas com Sistema de Compra e Negociação | USD 100 - 250 · 18 propostas | 29/11 02:39 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-balcao-de-milhas-com-sistema-de-compra-e-negociacao) |
-| 70% | Freelancer.com | Build MedAspire EdTech Growth Platform | INR 37500–75000 (fixo) · 29 propostas | 28/11 23:54 | [Ver projeto](https://www.freelancer.com/projects/web-development/Build-MedAspire-EdTech-Growth-Platform) |
-| 70% | Freelancer.com | Create 60-Second Smart-Home Ad | AUD 250–750 (fixo) · 10 propostas | 28/11 23:44 | [Ver projeto](https://www.freelancer.com/projects/video-production/Create-Second-Smart-Home) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
