@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 20:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1948 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 29/11/2026 às 20:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1950 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 85% | Workana | Desenvolvimento de Sistema de Respostas Automatizadas para Educação Inovadora | USD 250 - 500 · 23 propostas | 29/11 20:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-respostas-automatizadas-para-educacao-inovadora) |
 | 100% | Workana | Desenvolvedor Full-Stack para Plataforma Saas de Chatbots Inteligentes para Whatsapp com Ia | USD 250 - 500 · 29 propostas | 29/11 19:54 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-para-plataforma-saas-de-chatbots-inteligentes-para-whatsapp-com-ia) |
 | 60% | Workana | Analista de Segurança da Informação Pleno para Parceria Recorrente | USD 500 - 1.000 · 29 propostas | 29/11 19:37 | [Ver projeto](https://www.workana.com/job/analista-de-seguranca-da-informacao-pleno-para-parceria-recorrente) |
 | 85% | Workana | Desenvolvimento de Crm com Ia, Atendimento Whatsapp e Site para Imobiliária | USD 500 - 1.000 · 25 propostas | 29/11 18:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-crm-com-ia-atendimento-whatsapp-e-site-para-imobiliaria) |
@@ -97,7 +98,6 @@
 | 65% | Freelancer.com | US Macro Forecasting Analyst Needed | USD 50–100 (por hora) · 2 propostas | 28/11 20:48 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Macro-Forecasting-Analyst-Needed) |
 | 60% | Freelancer.com | Full-Stack Energy Planner App Development | EUR 100–300 (fixo) · 25 propostas | 28/11 20:44 | [Ver projeto](https://www.freelancer.com/projects/fastapi/Full-Stack-Energy-Planner-App) |
 | 65% | Freelancer.com | Marketplace Shopping & Delivery App | INR 12500–37500 (fixo) · 30 propostas | 28/11 20:42 | [Ver projeto](https://www.freelancer.com/projects/flutter/Marketplace-Shopping-Delivery-App) |
-| 60% | 99Freelas | API e integração do ChatGPT com a Shopee | Orçamento não informado · 28 propostas | 28/11 18:21 | [Ver projeto](https://www.99freelas.com.br/project/api-e-integracao-do-chatgpt-com-a-shopee-801712) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
