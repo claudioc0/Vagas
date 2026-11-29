@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 07:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1878 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 29/11/2026 às 07:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1880 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,8 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Freelancer.com | Service-Selling Mobile App Development -- 2 | USD 15–25 (por hora) · 28 propostas | 29/11 06:51 | [Ver projeto](https://www.freelancer.com/projects/flutter/Service-Selling-Mobile-App-Development) |
-| 55% | Workana | Especialista em Automação Financeira com Make/N8n e Integração de Apis (Conta Azul, Asaas) | USD 250 - 500 · 21 propostas | 29/11 06:15 | [Ver projeto](https://www.workana.com/job/especialista-em-automacao-financeira-com-make-n8n-e-integracao-de-apis-conta-azul-asaas) |
+| 60% | Freelancer.com | Full-Stack / AI Developer & Growth Specialist for SwapLearn Platform (  Smart Hiring, Talent Assessments, Project-Based Hiring & Freelance Marketplace) (Project Available on Google -  swaplearn.me) | USD 250–750 (fixo) · 25 propostas | 29/11 07:41 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Full-Stack-Developer-Growth-Specialist) |
+| 55% | Freelancer.com | Service-Selling Mobile App Development -- 2 | USD 15–25 (por hora) · 29 propostas | 29/11 06:51 | [Ver projeto](https://www.freelancer.com/projects/flutter/Service-Selling-Mobile-App-Development) |
+| 55% | Workana | Especialista em Automação Financeira com Make/N8n e Integração de Apis (Conta Azul, Asaas) | USD 250 - 500 · 22 propostas | 29/11 06:15 | [Ver projeto](https://www.workana.com/job/especialista-em-automacao-financeira-com-make-n8n-e-integracao-de-apis-conta-azul-asaas) |
 | 85% | Freelancer.com | Python Machine Learning Pipeline, Jupyter Notebook & Analysis Report | USD 30–250 (fixo) · 28 propostas | 29/11 06:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Python-Machine-Learning-Pipeline-Jupyter) |
 | 70% | Workana | Desenvolvimento de Aplicativos de Corrida para Motoristas e Passageiros | USD 500 - 1.000 · 23 propostas | 29/11 02:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativos-de-corrida-para-motoristas-e-passageiros) |
 | 75% | Workana | Desenvolvimento de Bot para Balcão de Milhas com Sistema de Compra e Negociação | USD 100 - 250 · 18 propostas | 29/11 02:39 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-balcao-de-milhas-com-sistema-de-compra-e-negociacao) |
@@ -97,7 +98,6 @@
 | 55% | Workana | Site para marca de residências de alto padrão (Rio de Janeiro e Atenas) | USD 1.000 - 3.000 · 27 propostas | 28/11 13:39 | [Ver projeto](https://www.workana.com/job/site-para-marca-de-residencias-de-alto-padrao-rio-de-janeiro-e-atenas) |
 | 95% | Workana | Automatização de Respostas no Whatsapp com Ia e Gestão de Campanhas | USD 250 - 500 · 30 propostas | 28/11 13:07 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-ia-e-gestao-de-campanhas) |
 | 85% | Workana | Desenvolvimento de Sistema de Gestão Financeira com Integração Whatsapp e Ia | USD 500 - 1.000 · 29 propostas | 28/11 13:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-gestao-financeira-com-integracao-whatsapp-e-ia) |
-| 90% | Freelancer.com | Build B2B Trade Workflow Platform -- 2 | INR 12500–37500 (fixo) · 10 propostas | 28/11 12:14 | [Ver projeto](https://www.freelancer.com/projects/php/Build-Trade-Workflow-Platform) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
