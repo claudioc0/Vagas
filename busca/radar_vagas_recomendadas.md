@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 20:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1950 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 29/11/2026 às 20:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1951 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 85% | Workana | Desenvolvimento de Sistema de Respostas Automatizadas para Educação Inovadora | USD 250 - 500 · 23 propostas | 29/11 20:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-respostas-automatizadas-para-educacao-inovadora) |
+| 85% | Workana | Desenvolvimento de Sistema de Respostas Automatizadas para Educação Inovadora | USD 250 - 500 · 28 propostas | 29/11 20:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-respostas-automatizadas-para-educacao-inovadora) |
 | 100% | Workana | Desenvolvedor Full-Stack para Plataforma Saas de Chatbots Inteligentes para Whatsapp com Ia | USD 250 - 500 · 29 propostas | 29/11 19:54 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-para-plataforma-saas-de-chatbots-inteligentes-para-whatsapp-com-ia) |
 | 60% | Workana | Analista de Segurança da Informação Pleno para Parceria Recorrente | USD 500 - 1.000 · 29 propostas | 29/11 19:37 | [Ver projeto](https://www.workana.com/job/analista-de-seguranca-da-informacao-pleno-para-parceria-recorrente) |
 | 85% | Workana | Desenvolvimento de Crm com Ia, Atendimento Whatsapp e Site para Imobiliária | USD 500 - 1.000 · 25 propostas | 29/11 18:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-crm-com-ia-atendimento-whatsapp-e-site-para-imobiliaria) |
