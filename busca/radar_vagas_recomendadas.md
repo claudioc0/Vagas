@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 13:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1910 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 29/11/2026 às 14:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1917 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,6 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Freelancer.com | Photocatalytic Water Splitting Lab Analysis | GBP 20–250 (fixo) · 16 propostas | 29/11 13:53 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Photocatalytic-Water-Splitting-Lab) |
+| 90% | Workana | Desenvolvimento de Chatbot com Ia para Atendimento Automatizado no Whatsapp | USD 100 - 250 · 11 propostas | 29/11 13:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-atendimento-automatizado-no-whatsapp-18) |
 | 65% | Freelancer.com | Crypto Trading Platform Development | INR 1250–2500 (por hora) · 10 propostas | 29/11 12:20 | [Ver projeto](https://www.freelancer.com/projects/api-developmet/Crypto-Trading-Platform-Development) |
 | 65% | Freelancer.com | Build a Dockerized Product Catalog Manager with PostgreSQL, JSON Import Preview and Rollback | USD 250–750 (fixo) · 26 propostas | 29/11 10:29 | [Ver projeto](https://www.freelancer.com/projects/docker/Build-Dockerized-Product-Catalog-Manager) |
 | 70% | Freelancer.com | Proxy Full-Stack Interview Specialist | USD 250–750 (fixo) · 28 propostas | 29/11 09:53 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Proxy-Full-Stack-Interview-Specialist-40841274) |
@@ -96,8 +98,6 @@
 | 55% | Workana | Desenvolvedor para Manutenção e Evolução Contínua de Aplicativo Existente | Más de USD 45 / hora (por hora) · 26 propostas | 28/11 15:46 | [Ver projeto](https://www.workana.com/job/desenvolvedor-para-manutencao-e-evolucao-continua-de-aplicativo-existente) |
 | 65% | Freelancer.com | Java Spring Boot & React Developer (Residing in India only) | INR 9500–10000 (fixo) · 24 propostas | 28/11 15:38 | [Ver projeto](https://www.freelancer.com/projects/java-spring/Java-Spring-Boot-React-Developer-40840271) |
 | 60% | Freelancer.com | Claude AI YouTube Production Specialist | USD 15–25 (por hora) · 30 propostas | 28/11 14:32 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/Claude-YouTube-Production-Specialist) |
-| 85% | Freelancer.com | Cybersecurity Experts for AI Training Data Review - US Remote Contract | USD 50 (por hora) · 8 propostas | 28/11 14:27 | [Ver projeto](https://www.freelancer.com/projects/python/Cybersecurity-Experts-for-Training-Data) |
-| 60% | Freelancer.com | Construction Management Reports Package | USD 30–250 (fixo) · 19 propostas | 28/11 14:16 | [Ver projeto](https://www.freelancer.com/projects/construction-engineering/Construction-Management-Reports-Package) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
