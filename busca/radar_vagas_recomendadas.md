@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 18:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1937 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 29/11/2026 às 18:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1939 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,6 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 90% | Workana | Desenvolvimento de Crm com Ia, Atendimento Whatsapp e Site para Imobiliária | USD 500 - 1.000 · 19 propostas | 29/11 18:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-crm-com-ia-atendimento-whatsapp-e-site-para-imobiliaria) |
+| 85% | Freelancer.com | Part-Time Social Media Manager for AI SaaS Startup | INR 12500–37500 (fixo) · 11 propostas | 29/11 18:07 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Part-Time-Social-Media-Manager) |
 | 95% | Workana | Desenvolvimento de Automação de Conteúdo e Produtos para Instagram com Ia e Integração Make/N8n | USD 250 - 500 · 28 propostas | 29/11 16:22 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-conteudo-e-produtos-para-instagram-com-ia-e-integracao-make-n8n) |
 | 70% | Freelancer.com | Acquire AI Knowledge Search Platform | INR 12500–37500 (fixo) · 25 propostas | 29/11 15:01 | [Ver projeto](https://www.freelancer.com/projects/postgresql/Acquire-Knowledge-Search-Platform) |
 | 100% | Workana | Desenvolvimento de Sistema Web de Gestão de Empréstimos com Ia e Automação via Whatsapp | USD 1.000 - 3.000 · 20 propostas | 29/11 14:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-de-gestao-de-emprestimos-com-ia-e-automacao-via-whatsapp) |
@@ -75,7 +77,7 @@
 | 55% | Freelancer.com | Flutter/React Native App + Laravel REST API for Existing Job Portal | INR 12500–37500 (fixo) · 29 propostas | 29/11 14:07 | [Ver projeto](https://www.freelancer.com/projects/flutter/Flutter-React-Native-App-Laravel) |
 | 60% | Freelancer.com | Photocatalytic Water Splitting Lab Analysis | GBP 20–250 (fixo) · 16 propostas | 29/11 13:53 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Photocatalytic-Water-Splitting-Lab) |
 | 85% | Workana | Desenvolvimento de Chatbot com Ia para Atendimento Automatizado no Whatsapp | USD 100 - 250 · 26 propostas | 29/11 13:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-atendimento-automatizado-no-whatsapp-18) |
-| 60% | Freelancer.com | Crypto Trading Platform Development | INR 1250–2500 (por hora) · 12 propostas | 29/11 12:20 | [Ver projeto](https://www.freelancer.com/projects/api-developmet/Crypto-Trading-Platform-Development) |
+| 60% | Freelancer.com | Crypto Trading Platform Development | INR 1250–2500 (por hora) · 13 propostas | 29/11 12:20 | [Ver projeto](https://www.freelancer.com/projects/api-developmet/Crypto-Trading-Platform-Development) |
 | 65% | Freelancer.com | Build a Dockerized Product Catalog Manager with PostgreSQL, JSON Import Preview and Rollback | USD 250–750 (fixo) · 26 propostas | 29/11 10:29 | [Ver projeto](https://www.freelancer.com/projects/docker/Build-Dockerized-Product-Catalog-Manager) |
 | 70% | Freelancer.com | Proxy Full-Stack Interview Specialist | USD 250–750 (fixo) · 28 propostas | 29/11 09:53 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Proxy-Full-Stack-Interview-Specialist-40841274) |
 | 80% | Freelancer.com | AI WhatsApp Order Automation | INR 12500–37500 (fixo) · 24 propostas | 29/11 09:27 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/WhatsApp-Order-Automation) |
@@ -96,8 +98,6 @@
 | 60% | 99Freelas | API e integração do ChatGPT com a Shopee | Orçamento não informado · 28 propostas | 28/11 18:21 | [Ver projeto](https://www.99freelas.com.br/project/api-e-integracao-do-chatgpt-com-a-shopee-801712) |
 | 55% | Freelancer.com | PLC Programming for iAi Robo Cylinders | USD 15–25 (por hora) · 23 propostas | 28/11 18:12 | [Ver projeto](https://www.freelancer.com/projects/automation/PLC-Programming-for-iAi-Robo) |
 | 95% | Workana | Desenvolvimento de Plataforma de Comunidade e Gestão Acadêmica com Ia | USD 250 - 500 · 24 propostas | 28/11 17:57 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-comunidade-e-gestao-academica-com-ia) |
-| 55% | Freelancer.com | Instagram Growth for Dubai Page | INR 12000–18000 (fixo) · 28 propostas | 28/11 17:48 | [Ver projeto](https://www.freelancer.com/projects/instagram-marketing/Instagram-Growth-for-Dubai-Page) |
-| 80% | Freelancer.com | Integração da Api de Ia do Tokenroute.app ao sistema de verificação de carga | USD 250–750 (fixo) · 9 propostas | 28/11 17:44 | [Ver projeto](https://www.freelancer.com/projects/api-integration/Integra-Api-Tokenroute-app-sistema) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
