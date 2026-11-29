@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 05:15 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 29/11/2026 às 05:30 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 1863 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | Workana | Desenvolvimento de Aplicativos de Corrida para Motoristas e Passageiros | USD 500 - 1.000 · 21 propostas | 29/11 02:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativos-de-corrida-para-motoristas-e-passageiros) |
+| 70% | Workana | Desenvolvimento de Aplicativos de Corrida para Motoristas e Passageiros | USD 500 - 1.000 · 22 propostas | 29/11 02:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativos-de-corrida-para-motoristas-e-passageiros) |
 | 75% | Workana | Desenvolvimento de Bot para Balcão de Milhas com Sistema de Compra e Negociação | USD 100 - 250 · 18 propostas | 29/11 02:39 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-balcao-de-milhas-com-sistema-de-compra-e-negociacao) |
 | 70% | Freelancer.com | Build MedAspire EdTech Growth Platform | INR 37500–75000 (fixo) · 29 propostas | 28/11 23:54 | [Ver projeto](https://www.freelancer.com/projects/web-development/Build-MedAspire-EdTech-Growth-Platform) |
 | 70% | Freelancer.com | Create 60-Second Smart-Home Ad | AUD 250–750 (fixo) · 10 propostas | 28/11 23:44 | [Ver projeto](https://www.freelancer.com/projects/video-production/Create-Second-Smart-Home) |
