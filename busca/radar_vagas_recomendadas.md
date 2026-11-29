@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/11/2026 às 15:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1925 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 29/11/2026 às 15:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1928 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,12 +68,12 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 75% | Freelancer.com | Acquire AI Knowledge Search Platform | INR 12500–37500 (fixo) · 20 propostas | 29/11 15:01 | [Ver projeto](https://www.freelancer.com/projects/postgresql/Acquire-Knowledge-Search-Platform) |
-| 100% | Workana | Desenvolvimento de Sistema Web de Gestão de Empréstimos com Ia e Automação via Whatsapp | USD 1.000 - 3.000 · 14 propostas | 29/11 14:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-de-gestao-de-emprestimos-com-ia-e-automacao-via-whatsapp) |
-| 95% | Workana | Desenvolvimento de Sistema de Emissão de Notas Fiscais Eletrônicas via Whatsapp com Áudio e Texto | USD 100 - 250 · 24 propostas | 29/11 14:19 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-emissao-de-notas-fiscais-eletronicas-via-whatsapp-com-audio-e-texto) |
+| 70% | Freelancer.com | Acquire AI Knowledge Search Platform | INR 12500–37500 (fixo) · 25 propostas | 29/11 15:01 | [Ver projeto](https://www.freelancer.com/projects/postgresql/Acquire-Knowledge-Search-Platform) |
+| 100% | Workana | Desenvolvimento de Sistema Web de Gestão de Empréstimos com Ia e Automação via Whatsapp | USD 1.000 - 3.000 · 20 propostas | 29/11 14:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-de-gestao-de-emprestimos-com-ia-e-automacao-via-whatsapp) |
+| 95% | Workana | Desenvolvimento de Sistema de Emissão de Notas Fiscais Eletrônicas via Whatsapp com Áudio e Texto | USD 100 - 250 · 27 propostas | 29/11 14:19 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-emissao-de-notas-fiscais-eletronicas-via-whatsapp-com-audio-e-texto) |
 | 55% | Freelancer.com | Flutter/React Native App + Laravel REST API for Existing Job Portal | INR 12500–37500 (fixo) · 29 propostas | 29/11 14:07 | [Ver projeto](https://www.freelancer.com/projects/flutter/Flutter-React-Native-App-Laravel) |
 | 60% | Freelancer.com | Photocatalytic Water Splitting Lab Analysis | GBP 20–250 (fixo) · 16 propostas | 29/11 13:53 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Photocatalytic-Water-Splitting-Lab) |
-| 85% | Workana | Desenvolvimento de Chatbot com Ia para Atendimento Automatizado no Whatsapp | USD 100 - 250 · 22 propostas | 29/11 13:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-atendimento-automatizado-no-whatsapp-18) |
+| 85% | Workana | Desenvolvimento de Chatbot com Ia para Atendimento Automatizado no Whatsapp | USD 100 - 250 · 24 propostas | 29/11 13:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-atendimento-automatizado-no-whatsapp-18) |
 | 65% | Freelancer.com | Crypto Trading Platform Development | INR 1250–2500 (por hora) · 10 propostas | 29/11 12:20 | [Ver projeto](https://www.freelancer.com/projects/api-developmet/Crypto-Trading-Platform-Development) |
 | 65% | Freelancer.com | Build a Dockerized Product Catalog Manager with PostgreSQL, JSON Import Preview and Rollback | USD 250–750 (fixo) · 26 propostas | 29/11 10:29 | [Ver projeto](https://www.freelancer.com/projects/docker/Build-Dockerized-Product-Catalog-Manager) |
 | 70% | Freelancer.com | Proxy Full-Stack Interview Specialist | USD 250–750 (fixo) · 28 propostas | 29/11 09:53 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Proxy-Full-Stack-Interview-Specialist-40841274) |
