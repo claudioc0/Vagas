@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 08:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2031 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 30/11/2026 às 08:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2033 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 70% | Freelancer.com | Farsi Dari Pashto AI Reviewers | USD 30–250 (fixo) · 0 propostas | 30/11 07:09 | [Ver projeto](https://www.freelancer.com/projects/ai-auditing/Farsi-Dari-Pashto-Reviewers) |
-| 65% | Workana | Desenvolvimento de Aplicativo de Banco Digital 5m com Funcionalidades Completas | USD 100 - 250 · 6 propostas | 30/11 07:05 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-banco-digital-5m-com-funcionalidades-completas) |
+| 65% | Workana | Desenvolvimento de Aplicativo de Banco Digital 5m com Funcionalidades Completas | USD 100 - 250 · 8 propostas | 30/11 07:05 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-banco-digital-5m-com-funcionalidades-completas) |
 | 55% | Freelancer.com | LinkedIn Posting & Resume Sorting | USD 30–250 (fixo) · 29 propostas | 30/11 07:02 | [Ver projeto](https://www.freelancer.com/projects/linkedin/LinkedIn-Posting-Resume-Sorting) |
 | 80% | Workana | Orquestrador de Ia (construtor de produtos com Ia) — remoto, contrato de 1 ano | Más de USD 3.000 · 13 propostas | 30/11 06:49 | [Ver projeto](https://www.workana.com/job/orquestrador-de-ia-construtor-de-produtos-com-ia-remoto-contrato-de-1-ano) |
 | 80% | Workana | Desenvolvimento de Aplicativo Móvel Inteligente com Ia para Experiência Digital Otimizada | USD 100 - 250 · 16 propostas | 30/11 06:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-inteligente-com-ia-para-experiencia-digital-otimizada) |
