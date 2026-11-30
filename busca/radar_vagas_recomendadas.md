@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 12:00 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 30/11/2026 às 12:15 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 2058 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 55% | Workana | Desenvolvimento de Aplicativo Móvel Simples com Login de Usuário | USD 100 - 250 · 26 propostas | 30/11 11:08 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-simples-com-login-de-usuario) |
-| 65% | Workana | Automatização de Respostas no Whatsapp para Atendimento Empresarial Eficiente | USD 100 - 250 · 8 propostas | 30/11 10:00 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-para-atendimento-empresarial-eficiente) |
+| 60% | Workana | Automatização de Respostas no Whatsapp para Atendimento Empresarial Eficiente | USD 100 - 250 · 15 propostas | 30/11 10:00 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-para-atendimento-empresarial-eficiente) |
 | 70% | Freelancer.com | Automotive Services Booking Website | INR 12500–37500 (fixo) · 0 propostas | 30/11 10:00 | [Ver projeto](https://www.freelancer.com/projects/web-development/Automotive-Services-Booking-Website) |
 | 100% | Workana | Automatização de Respostas com Ia para Atendimento ao Cliente no Whatsapp | USD 100 - 250 · 13 propostas | 30/11 09:48 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-com-ia-para-atendimento-ao-cliente-no-whatsapp) |
 | 55% | Freelancer.com | Create 50 Social Media Profiles | GBP 20–250 (fixo) · 29 propostas | 30/11 08:43 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/Create-Social-Media-Profiles-40842775) |
@@ -79,7 +79,7 @@
 | 80% | Workana | Orquestrador de Ia (construtor de produtos com Ia) — remoto, contrato de 1 ano | Más de USD 3.000 · 17 propostas | 30/11 06:49 | [Ver projeto](https://www.workana.com/job/orquestrador-de-ia-construtor-de-produtos-com-ia-remoto-contrato-de-1-ano) |
 | 75% | Workana | Desenvolvimento de Aplicativo Móvel Inteligente com Ia para Experiência Digital Otimizada | USD 100 - 250 · 27 propostas | 30/11 06:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-inteligente-com-ia-para-experiencia-digital-otimizada) |
 | 55% | Freelancer.com | Delhi Ka.Sha Web & Blender Fixes | INR 12500–37500 (fixo) · 26 propostas | 30/11 06:33 | [Ver projeto](https://www.freelancer.com/projects/web-development/Delhi-Sha-Web-Blender-Fixes) |
-| 55% | Freelancer.com | Indian Used-Car Data Compilation | INR 12500–37500 (fixo) · 21 propostas | 30/11 05:44 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Indian-Used-Car-Data-Compilation) |
+| 55% | Freelancer.com | Indian Used-Car Data Compilation | INR 12500–37500 (fixo) · 22 propostas | 30/11 05:44 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Indian-Used-Car-Data-Compilation) |
 | 60% | Freelancer.com | AI-Powered Travel Instagram Manager | INR 12500–37500 (fixo) · 30 propostas | 30/11 05:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Powered-Travel-Instagram-Manager) |
 | 65% | Freelancer.com | Childcare Social Posts & Blogs | AUD 25–50 (por hora) · 14 propostas | 30/11 05:40 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Childcare-Social-Posts-Blogs) |
 | 80% | Freelancer.com | SENIOR MACHINE LEARNING ENGINEER | USD 15–25 (por hora) · 19 propostas | 30/11 04:29 | [Ver projeto](https://www.freelancer.com/projects/artificial-intelligence/SENIOR-MACHINE-LEARNING-ENGINEER-40842408) |
@@ -88,11 +88,11 @@
 | 55% | Freelancer.com | DMARC Rollout Case Study Consultation | USD 25–50 (por hora) · 30 propostas | 30/11 03:42 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/DMARC-Rollout-Case-Study-Consultation) |
 | 60% | Workana | Desenvolvimento de Robô Automático para Trading de Opções Binárias | USD 1.000 - 3.000 · 26 propostas | 30/11 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-automatico-para-trading-de-opcoes-binarias) |
 | 70% | 99Freelas | Sistema web de controle de estoque para hamburgueria | Orçamento não informado · 3 propostas | 30/11 00:56 | [Ver projeto](https://www.99freelas.com.br/project/sistema-web-de-controle-de-estoque-para-hamburgueria-801907) |
-| 60% | Freelancer.com | VIN & Plate Owner Lookup | USD 10–1000 (fixo) · 12 propostas | 30/11 00:33 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup) |
+| 60% | Freelancer.com | VIN & Plate Owner Lookup | USD 10–1000 (fixo) · 13 propostas | 30/11 00:33 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup) |
 | 60% | Workana | Contratação de Especialistas em Inteligência Artificial para Gravação de Cursos Online | USD 500 - 1.000 · pagamento verificado · 29 propostas | 29/11 23:32 | [Ver projeto](https://www.workana.com/job/contratacao-de-especialistas-em-inteligencia-artificial-para-gravacao-de-cursos-online) |
 | 100% | Workana | Implementação de Atendente Virtual com Ia para Automação de Atendimento via Whatsapp | USD 500 - 1.000 · 27 propostas | 29/11 23:29 | [Ver projeto](https://www.workana.com/job/implementacao-de-atendente-virtual-com-ia-para-automacao-de-atendimento-via-whatsapp) |
 | 95% | Workana | Desenvolvimento de Agente de Ia para Whatsapp com N8n + Chatgpt —Automação e Atendimento Inteligente | USD 100 - 250 · 30 propostas | 29/11 23:28 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-com-n8n-chatgpt-automacao-e-atendimento-inteligente) |
-| 80% | Freelancer.com | Mexican Spanish AI Interview Support | EUR 30–250 (fixo) · 7 propostas | 29/11 23:13 | [Ver projeto](https://www.freelancer.com/projects/english-translation/Mexican-Spanish-Interview-Support) |
+| 80% | Freelancer.com | Mexican Spanish AI Interview Support | EUR 30–250 (fixo) · 8 propostas | 29/11 23:13 | [Ver projeto](https://www.freelancer.com/projects/english-translation/Mexican-Spanish-Interview-Support) |
 | 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 6 propostas | 29/11 22:42 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801889) |
 | 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 1 propostas | 29/11 22:35 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801887) |
 | 55% | Freelancer.com | Saudi Consumer Phone List Needed | USD 30–250 (fixo) · 30 propostas | 29/11 21:20 | [Ver projeto](https://www.freelancer.com/projects/data-collection/Saudi-Consumer-Phone-List-Needed) |
