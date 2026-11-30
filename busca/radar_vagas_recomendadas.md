@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 21:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2198 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 30/11/2026 às 21:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2200 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -70,10 +70,10 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 95% | Workana | Automação e Integração de E-commerce (Wix, Dsers, Crm, Ia) para Crescimento Profissional | USD 100 - 250 · 25 propostas | 30/11 20:52 | [Ver projeto](https://www.workana.com/job/automacao-e-integracao-de-e-commerce-wix-dsers-crm-ia-para-crescimento-profissional) |
 | 60% | Workana | Desenvolvimento de Aplicativo Android: Samsung Turbo Ia para Otimização de Desempenho | USD 100 - 250 · 27 propostas | 30/11 20:43 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-android-samsung-turbo-ia-para-otimizacao-de-desempenho) |
-| 60% | Freelancer.com | Fresh Verified Homeowner Leads Needed | USD 30–250 (fixo) · 16 propostas | 30/11 20:35 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed) |
+| 60% | Freelancer.com | Fresh Verified Homeowner Leads Needed | USD 30–250 (fixo) · 17 propostas | 30/11 20:35 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed) |
 | 70% | Freelancer.com | Remote AI Project Assistant Opportunities | USD 750–1500 (fixo) · 30 propostas | 30/11 20:21 | [Ver projeto](https://www.freelancer.com/projects/ai-app-development/Remote-Project-Assistant-Opportunities) |
 | 80% | Freelancer.com | AI Enhancement for Existing Websites | INR 75000–150000 (fixo) · 26 propostas | 30/11 19:42 | [Ver projeto](https://www.freelancer.com/projects/web-development/Enhancement-for-Existing-Websites) |
-| 65% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 11 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
+| 65% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 12 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
 | 55% | Freelancer.com | Colour Trading App & Website | INR 12500–37500 (fixo) · 26 propostas | 30/11 18:49 | [Ver projeto](https://www.freelancer.com/projects/ios/Colour-Trading-App-Website) |
 | 55% | Freelancer.com | Complete Zoho Recruit Setup | INR 12500–37500 (fixo) · 30 propostas | 30/11 18:02 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Complete-Zoho-Recruit-Setup) |
 | 100% | Workana | Bpo financeiro | USD 100 - 250 · 7 propostas | 30/11 17:58 | [Ver projeto](https://www.workana.com/job/bpo-financeiro-38) |
