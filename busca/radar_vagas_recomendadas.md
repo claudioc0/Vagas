@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 20:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2193 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 30/11/2026 às 21:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2198 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,7 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | Fresh Verified Homeowner Leads Needed | USD 30–250 (fixo) · 15 propostas | 30/11 20:35 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed) |
+| 95% | Workana | Automação e Integração de E-commerce (Wix, Dsers, Crm, Ia) para Crescimento Profissional | USD 100 - 250 · 25 propostas | 30/11 20:52 | [Ver projeto](https://www.workana.com/job/automacao-e-integracao-de-e-commerce-wix-dsers-crm-ia-para-crescimento-profissional) |
+| 60% | Workana | Desenvolvimento de Aplicativo Android: Samsung Turbo Ia para Otimização de Desempenho | USD 100 - 250 · 27 propostas | 30/11 20:43 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-android-samsung-turbo-ia-para-otimizacao-de-desempenho) |
+| 60% | Freelancer.com | Fresh Verified Homeowner Leads Needed | USD 30–250 (fixo) · 16 propostas | 30/11 20:35 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed) |
 | 70% | Freelancer.com | Remote AI Project Assistant Opportunities | USD 750–1500 (fixo) · 30 propostas | 30/11 20:21 | [Ver projeto](https://www.freelancer.com/projects/ai-app-development/Remote-Project-Assistant-Opportunities) |
 | 80% | Freelancer.com | AI Enhancement for Existing Websites | INR 75000–150000 (fixo) · 26 propostas | 30/11 19:42 | [Ver projeto](https://www.freelancer.com/projects/web-development/Enhancement-for-Existing-Websites) |
 | 65% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 11 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
@@ -96,8 +98,6 @@
 | 55% | Freelancer.com | Create 50 Social Media Profiles | GBP 20–250 (fixo) · 29 propostas | 30/11 08:43 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/Create-Social-Media-Profiles-40842775) |
 | 70% | Freelancer.com | Farsi Dari Pashto AI Reviewers | USD 30–250 (fixo) · 1 propostas | 30/11 07:09 | [Ver projeto](https://www.freelancer.com/projects/ai-auditing/Farsi-Dari-Pashto-Reviewers) |
 | 60% | Workana | Desenvolvimento de Aplicativo de Banco Digital 5m com Funcionalidades Completas | USD 100 - 250 · 18 propostas | 30/11 07:05 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-banco-digital-5m-com-funcionalidades-completas) |
-| 55% | Freelancer.com | LinkedIn Posting & Resume Sorting | USD 30–250 (fixo) · 29 propostas | 30/11 07:02 | [Ver projeto](https://www.freelancer.com/projects/linkedin/LinkedIn-Posting-Resume-Sorting) |
-| 80% | Workana | Orquestrador de Ia (construtor de produtos com Ia) — remoto, contrato de 1 ano | Más de USD 3.000 · 17 propostas | 30/11 06:49 | [Ver projeto](https://www.workana.com/job/orquestrador-de-ia-construtor-de-produtos-com-ia-remoto-contrato-de-1-ano) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
