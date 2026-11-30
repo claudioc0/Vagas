@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 12:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 30/11/2026 às 12:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 2060 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -68,9 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 85% | Workana | Desenvolvimento de Bot de Resposta Automática com Ia para Whatsapp | USD 250 - 500 · 24 propostas | 30/11 12:12 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-resposta-automatica-com-ia-para-whatsapp-2) |
+| 85% | Workana | Desenvolvimento de Bot de Resposta Automática com Ia para Whatsapp | USD 250 - 500 · 30 propostas | 30/11 12:12 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-resposta-automatica-com-ia-para-whatsapp-2) |
 | 55% | Workana | Desenvolvimento de Aplicativo Móvel Simples com Login de Usuário | USD 100 - 250 · 26 propostas | 30/11 11:08 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-simples-com-login-de-usuario) |
-| 60% | Workana | Automatização de Respostas no Whatsapp para Atendimento Empresarial Eficiente | USD 100 - 250 · 18 propostas | 30/11 10:00 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-para-atendimento-empresarial-eficiente) |
+| 60% | Workana | Automatização de Respostas no Whatsapp para Atendimento Empresarial Eficiente | USD 100 - 250 · 20 propostas | 30/11 10:00 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-para-atendimento-empresarial-eficiente) |
 | 70% | Freelancer.com | Automotive Services Booking Website | INR 12500–37500 (fixo) · 0 propostas | 30/11 10:00 | [Ver projeto](https://www.freelancer.com/projects/web-development/Automotive-Services-Booking-Website) |
 | 100% | Workana | Automatização de Respostas com Ia para Atendimento ao Cliente no Whatsapp | USD 100 - 250 · 13 propostas | 30/11 09:48 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-com-ia-para-atendimento-ao-cliente-no-whatsapp) |
 | 55% | Freelancer.com | Create 50 Social Media Profiles | GBP 20–250 (fixo) · 29 propostas | 30/11 08:43 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/Create-Social-Media-Profiles-40842775) |
