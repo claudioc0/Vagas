@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 09:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2038 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 30/11/2026 às 09:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2040 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -70,10 +70,10 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 55% | Freelancer.com | Create 50 Social Media Profiles | GBP 20–250 (fixo) · 29 propostas | 30/11 08:43 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/Create-Social-Media-Profiles-40842775) |
 | 70% | Freelancer.com | Farsi Dari Pashto AI Reviewers | USD 30–250 (fixo) · 0 propostas | 30/11 07:09 | [Ver projeto](https://www.freelancer.com/projects/ai-auditing/Farsi-Dari-Pashto-Reviewers) |
-| 60% | Workana | Desenvolvimento de Aplicativo de Banco Digital 5m com Funcionalidades Completas | USD 100 - 250 · 12 propostas | 30/11 07:05 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-banco-digital-5m-com-funcionalidades-completas) |
+| 60% | Workana | Desenvolvimento de Aplicativo de Banco Digital 5m com Funcionalidades Completas | USD 100 - 250 · 14 propostas | 30/11 07:05 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-banco-digital-5m-com-funcionalidades-completas) |
 | 55% | Freelancer.com | LinkedIn Posting & Resume Sorting | USD 30–250 (fixo) · 29 propostas | 30/11 07:02 | [Ver projeto](https://www.freelancer.com/projects/linkedin/LinkedIn-Posting-Resume-Sorting) |
 | 80% | Workana | Orquestrador de Ia (construtor de produtos com Ia) — remoto, contrato de 1 ano | Más de USD 3.000 · 15 propostas | 30/11 06:49 | [Ver projeto](https://www.workana.com/job/orquestrador-de-ia-construtor-de-produtos-com-ia-remoto-contrato-de-1-ano) |
-| 80% | Workana | Desenvolvimento de Aplicativo Móvel Inteligente com Ia para Experiência Digital Otimizada | USD 100 - 250 · 20 propostas | 30/11 06:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-inteligente-com-ia-para-experiencia-digital-otimizada) |
+| 75% | Workana | Desenvolvimento de Aplicativo Móvel Inteligente com Ia para Experiência Digital Otimizada | USD 100 - 250 · 21 propostas | 30/11 06:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-inteligente-com-ia-para-experiencia-digital-otimizada) |
 | 55% | Freelancer.com | Delhi Ka.Sha Web & Blender Fixes | INR 12500–37500 (fixo) · 26 propostas | 30/11 06:33 | [Ver projeto](https://www.freelancer.com/projects/web-development/Delhi-Sha-Web-Blender-Fixes) |
 | 55% | Freelancer.com | Indian Used-Car Data Compilation | INR 12500–37500 (fixo) · 21 propostas | 30/11 05:44 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Indian-Used-Car-Data-Compilation) |
 | 60% | Freelancer.com | AI-Powered Travel Instagram Manager | INR 12500–37500 (fixo) · 30 propostas | 30/11 05:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Powered-Travel-Instagram-Manager) |
@@ -84,7 +84,7 @@
 | 55% | Freelancer.com | DMARC Rollout Case Study Consultation | USD 25–50 (por hora) · 29 propostas | 30/11 03:42 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/DMARC-Rollout-Case-Study-Consultation) |
 | 60% | Workana | Desenvolvimento de Robô Automático para Trading de Opções Binárias | USD 1.000 - 3.000 · 26 propostas | 30/11 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-automatico-para-trading-de-opcoes-binarias) |
 | 70% | 99Freelas | Sistema web de controle de estoque para hamburgueria | Orçamento não informado · 3 propostas | 30/11 00:56 | [Ver projeto](https://www.99freelas.com.br/project/sistema-web-de-controle-de-estoque-para-hamburgueria-801907) |
-| 65% | Freelancer.com | VIN & Plate Owner Lookup | USD 10–1000 (fixo) · 10 propostas | 30/11 00:33 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup) |
+| 60% | Freelancer.com | VIN & Plate Owner Lookup | USD 10–1000 (fixo) · 11 propostas | 30/11 00:33 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup) |
 | 60% | Workana | Contratação de Especialistas em Inteligência Artificial para Gravação de Cursos Online | USD 500 - 1.000 · pagamento verificado · 29 propostas | 29/11 23:32 | [Ver projeto](https://www.workana.com/job/contratacao-de-especialistas-em-inteligencia-artificial-para-gravacao-de-cursos-online) |
 | 100% | Workana | Implementação de Atendente Virtual com Ia para Automação de Atendimento via Whatsapp | USD 500 - 1.000 · 27 propostas | 29/11 23:29 | [Ver projeto](https://www.workana.com/job/implementacao-de-atendente-virtual-com-ia-para-automacao-de-atendimento-via-whatsapp) |
 | 95% | Workana | Desenvolvimento de Agente de Ia para Whatsapp com N8n + Chatgpt —Automação e Atendimento Inteligente | USD 100 - 250 · 30 propostas | 29/11 23:28 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-com-n8n-chatgpt-automacao-e-atendimento-inteligente) |
