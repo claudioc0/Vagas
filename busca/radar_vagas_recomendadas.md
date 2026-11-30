@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 08:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2030 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 30/11/2026 às 08:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2031 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -75,7 +75,7 @@
 | 80% | Workana | Desenvolvimento de Aplicativo Móvel Inteligente com Ia para Experiência Digital Otimizada | USD 100 - 250 · 16 propostas | 30/11 06:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-inteligente-com-ia-para-experiencia-digital-otimizada) |
 | 55% | Freelancer.com | Delhi Ka.Sha Web & Blender Fixes | INR 12500–37500 (fixo) · 26 propostas | 30/11 06:33 | [Ver projeto](https://www.freelancer.com/projects/web-development/Delhi-Sha-Web-Blender-Fixes) |
 | 60% | Freelancer.com | Indian Used-Car Data Compilation | INR 12500–37500 (fixo) · 20 propostas | 30/11 05:44 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Indian-Used-Car-Data-Compilation) |
-| 60% | Freelancer.com | AI-Powered Travel Instagram Manager | INR 12500–37500 (fixo) · 28 propostas | 30/11 05:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Powered-Travel-Instagram-Manager) |
+| 60% | Freelancer.com | AI-Powered Travel Instagram Manager | INR 12500–37500 (fixo) · 30 propostas | 30/11 05:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Powered-Travel-Instagram-Manager) |
 | 65% | Freelancer.com | Childcare Social Posts & Blogs | AUD 25–50 (por hora) · 14 propostas | 30/11 05:40 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Childcare-Social-Posts-Blogs) |
 | 80% | Freelancer.com | SENIOR MACHINE LEARNING ENGINEER | USD 15–25 (por hora) · 19 propostas | 30/11 04:29 | [Ver projeto](https://www.freelancer.com/projects/artificial-intelligence/SENIOR-MACHINE-LEARNING-ENGINEER-40842408) |
 | 60% | Freelancer.com | AI Futuristic Sci-Fi Short Film | USD 15–25 (por hora) · 25 propostas | 30/11 04:22 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/Futuristic-Sci-Short-Film) |
