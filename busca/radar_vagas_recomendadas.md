@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 05:45 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 30/11/2026 às 06:00 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 2016 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -68,11 +68,11 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Freelancer.com | Indian Used-Car Data Compilation | INR 12500–37500 (fixo) · 5 propostas | 30/11 05:44 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Indian-Used-Car-Data-Compilation) |
-| 70% | Freelancer.com | AI-Powered Travel Instagram Manager | INR 12500–37500 (fixo) · 9 propostas | 30/11 05:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Powered-Travel-Instagram-Manager) |
+| 60% | Freelancer.com | Indian Used-Car Data Compilation | INR 12500–37500 (fixo) · 14 propostas | 30/11 05:44 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Indian-Used-Car-Data-Compilation) |
+| 65% | Freelancer.com | AI-Powered Travel Instagram Manager | INR 12500–37500 (fixo) · 17 propostas | 30/11 05:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Powered-Travel-Instagram-Manager) |
 | 65% | Freelancer.com | Childcare Social Posts & Blogs | AUD 25–50 (por hora) · 14 propostas | 30/11 05:40 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Childcare-Social-Posts-Blogs) |
 | 80% | Freelancer.com | SENIOR MACHINE LEARNING ENGINEER | USD 15–25 (por hora) · 19 propostas | 30/11 04:29 | [Ver projeto](https://www.freelancer.com/projects/artificial-intelligence/SENIOR-MACHINE-LEARNING-ENGINEER-40842408) |
-| 65% | Freelancer.com | AI Futuristic Sci-Fi Short Film | USD 15–25 (por hora) · 18 propostas | 30/11 04:22 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/Futuristic-Sci-Short-Film) |
+| 65% | Freelancer.com | AI Futuristic Sci-Fi Short Film | USD 15–25 (por hora) · 19 propostas | 30/11 04:22 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/Futuristic-Sci-Short-Film) |
 | 55% | Freelancer.com | Clean Up Inventory Spreadsheet | INR 12500–37500 (fixo) · 30 propostas | 30/11 04:20 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Clean-Inventory-Spreadsheet) |
 | 55% | Freelancer.com | DMARC Rollout Case Study Consultation | USD 25–50 (por hora) · 25 propostas | 30/11 03:42 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/DMARC-Rollout-Case-Study-Consultation) |
 | 60% | Workana | Desenvolvimento de Robô Automático para Trading de Opções Binárias | USD 1.000 - 3.000 · 26 propostas | 30/11 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-automatico-para-trading-de-opcoes-binarias) |
