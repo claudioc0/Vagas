@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 19:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2172 vagas | **Elegíveis (Score >= 60):** 82 vagas
+> **Última Atualização:** 30/11/2026 às 19:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2173 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -35,6 +35,7 @@
 | **85%** | KPMG | Analista de IA Junior - Aplicada ao Mercado Financeiro | Remoto | `IA/LLM` | [Candidatar-se](https://kpmg.inhire.app/vagas/e63d02d2-3044-4b1a-976b-eb8a097329b8/analista-de-ia-junior-aplicada-ao-mercado-financeiro) |
 | **85%** | Fast2Mine | Analista de Testes e Qualidade Júnior | Remoto | `Python` | [Candidatar-se](https://fast2mine.vagas.solides.com.br/vaga/951758?origem=remotar) |
 | **85%** | BIP Brasil | Desenvolvedor Full Stack Júnior | Remoto | `IA/LLM` | [Candidatar-se](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ4NDksInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
+| **80%** | Orizon | Engenheiro de Dados Júnior | Remoto | `SQL` | [Candidatar-se](https://orizon.inhire.app/vagas/b7a7ae31-b508-46da-8751-25d109879293/engenheiro-de-dados-junior) |
 | **80%** | mazzatech | 3762: Desenvolvedor(a) Full Stack Júnior – PHP | Remoto | `React` | [Candidatar-se](https://mazzatech.inhire.app/vagas/aa9cc8b0-d04f-4626-8b27-c9eccc704d6c/3762-desenvolvedora-full-stack-junior-php) |
 | **80%** | Smart NX | Desenvolvedor Back-end Jr. | Remoto | `Node.js` | [Candidatar-se](https://smartnx.gupy.io/job/eyJqb2JJZCI6MTI4OTcxMjEsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **80%** | Grupo SysMap | Analista de Governança de Dados JR | Remoto | `SQL` | [Candidatar-se](https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI4NzkzNTMsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
@@ -58,7 +59,6 @@
 | **70%** | Celcoin | Software Engineer PHP - Júnior | Remoto | `-` | [Candidatar-se](https://celcoin.inhire.app/vagas/3d9c8a59-a428-4e60-bdd1-3e458b697a5e/software-engineer-php-junior) |
 | **70%** | MJV | Trainee de Qualidade (QA / Testes) | Remoto | `-` | [Candidatar-se](https://mjv.inhire.app/vagas/b4a56dc7-cb0e-454d-a1a7-8f597be5272f/trainee-de-qualidade-qa-testes) |
 | **70%** | EVT | Desenvolvedor Tosca Júnior | Remoto | `-` | [Candidatar-se](https://jobs.quickin.io/evtit/jobs/6afedb9296ed470013c97a41?utm_source=remotar) |
-| **70%** | Evoluservices | Analista de Testes e QA Júnior | Remoto | `-` | [Candidatar-se](https://evoluservices.gupy.io/job/eyJqb2JJZCI6MTI5MjA2NjYsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 
 ---
 
@@ -71,7 +71,7 @@
 | 55% | Freelancer.com | Colour Trading App & Website | INR 12500–37500 (fixo) · 26 propostas | 30/11 18:49 | [Ver projeto](https://www.freelancer.com/projects/ios/Colour-Trading-App-Website) |
 | 55% | Freelancer.com | Complete Zoho Recruit Setup | INR 12500–37500 (fixo) · 30 propostas | 30/11 18:02 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Complete-Zoho-Recruit-Setup) |
 | 100% | Workana | Bpo financeiro | USD 100 - 250 · 7 propostas | 30/11 17:58 | [Ver projeto](https://www.workana.com/job/bpo-financeiro-38) |
-| 60% | 99Freelas | Configuração de NAS e dublagem por IA | Orçamento não informado · 27 propostas | 30/11 17:51 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-de-nas-e-dublagem-por-ia-802049) |
+| 60% | 99Freelas | Configuração de NAS e dublagem por IA | Orçamento não informado · 28 propostas | 30/11 17:51 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-de-nas-e-dublagem-por-ia-802049) |
 | 70% | 99Freelas | Automação de assistente com IA no WhatsApp: Make, OpenAI e Google Sheets | Orçamento não informado · 30 propostas | 30/11 17:49 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-assistente-com-ia-no-whatsapp-make-openai-e-google-sheets-802047) |
 | 70% | 99Freelas | Desenvolvimento de Prontuário React com Inteligência Artificial | Orçamento não informado · 24 propostas | 30/11 17:32 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-prontuario-react-com-inteligencia-artificial-802042) |
 | 80% | Freelancer.com | Remote AI Automation Appointment Setter | EUR 20000–50000 (fixo) · 10 propostas | 30/11 17:05 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Remote-Automation-Appointment-Setter) |
