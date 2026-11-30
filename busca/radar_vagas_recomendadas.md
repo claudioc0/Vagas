@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 00:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1979 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 30/11/2026 às 01:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1985 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,14 +68,15 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Freelancer.com | VIN & Plate Owner Lookup | USD 10–1000 (fixo) · 7 propostas | 30/11 00:33 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup) |
+| 70% | 99Freelas | Sistema web de controle de estoque para hamburgueria | Orçamento não informado · 3 propostas | 30/11 00:56 | [Ver projeto](https://www.99freelas.com.br/project/sistema-web-de-controle-de-estoque-para-hamburgueria-801907) |
+| 65% | Freelancer.com | VIN & Plate Owner Lookup | USD 10–1000 (fixo) · 8 propostas | 30/11 00:33 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup) |
 | 60% | Workana | Contratação de Especialistas em Inteligência Artificial para Gravação de Cursos Online | USD 500 - 1.000 · pagamento verificado · 29 propostas | 29/11 23:32 | [Ver projeto](https://www.workana.com/job/contratacao-de-especialistas-em-inteligencia-artificial-para-gravacao-de-cursos-online) |
 | 100% | Workana | Implementação de Atendente Virtual com Ia para Automação de Atendimento via Whatsapp | USD 500 - 1.000 · 27 propostas | 29/11 23:29 | [Ver projeto](https://www.workana.com/job/implementacao-de-atendente-virtual-com-ia-para-automacao-de-atendimento-via-whatsapp) |
-| 95% | Workana | Desenvolvimento de Agente de Ia para Whatsapp com N8n + Chatgpt —Automação e Atendimento Inteligente | USD 100 - 250 · 26 propostas | 29/11 23:28 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-com-n8n-chatgpt-automacao-e-atendimento-inteligente) |
+| 95% | Workana | Desenvolvimento de Agente de Ia para Whatsapp com N8n + Chatgpt —Automação e Atendimento Inteligente | USD 100 - 250 · 28 propostas | 29/11 23:28 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-com-n8n-chatgpt-automacao-e-atendimento-inteligente) |
 | 80% | Freelancer.com | Mexican Spanish AI Interview Support | EUR 30–250 (fixo) · 6 propostas | 29/11 23:13 | [Ver projeto](https://www.freelancer.com/projects/english-translation/Mexican-Spanish-Interview-Support) |
 | 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 6 propostas | 29/11 22:42 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801889) |
 | 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 1 propostas | 29/11 22:35 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801887) |
-| 60% | Freelancer.com | Saudi Consumer Phone List Needed | USD 30–250 (fixo) · 20 propostas | 29/11 21:20 | [Ver projeto](https://www.freelancer.com/projects/data-collection/Saudi-Consumer-Phone-List-Needed) |
+| 55% | Freelancer.com | Saudi Consumer Phone List Needed | USD 30–250 (fixo) · 21 propostas | 29/11 21:20 | [Ver projeto](https://www.freelancer.com/projects/data-collection/Saudi-Consumer-Phone-List-Needed) |
 | 85% | Workana | Desenvolvimento de Sistema de Respostas Automáticas com Ia para Whatsapp | USD 250 - 500 · 26 propostas | 29/11 20:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-respostas-automaticas-com-ia-para-whatsapp-285) |
 | 85% | Workana | Desenvolvimento de Sistema de Respostas Automatizadas para Educação Inovadora | USD 250 - 500 · 30 propostas | 29/11 20:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-respostas-automatizadas-para-educacao-inovadora) |
 | 100% | Workana | Desenvolvedor Full-Stack para Plataforma Saas de Chatbots Inteligentes para Whatsapp com Ia | USD 250 - 500 · 29 propostas | 29/11 19:54 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-para-plataforma-saas-de-chatbots-inteligentes-para-whatsapp-com-ia) |
@@ -97,7 +98,6 @@
 | 60% | Freelancer.com | Full-Stack / AI Developer & Growth Specialist for SwapLearn Platform (  Smart Hiring, Talent Assessments, Project-Based Hiring & Freelance Marketplace) (Project Available on Google -  swaplearn.me) | USD 250–750 (fixo) · 25 propostas | 29/11 07:41 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Full-Stack-Developer-Growth-Specialist) |
 | 55% | Freelancer.com | Service-Selling Mobile App Development -- 2 | USD 15–25 (por hora) · 29 propostas | 29/11 06:51 | [Ver projeto](https://www.freelancer.com/projects/flutter/Service-Selling-Mobile-App-Development) |
 | 55% | Workana | Especialista em Automação Financeira com Make/N8n e Integração de Apis (Conta Azul, Asaas) | USD 250 - 500 · 30 propostas | 29/11 06:15 | [Ver projeto](https://www.workana.com/job/especialista-em-automacao-financeira-com-make-n8n-e-integracao-de-apis-conta-azul-asaas) |
-| 85% | Freelancer.com | Python Machine Learning Pipeline, Jupyter Notebook & Analysis Report | USD 30–250 (fixo) · 28 propostas | 29/11 06:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Python-Machine-Learning-Pipeline-Jupyter) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
