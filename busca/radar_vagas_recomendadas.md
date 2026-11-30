@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 21:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2200 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 30/11/2026 às 21:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2203 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -70,7 +70,7 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 95% | Workana | Automação e Integração de E-commerce (Wix, Dsers, Crm, Ia) para Crescimento Profissional | USD 100 - 250 · 25 propostas | 30/11 20:52 | [Ver projeto](https://www.workana.com/job/automacao-e-integracao-de-e-commerce-wix-dsers-crm-ia-para-crescimento-profissional) |
 | 60% | Workana | Desenvolvimento de Aplicativo Android: Samsung Turbo Ia para Otimização de Desempenho | USD 100 - 250 · 27 propostas | 30/11 20:43 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-android-samsung-turbo-ia-para-otimizacao-de-desempenho) |
-| 60% | Freelancer.com | Fresh Verified Homeowner Leads Needed | USD 30–250 (fixo) · 17 propostas | 30/11 20:35 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed) |
+| 60% | Freelancer.com | Fresh Verified Homeowner Leads Needed | USD 30–250 (fixo) · 18 propostas | 30/11 20:35 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed) |
 | 70% | Freelancer.com | Remote AI Project Assistant Opportunities | USD 750–1500 (fixo) · 30 propostas | 30/11 20:21 | [Ver projeto](https://www.freelancer.com/projects/ai-app-development/Remote-Project-Assistant-Opportunities) |
 | 80% | Freelancer.com | AI Enhancement for Existing Websites | INR 75000–150000 (fixo) · 26 propostas | 30/11 19:42 | [Ver projeto](https://www.freelancer.com/projects/web-development/Enhancement-for-Existing-Websites) |
 | 65% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 12 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
