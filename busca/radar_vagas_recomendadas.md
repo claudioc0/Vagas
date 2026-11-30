@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 15:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2099 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 30/11/2026 às 15:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2105 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,6 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | Freelancer.com | Social Messaging App Clone - 30/11/2026 10:32 EST | INR 12500–37500 (fixo) · 12 propostas | 30/11 15:44 | [Ver projeto](https://www.freelancer.com/projects/android/Social-Messaging-App-Clone-EST) |
+| 60% | Freelancer.com | Copy Data into Excel | INR 12500–37500 (fixo) · 14 propostas | 30/11 15:38 | [Ver projeto](https://www.freelancer.com/projects/data-management/Copy-Data-into-Excel) |
 | 70% | Freelancer.com | Bulk Claude Subscriptions for Vietnam | USD 50000–100000 (fixo) · 1 propostas | 30/11 14:37 | [Ver projeto](https://www.freelancer.com/projects/software-sales/Bulk-Claude-Subscriptions-for-Vietnam) |
 | 60% | Freelancer.com | E-Commerce Store with Smart Automation | USD 30–250 (fixo) · 13 propostas | 30/11 14:29 | [Ver projeto](https://www.freelancer.com/projects/web-development/Commerce-Store-with-Smart-Automation) |
 | 55% | Freelancer.com | Excel Plastic Shop Management System | INR 12000–13500 (fixo) · 27 propostas | 30/11 13:56 | [Ver projeto](https://www.freelancer.com/projects/data-management/Excel-Plastic-Shop-Management-System) |
@@ -96,8 +98,6 @@
 | 60% | Freelancer.com | VIN & Plate Owner Lookup | USD 10–1000 (fixo) · 14 propostas | 30/11 00:33 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup) |
 | 60% | Workana | Contratação de Especialistas em Inteligência Artificial para Gravação de Cursos Online | USD 500 - 1.000 · pagamento verificado · 29 propostas | 29/11 23:32 | [Ver projeto](https://www.workana.com/job/contratacao-de-especialistas-em-inteligencia-artificial-para-gravacao-de-cursos-online) |
 | 100% | Workana | Implementação de Atendente Virtual com Ia para Automação de Atendimento via Whatsapp | USD 500 - 1.000 · 27 propostas | 29/11 23:29 | [Ver projeto](https://www.workana.com/job/implementacao-de-atendente-virtual-com-ia-para-automacao-de-atendimento-via-whatsapp) |
-| 95% | Workana | Desenvolvimento de Agente de Ia para Whatsapp com N8n + Chatgpt —Automação e Atendimento Inteligente | USD 100 - 250 · 30 propostas | 29/11 23:28 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-com-n8n-chatgpt-automacao-e-atendimento-inteligente) |
-| 80% | Freelancer.com | Mexican Spanish AI Interview Support | EUR 30–250 (fixo) · 8 propostas | 29/11 23:13 | [Ver projeto](https://www.freelancer.com/projects/english-translation/Mexican-Spanish-Interview-Support) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
