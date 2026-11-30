@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 19:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2179 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 30/11/2026 às 20:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2181 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -69,11 +69,11 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 80% | Freelancer.com | AI Enhancement for Existing Websites | INR 75000–150000 (fixo) · 26 propostas | 30/11 19:42 | [Ver projeto](https://www.freelancer.com/projects/web-development/Enhancement-for-Existing-Websites) |
-| 70% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 4 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
+| 70% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 8 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
 | 55% | Freelancer.com | Colour Trading App & Website | INR 12500–37500 (fixo) · 26 propostas | 30/11 18:49 | [Ver projeto](https://www.freelancer.com/projects/ios/Colour-Trading-App-Website) |
 | 55% | Freelancer.com | Complete Zoho Recruit Setup | INR 12500–37500 (fixo) · 30 propostas | 30/11 18:02 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Complete-Zoho-Recruit-Setup) |
 | 100% | Workana | Bpo financeiro | USD 100 - 250 · 7 propostas | 30/11 17:58 | [Ver projeto](https://www.workana.com/job/bpo-financeiro-38) |
-| 60% | 99Freelas | Configuração de NAS e dublagem por IA | Orçamento não informado · 29 propostas | 30/11 17:51 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-de-nas-e-dublagem-por-ia-802049) |
+| 60% | 99Freelas | Configuração de NAS e dublagem por IA | Orçamento não informado · 30 propostas | 30/11 17:51 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-de-nas-e-dublagem-por-ia-802049) |
 | 70% | 99Freelas | Automação de assistente com IA no WhatsApp: Make, OpenAI e Google Sheets | Orçamento não informado · 30 propostas | 30/11 17:49 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-assistente-com-ia-no-whatsapp-make-openai-e-google-sheets-802047) |
 | 70% | 99Freelas | Desenvolvimento de Prontuário React com Inteligência Artificial | Orçamento não informado · 24 propostas | 30/11 17:32 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-prontuario-react-com-inteligencia-artificial-802042) |
 | 80% | Freelancer.com | Remote AI Automation Appointment Setter | EUR 20000–50000 (fixo) · 10 propostas | 30/11 17:05 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Remote-Automation-Appointment-Setter) |
