@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 19:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2173 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 30/11/2026 às 19:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2179 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,10 +68,12 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 80% | Freelancer.com | AI Enhancement for Existing Websites | INR 75000–150000 (fixo) · 26 propostas | 30/11 19:42 | [Ver projeto](https://www.freelancer.com/projects/web-development/Enhancement-for-Existing-Websites) |
+| 70% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 4 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
 | 55% | Freelancer.com | Colour Trading App & Website | INR 12500–37500 (fixo) · 26 propostas | 30/11 18:49 | [Ver projeto](https://www.freelancer.com/projects/ios/Colour-Trading-App-Website) |
 | 55% | Freelancer.com | Complete Zoho Recruit Setup | INR 12500–37500 (fixo) · 30 propostas | 30/11 18:02 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Complete-Zoho-Recruit-Setup) |
 | 100% | Workana | Bpo financeiro | USD 100 - 250 · 7 propostas | 30/11 17:58 | [Ver projeto](https://www.workana.com/job/bpo-financeiro-38) |
-| 60% | 99Freelas | Configuração de NAS e dublagem por IA | Orçamento não informado · 28 propostas | 30/11 17:51 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-de-nas-e-dublagem-por-ia-802049) |
+| 60% | 99Freelas | Configuração de NAS e dublagem por IA | Orçamento não informado · 29 propostas | 30/11 17:51 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-de-nas-e-dublagem-por-ia-802049) |
 | 70% | 99Freelas | Automação de assistente com IA no WhatsApp: Make, OpenAI e Google Sheets | Orçamento não informado · 30 propostas | 30/11 17:49 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-assistente-com-ia-no-whatsapp-make-openai-e-google-sheets-802047) |
 | 70% | 99Freelas | Desenvolvimento de Prontuário React com Inteligência Artificial | Orçamento não informado · 24 propostas | 30/11 17:32 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-prontuario-react-com-inteligencia-artificial-802042) |
 | 80% | Freelancer.com | Remote AI Automation Appointment Setter | EUR 20000–50000 (fixo) · 10 propostas | 30/11 17:05 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Remote-Automation-Appointment-Setter) |
@@ -80,7 +82,7 @@
 | 55% | Freelancer.com | 2.4 GHz Signal Source Investigation -- 2 | USD 250–750 (fixo) · 29 propostas | 30/11 16:04 | [Ver projeto](https://www.freelancer.com/projects/wireless/GHz-Signal-Source-Investigation) |
 | 75% | Freelancer.com | Social Messaging App Clone - 30/11/2026 10:32 EST | INR 12500–37500 (fixo) · 12 propostas | 30/11 15:44 | [Ver projeto](https://www.freelancer.com/projects/android/Social-Messaging-App-Clone-EST) |
 | 60% | Freelancer.com | Copy Data into Excel | INR 12500–37500 (fixo) · 14 propostas | 30/11 15:38 | [Ver projeto](https://www.freelancer.com/projects/data-management/Copy-Data-into-Excel) |
-| 70% | Freelancer.com | Bulk Claude Subscriptions for Vietnam | USD 50000–100000 (fixo) · 1 propostas | 30/11 14:37 | [Ver projeto](https://www.freelancer.com/projects/software-sales/Bulk-Claude-Subscriptions-for-Vietnam) |
+| 70% | Freelancer.com | Bulk Claude Subscriptions for Vietnam | USD 50000–100000 (fixo) · 2 propostas | 30/11 14:37 | [Ver projeto](https://www.freelancer.com/projects/software-sales/Bulk-Claude-Subscriptions-for-Vietnam) |
 | 60% | Freelancer.com | E-Commerce Store with Smart Automation | USD 30–250 (fixo) · 13 propostas | 30/11 14:29 | [Ver projeto](https://www.freelancer.com/projects/web-development/Commerce-Store-with-Smart-Automation) |
 | 55% | Freelancer.com | Excel Plastic Shop Management System | INR 12000–13500 (fixo) · 27 propostas | 30/11 13:56 | [Ver projeto](https://www.freelancer.com/projects/data-management/Excel-Plastic-Shop-Management-System) |
 | 60% | Freelancer.com | Rent Oracle RMS Practice Sandbox | INR 10000–25000 (fixo) · 17 propostas | 30/11 13:41 | [Ver projeto](https://www.freelancer.com/projects/oracle-retail/Rent-Oracle-RMS-Practice-Sandbox) |
@@ -96,8 +98,6 @@
 | 80% | Workana | Orquestrador de Ia (construtor de produtos com Ia) — remoto, contrato de 1 ano | Más de USD 3.000 · 17 propostas | 30/11 06:49 | [Ver projeto](https://www.workana.com/job/orquestrador-de-ia-construtor-de-produtos-com-ia-remoto-contrato-de-1-ano) |
 | 75% | Workana | Desenvolvimento de Aplicativo Móvel Inteligente com Ia para Experiência Digital Otimizada | USD 100 - 250 · 27 propostas | 30/11 06:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-inteligente-com-ia-para-experiencia-digital-otimizada) |
 | 55% | Freelancer.com | Delhi Ka.Sha Web & Blender Fixes | INR 12500–37500 (fixo) · 26 propostas | 30/11 06:33 | [Ver projeto](https://www.freelancer.com/projects/web-development/Delhi-Sha-Web-Blender-Fixes) |
-| 55% | Freelancer.com | Indian Used-Car Data Compilation | INR 12500–37500 (fixo) · 24 propostas | 30/11 05:44 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Indian-Used-Car-Data-Compilation) |
-| 60% | Freelancer.com | AI-Powered Travel Instagram Manager | INR 12500–37500 (fixo) · 30 propostas | 30/11 05:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Powered-Travel-Instagram-Manager) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
