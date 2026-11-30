@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2148 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 30/11/2026 às 18:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2153 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,8 +68,10 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 70% | 99Freelas | Configuração de NAS e dublagem por IA | Orçamento não informado · 9 propostas | 30/11 17:51 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-de-nas-e-dublagem-por-ia-802049) |
+| 70% | 99Freelas | Automação de assistente com IA no WhatsApp: Make, OpenAI e Google Sheets | Orçamento não informado · 30 propostas | 30/11 17:49 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-assistente-com-ia-no-whatsapp-make-openai-e-google-sheets-802047) |
 | 70% | 99Freelas | Desenvolvimento de Prontuário React com Inteligência Artificial | Orçamento não informado · 24 propostas | 30/11 17:32 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-prontuario-react-com-inteligencia-artificial-802042) |
-| 80% | Freelancer.com | Remote AI Automation Appointment Setter | EUR 20000–50000 (fixo) · 8 propostas | 30/11 17:05 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Remote-Automation-Appointment-Setter) |
+| 80% | Freelancer.com | Remote AI Automation Appointment Setter | EUR 20000–50000 (fixo) · 9 propostas | 30/11 17:05 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Remote-Automation-Appointment-Setter) |
 | 55% | 99Freelas | Atualização automática para uma aplicação local | Orçamento não informado · 24 propostas | 30/11 16:10 | [Ver projeto](https://www.99freelas.com.br/project/atualizacao-automatica-para-uma-aplicacao-local-802022) |
 | 55% | 99Freelas | Arquitetura de atualização automática para aplicação local | Orçamento não informado · 28 propostas | 30/11 16:10 | [Ver projeto](https://www.99freelas.com.br/project/arquitetura-de-atualizacao-automatica-para-aplicacao-local-802022) |
 | 55% | Freelancer.com | 2.4 GHz Signal Source Investigation -- 2 | USD 250–750 (fixo) · 29 propostas | 30/11 16:04 | [Ver projeto](https://www.freelancer.com/projects/wireless/GHz-Signal-Source-Investigation) |
@@ -91,13 +93,11 @@
 | 80% | Workana | Orquestrador de Ia (construtor de produtos com Ia) — remoto, contrato de 1 ano | Más de USD 3.000 · 17 propostas | 30/11 06:49 | [Ver projeto](https://www.workana.com/job/orquestrador-de-ia-construtor-de-produtos-com-ia-remoto-contrato-de-1-ano) |
 | 75% | Workana | Desenvolvimento de Aplicativo Móvel Inteligente com Ia para Experiência Digital Otimizada | USD 100 - 250 · 27 propostas | 30/11 06:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-inteligente-com-ia-para-experiencia-digital-otimizada) |
 | 55% | Freelancer.com | Delhi Ka.Sha Web & Blender Fixes | INR 12500–37500 (fixo) · 26 propostas | 30/11 06:33 | [Ver projeto](https://www.freelancer.com/projects/web-development/Delhi-Sha-Web-Blender-Fixes) |
-| 55% | Freelancer.com | Indian Used-Car Data Compilation | INR 12500–37500 (fixo) · 23 propostas | 30/11 05:44 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Indian-Used-Car-Data-Compilation) |
+| 55% | Freelancer.com | Indian Used-Car Data Compilation | INR 12500–37500 (fixo) · 24 propostas | 30/11 05:44 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Indian-Used-Car-Data-Compilation) |
 | 60% | Freelancer.com | AI-Powered Travel Instagram Manager | INR 12500–37500 (fixo) · 30 propostas | 30/11 05:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Powered-Travel-Instagram-Manager) |
 | 65% | Freelancer.com | Childcare Social Posts & Blogs | AUD 25–50 (por hora) · 14 propostas | 30/11 05:40 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Childcare-Social-Posts-Blogs) |
 | 80% | Freelancer.com | SENIOR MACHINE LEARNING ENGINEER | USD 15–25 (por hora) · 19 propostas | 30/11 04:29 | [Ver projeto](https://www.freelancer.com/projects/artificial-intelligence/SENIOR-MACHINE-LEARNING-ENGINEER-40842408) |
 | 60% | Freelancer.com | AI Futuristic Sci-Fi Short Film | USD 15–25 (por hora) · 29 propostas | 30/11 04:22 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/Futuristic-Sci-Short-Film) |
-| 55% | Freelancer.com | Clean Up Inventory Spreadsheet | INR 12500–37500 (fixo) · 30 propostas | 30/11 04:20 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Clean-Inventory-Spreadsheet) |
-| 55% | Freelancer.com | DMARC Rollout Case Study Consultation | USD 25–50 (por hora) · 30 propostas | 30/11 03:42 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/DMARC-Rollout-Case-Study-Consultation) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
