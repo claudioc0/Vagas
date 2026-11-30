@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 06:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2018 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 30/11/2026 às 06:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2020 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,11 +68,13 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | Indian Used-Car Data Compilation | INR 12500–37500 (fixo) · 16 propostas | 30/11 05:44 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Indian-Used-Car-Data-Compilation) |
-| 60% | Freelancer.com | AI-Powered Travel Instagram Manager | INR 12500–37500 (fixo) · 21 propostas | 30/11 05:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Powered-Travel-Instagram-Manager) |
+| 80% | Workana | Desenvolvimento de Aplicativo Móvel Inteligente com Ia para Experiência Digital Otimizada | USD 100 - 250 · 14 propostas | 30/11 06:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-inteligente-com-ia-para-experiencia-digital-otimizada) |
+| 55% | Freelancer.com | Delhi Ka.Sha Web & Blender Fixes | INR 12500–37500 (fixo) · 26 propostas | 30/11 06:33 | [Ver projeto](https://www.freelancer.com/projects/web-development/Delhi-Sha-Web-Blender-Fixes) |
+| 60% | Freelancer.com | Indian Used-Car Data Compilation | INR 12500–37500 (fixo) · 19 propostas | 30/11 05:44 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Indian-Used-Car-Data-Compilation) |
+| 60% | Freelancer.com | AI-Powered Travel Instagram Manager | INR 12500–37500 (fixo) · 22 propostas | 30/11 05:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Powered-Travel-Instagram-Manager) |
 | 65% | Freelancer.com | Childcare Social Posts & Blogs | AUD 25–50 (por hora) · 14 propostas | 30/11 05:40 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Childcare-Social-Posts-Blogs) |
 | 80% | Freelancer.com | SENIOR MACHINE LEARNING ENGINEER | USD 15–25 (por hora) · 19 propostas | 30/11 04:29 | [Ver projeto](https://www.freelancer.com/projects/artificial-intelligence/SENIOR-MACHINE-LEARNING-ENGINEER-40842408) |
-| 65% | Freelancer.com | AI Futuristic Sci-Fi Short Film | USD 15–25 (por hora) · 20 propostas | 30/11 04:22 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/Futuristic-Sci-Short-Film) |
+| 60% | Freelancer.com | AI Futuristic Sci-Fi Short Film | USD 15–25 (por hora) · 22 propostas | 30/11 04:22 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/Futuristic-Sci-Short-Film) |
 | 55% | Freelancer.com | Clean Up Inventory Spreadsheet | INR 12500–37500 (fixo) · 30 propostas | 30/11 04:20 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Clean-Inventory-Spreadsheet) |
 | 55% | Freelancer.com | DMARC Rollout Case Study Consultation | USD 25–50 (por hora) · 25 propostas | 30/11 03:42 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/DMARC-Rollout-Case-Study-Consultation) |
 | 60% | Workana | Desenvolvimento de Robô Automático para Trading de Opções Binárias | USD 1.000 - 3.000 · 26 propostas | 30/11 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-automatico-para-trading-de-opcoes-binarias) |
@@ -96,8 +98,6 @@
 | 70% | Freelancer.com | Acquire AI Knowledge Search Platform | INR 12500–37500 (fixo) · 25 propostas | 29/11 15:01 | [Ver projeto](https://www.freelancer.com/projects/postgresql/Acquire-Knowledge-Search-Platform) |
 | 100% | Workana | Desenvolvimento de Sistema Web de Gestão de Empréstimos com Ia e Automação via Whatsapp | USD 1.000 - 3.000 · 20 propostas | 29/11 14:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-de-gestao-de-emprestimos-com-ia-e-automacao-via-whatsapp) |
 | 95% | Workana | Desenvolvimento de Sistema de Emissão de Notas Fiscais Eletrônicas via Whatsapp com Áudio e Texto | USD 100 - 250 · 27 propostas | 29/11 14:19 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-emissao-de-notas-fiscais-eletronicas-via-whatsapp-com-audio-e-texto) |
-| 55% | Freelancer.com | Flutter/React Native App + Laravel REST API for Existing Job Portal | INR 12500–37500 (fixo) · 29 propostas | 29/11 14:07 | [Ver projeto](https://www.freelancer.com/projects/flutter/Flutter-React-Native-App-Laravel) |
-| 60% | Freelancer.com | Photocatalytic Water Splitting Lab Analysis | GBP 20–250 (fixo) · 16 propostas | 29/11 13:53 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Photocatalytic-Water-Splitting-Lab) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
