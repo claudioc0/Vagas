@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 03:15 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 30/11/2026 às 03:30 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 1992 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
@@ -77,7 +77,7 @@
 | 80% | Freelancer.com | Mexican Spanish AI Interview Support | EUR 30–250 (fixo) · 6 propostas | 29/11 23:13 | [Ver projeto](https://www.freelancer.com/projects/english-translation/Mexican-Spanish-Interview-Support) |
 | 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 6 propostas | 29/11 22:42 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801889) |
 | 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 1 propostas | 29/11 22:35 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801887) |
-| 55% | Freelancer.com | Saudi Consumer Phone List Needed | USD 30–250 (fixo) · 21 propostas | 29/11 21:20 | [Ver projeto](https://www.freelancer.com/projects/data-collection/Saudi-Consumer-Phone-List-Needed) |
+| 55% | Freelancer.com | Saudi Consumer Phone List Needed | USD 30–250 (fixo) · 22 propostas | 29/11 21:20 | [Ver projeto](https://www.freelancer.com/projects/data-collection/Saudi-Consumer-Phone-List-Needed) |
 | 85% | Workana | Desenvolvimento de Sistema de Respostas Automáticas com Ia para Whatsapp | USD 250 - 500 · 26 propostas | 29/11 20:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-respostas-automaticas-com-ia-para-whatsapp-285) |
 | 85% | Workana | Desenvolvimento de Sistema de Respostas Automatizadas para Educação Inovadora | USD 250 - 500 · 30 propostas | 29/11 20:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-respostas-automatizadas-para-educacao-inovadora) |
 | 100% | Workana | Desenvolvedor Full-Stack para Plataforma Saas de Chatbots Inteligentes para Whatsapp com Ia | USD 250 - 500 · 29 propostas | 29/11 19:54 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-para-plataforma-saas-de-chatbots-inteligentes-para-whatsapp-com-ia) |
