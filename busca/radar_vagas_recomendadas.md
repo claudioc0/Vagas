@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 20:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2185 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 30/11/2026 às 20:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2187 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,8 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 70% | Freelancer.com | Remote AI Project Assistant Opportunities | USD 750–1500 (fixo) · 30 propostas | 30/11 20:21 | [Ver projeto](https://www.freelancer.com/projects/ai-app-development/Remote-Project-Assistant-Opportunities) |
 | 80% | Freelancer.com | AI Enhancement for Existing Websites | INR 75000–150000 (fixo) · 26 propostas | 30/11 19:42 | [Ver projeto](https://www.freelancer.com/projects/web-development/Enhancement-for-Existing-Websites) |
-| 70% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 8 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
+| 70% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 9 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
 | 55% | Freelancer.com | Colour Trading App & Website | INR 12500–37500 (fixo) · 26 propostas | 30/11 18:49 | [Ver projeto](https://www.freelancer.com/projects/ios/Colour-Trading-App-Website) |
 | 55% | Freelancer.com | Complete Zoho Recruit Setup | INR 12500–37500 (fixo) · 30 propostas | 30/11 18:02 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Complete-Zoho-Recruit-Setup) |
 | 100% | Workana | Bpo financeiro | USD 100 - 250 · 7 propostas | 30/11 17:58 | [Ver projeto](https://www.workana.com/job/bpo-financeiro-38) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | LinkedIn Posting & Resume Sorting | USD 30–250 (fixo) · 29 propostas | 30/11 07:02 | [Ver projeto](https://www.freelancer.com/projects/linkedin/LinkedIn-Posting-Resume-Sorting) |
 | 80% | Workana | Orquestrador de Ia (construtor de produtos com Ia) — remoto, contrato de 1 ano | Más de USD 3.000 · 17 propostas | 30/11 06:49 | [Ver projeto](https://www.workana.com/job/orquestrador-de-ia-construtor-de-produtos-com-ia-remoto-contrato-de-1-ano) |
 | 75% | Workana | Desenvolvimento de Aplicativo Móvel Inteligente com Ia para Experiência Digital Otimizada | USD 100 - 250 · 27 propostas | 30/11 06:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-inteligente-com-ia-para-experiencia-digital-otimizada) |
-| 55% | Freelancer.com | Delhi Ka.Sha Web & Blender Fixes | INR 12500–37500 (fixo) · 26 propostas | 30/11 06:33 | [Ver projeto](https://www.freelancer.com/projects/web-development/Delhi-Sha-Web-Blender-Fixes) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
