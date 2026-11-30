@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2127 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 30/11/2026 às 17:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2134 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,7 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 80% | Freelancer.com | Remote AI Automation Appointment Setter | EUR 20000–50000 (fixo) · 6 propostas | 30/11 17:05 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Remote-Automation-Appointment-Setter) |
 | 55% | 99Freelas | Atualização automática para uma aplicação local | Orçamento não informado · 24 propostas | 30/11 16:10 | [Ver projeto](https://www.99freelas.com.br/project/atualizacao-automatica-para-uma-aplicacao-local-802022) |
+| 55% | 99Freelas | Arquitetura de atualização automática para aplicação local | Orçamento não informado · 28 propostas | 30/11 16:10 | [Ver projeto](https://www.99freelas.com.br/project/arquitetura-de-atualizacao-automatica-para-aplicacao-local-802022) |
 | 55% | Freelancer.com | 2.4 GHz Signal Source Investigation -- 2 | USD 250–750 (fixo) · 29 propostas | 30/11 16:04 | [Ver projeto](https://www.freelancer.com/projects/wireless/GHz-Signal-Source-Investigation) |
 | 75% | Freelancer.com | Social Messaging App Clone - 30/11/2026 10:32 EST | INR 12500–37500 (fixo) · 12 propostas | 30/11 15:44 | [Ver projeto](https://www.freelancer.com/projects/android/Social-Messaging-App-Clone-EST) |
 | 60% | Freelancer.com | Copy Data into Excel | INR 12500–37500 (fixo) · 14 propostas | 30/11 15:38 | [Ver projeto](https://www.freelancer.com/projects/data-management/Copy-Data-into-Excel) |
@@ -96,8 +98,6 @@
 | 55% | Freelancer.com | Clean Up Inventory Spreadsheet | INR 12500–37500 (fixo) · 30 propostas | 30/11 04:20 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Clean-Inventory-Spreadsheet) |
 | 55% | Freelancer.com | DMARC Rollout Case Study Consultation | USD 25–50 (por hora) · 30 propostas | 30/11 03:42 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/DMARC-Rollout-Case-Study-Consultation) |
 | 60% | Workana | Desenvolvimento de Robô Automático para Trading de Opções Binárias | USD 1.000 - 3.000 · 26 propostas | 30/11 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-automatico-para-trading-de-opcoes-binarias) |
-| 70% | 99Freelas | Sistema web de controle de estoque para hamburgueria | Orçamento não informado · 3 propostas | 30/11 00:56 | [Ver projeto](https://www.99freelas.com.br/project/sistema-web-de-controle-de-estoque-para-hamburgueria-801907) |
-| 60% | Freelancer.com | VIN & Plate Owner Lookup | USD 10–1000 (fixo) · 14 propostas | 30/11 00:33 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
