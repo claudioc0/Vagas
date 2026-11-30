@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 16:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2124 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 30/11/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2127 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,14 +68,14 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | 99Freelas | Atualização automática para uma aplicação local | Orçamento não informado · 21 propostas | 30/11 16:10 | [Ver projeto](https://www.99freelas.com.br/project/atualizacao-automatica-para-uma-aplicacao-local-802022) |
+| 55% | 99Freelas | Atualização automática para uma aplicação local | Orçamento não informado · 24 propostas | 30/11 16:10 | [Ver projeto](https://www.99freelas.com.br/project/atualizacao-automatica-para-uma-aplicacao-local-802022) |
 | 55% | Freelancer.com | 2.4 GHz Signal Source Investigation -- 2 | USD 250–750 (fixo) · 29 propostas | 30/11 16:04 | [Ver projeto](https://www.freelancer.com/projects/wireless/GHz-Signal-Source-Investigation) |
 | 75% | Freelancer.com | Social Messaging App Clone - 30/11/2026 10:32 EST | INR 12500–37500 (fixo) · 12 propostas | 30/11 15:44 | [Ver projeto](https://www.freelancer.com/projects/android/Social-Messaging-App-Clone-EST) |
 | 60% | Freelancer.com | Copy Data into Excel | INR 12500–37500 (fixo) · 14 propostas | 30/11 15:38 | [Ver projeto](https://www.freelancer.com/projects/data-management/Copy-Data-into-Excel) |
 | 70% | Freelancer.com | Bulk Claude Subscriptions for Vietnam | USD 50000–100000 (fixo) · 1 propostas | 30/11 14:37 | [Ver projeto](https://www.freelancer.com/projects/software-sales/Bulk-Claude-Subscriptions-for-Vietnam) |
 | 60% | Freelancer.com | E-Commerce Store with Smart Automation | USD 30–250 (fixo) · 13 propostas | 30/11 14:29 | [Ver projeto](https://www.freelancer.com/projects/web-development/Commerce-Store-with-Smart-Automation) |
 | 55% | Freelancer.com | Excel Plastic Shop Management System | INR 12000–13500 (fixo) · 27 propostas | 30/11 13:56 | [Ver projeto](https://www.freelancer.com/projects/data-management/Excel-Plastic-Shop-Management-System) |
-| 60% | Freelancer.com | Rent Oracle RMS Practice Sandbox | INR 10000–25000 (fixo) · 15 propostas | 30/11 13:41 | [Ver projeto](https://www.freelancer.com/projects/oracle-retail/Rent-Oracle-RMS-Practice-Sandbox) |
+| 60% | Freelancer.com | Rent Oracle RMS Practice Sandbox | INR 10000–25000 (fixo) · 17 propostas | 30/11 13:41 | [Ver projeto](https://www.freelancer.com/projects/oracle-retail/Rent-Oracle-RMS-Practice-Sandbox) |
 | 85% | Workana | Desenvolvimento de Bot de Resposta Automática com Ia para Whatsapp | USD 250 - 500 · 30 propostas | 30/11 12:12 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-resposta-automatica-com-ia-para-whatsapp-2) |
 | 55% | Workana | Desenvolvimento de Aplicativo Móvel Simples com Login de Usuário | USD 100 - 250 · 26 propostas | 30/11 11:08 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-simples-com-login-de-usuario) |
 | 55% | Workana | Automatização de Respostas no Whatsapp para Atendimento Empresarial Eficiente | USD 100 - 250 · 28 propostas | 30/11 10:00 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-para-atendimento-empresarial-eficiente) |
