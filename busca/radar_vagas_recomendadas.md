@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 14:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2076 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 30/11/2026 às 14:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2080 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,8 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Freelancer.com | Excel Plastic Shop Management System | INR 12000–13500 (fixo) · 22 propostas | 30/11 13:56 | [Ver projeto](https://www.freelancer.com/projects/data-management/Excel-Plastic-Shop-Management-System) |
-| 60% | Freelancer.com | Rent Oracle RMS Practice Sandbox | INR 10000–25000 (fixo) · 12 propostas | 30/11 13:41 | [Ver projeto](https://www.freelancer.com/projects/oracle-retail/Rent-Oracle-RMS-Practice-Sandbox) |
+| 60% | Freelancer.com | E-Commerce Store with Smart Automation | USD 30–250 (fixo) · 13 propostas | 30/11 14:29 | [Ver projeto](https://www.freelancer.com/projects/web-development/Commerce-Store-with-Smart-Automation) |
+| 55% | Freelancer.com | Excel Plastic Shop Management System | INR 12000–13500 (fixo) · 27 propostas | 30/11 13:56 | [Ver projeto](https://www.freelancer.com/projects/data-management/Excel-Plastic-Shop-Management-System) |
+| 60% | Freelancer.com | Rent Oracle RMS Practice Sandbox | INR 10000–25000 (fixo) · 13 propostas | 30/11 13:41 | [Ver projeto](https://www.freelancer.com/projects/oracle-retail/Rent-Oracle-RMS-Practice-Sandbox) |
 | 85% | Workana | Desenvolvimento de Bot de Resposta Automática com Ia para Whatsapp | USD 250 - 500 · 30 propostas | 30/11 12:12 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-resposta-automatica-com-ia-para-whatsapp-2) |
 | 55% | Workana | Desenvolvimento de Aplicativo Móvel Simples com Login de Usuário | USD 100 - 250 · 26 propostas | 30/11 11:08 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-simples-com-login-de-usuario) |
 | 55% | Workana | Automatização de Respostas no Whatsapp para Atendimento Empresarial Eficiente | USD 100 - 250 · 28 propostas | 30/11 10:00 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-para-atendimento-empresarial-eficiente) |
@@ -97,7 +98,6 @@
 | 95% | Workana | Desenvolvimento de Agente de Ia para Whatsapp com N8n + Chatgpt —Automação e Atendimento Inteligente | USD 100 - 250 · 30 propostas | 29/11 23:28 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-com-n8n-chatgpt-automacao-e-atendimento-inteligente) |
 | 80% | Freelancer.com | Mexican Spanish AI Interview Support | EUR 30–250 (fixo) · 8 propostas | 29/11 23:13 | [Ver projeto](https://www.freelancer.com/projects/english-translation/Mexican-Spanish-Interview-Support) |
 | 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 6 propostas | 29/11 22:42 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801889) |
-| 70% | 99Freelas | FotoUp Studio — Soluções Digitais e Inteligência Artificial | Orçamento não informado · 1 propostas | 29/11 22:35 | [Ver projeto](https://www.99freelas.com.br/project/fotoup-studio-mdash-solucoes-digitais-e-inteligencia-artificial-801887) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
