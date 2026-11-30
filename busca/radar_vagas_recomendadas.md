@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 12:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2060 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 30/11/2026 às 13:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2061 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -70,7 +70,7 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 85% | Workana | Desenvolvimento de Bot de Resposta Automática com Ia para Whatsapp | USD 250 - 500 · 30 propostas | 30/11 12:12 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-resposta-automatica-com-ia-para-whatsapp-2) |
 | 55% | Workana | Desenvolvimento de Aplicativo Móvel Simples com Login de Usuário | USD 100 - 250 · 26 propostas | 30/11 11:08 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-simples-com-login-de-usuario) |
-| 60% | Workana | Automatização de Respostas no Whatsapp para Atendimento Empresarial Eficiente | USD 100 - 250 · 20 propostas | 30/11 10:00 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-para-atendimento-empresarial-eficiente) |
+| 55% | Workana | Automatização de Respostas no Whatsapp para Atendimento Empresarial Eficiente | USD 100 - 250 · 22 propostas | 30/11 10:00 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-para-atendimento-empresarial-eficiente) |
 | 70% | Freelancer.com | Automotive Services Booking Website | INR 12500–37500 (fixo) · 0 propostas | 30/11 10:00 | [Ver projeto](https://www.freelancer.com/projects/web-development/Automotive-Services-Booking-Website) |
 | 100% | Workana | Automatização de Respostas com Ia para Atendimento ao Cliente no Whatsapp | USD 100 - 250 · 13 propostas | 30/11 09:48 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-com-ia-para-atendimento-ao-cliente-no-whatsapp) |
 | 55% | Freelancer.com | Create 50 Social Media Profiles | GBP 20–250 (fixo) · 29 propostas | 30/11 08:43 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/Create-Social-Media-Profiles-40842775) |
@@ -89,7 +89,7 @@
 | 55% | Freelancer.com | DMARC Rollout Case Study Consultation | USD 25–50 (por hora) · 30 propostas | 30/11 03:42 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/DMARC-Rollout-Case-Study-Consultation) |
 | 60% | Workana | Desenvolvimento de Robô Automático para Trading de Opções Binárias | USD 1.000 - 3.000 · 26 propostas | 30/11 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-automatico-para-trading-de-opcoes-binarias) |
 | 70% | 99Freelas | Sistema web de controle de estoque para hamburgueria | Orçamento não informado · 3 propostas | 30/11 00:56 | [Ver projeto](https://www.99freelas.com.br/project/sistema-web-de-controle-de-estoque-para-hamburgueria-801907) |
-| 60% | Freelancer.com | VIN & Plate Owner Lookup | USD 10–1000 (fixo) · 13 propostas | 30/11 00:33 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup) |
+| 60% | Freelancer.com | VIN & Plate Owner Lookup | USD 10–1000 (fixo) · 14 propostas | 30/11 00:33 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup) |
 | 60% | Workana | Contratação de Especialistas em Inteligência Artificial para Gravação de Cursos Online | USD 500 - 1.000 · pagamento verificado · 29 propostas | 29/11 23:32 | [Ver projeto](https://www.workana.com/job/contratacao-de-especialistas-em-inteligencia-artificial-para-gravacao-de-cursos-online) |
 | 100% | Workana | Implementação de Atendente Virtual com Ia para Automação de Atendimento via Whatsapp | USD 500 - 1.000 · 27 propostas | 29/11 23:29 | [Ver projeto](https://www.workana.com/job/implementacao-de-atendente-virtual-com-ia-para-automacao-de-atendimento-via-whatsapp) |
 | 95% | Workana | Desenvolvimento de Agente de Ia para Whatsapp com N8n + Chatgpt —Automação e Atendimento Inteligente | USD 100 - 250 · 30 propostas | 29/11 23:28 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-com-n8n-chatgpt-automacao-e-atendimento-inteligente) |
