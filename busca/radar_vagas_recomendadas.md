@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/11/2026 às 04:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 1994 vagas | **Elegíveis (Score >= 60):** 81 vagas
+> **Última Atualização:** 30/11/2026 às 04:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 1997 vagas | **Elegíveis (Score >= 60):** 81 vagas
 
 ---
 
@@ -68,10 +68,10 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | DMARC Rollout Case Study Consultation | USD 25–50 (por hora) · 18 propostas | 30/11 03:42 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/DMARC-Rollout-Case-Study-Consultation) |
+| 60% | Freelancer.com | DMARC Rollout Case Study Consultation | USD 25–50 (por hora) · 20 propostas | 30/11 03:42 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/DMARC-Rollout-Case-Study-Consultation) |
 | 60% | Workana | Desenvolvimento de Robô Automático para Trading de Opções Binárias | USD 1.000 - 3.000 · 26 propostas | 30/11 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-automatico-para-trading-de-opcoes-binarias) |
 | 70% | 99Freelas | Sistema web de controle de estoque para hamburgueria | Orçamento não informado · 3 propostas | 30/11 00:56 | [Ver projeto](https://www.99freelas.com.br/project/sistema-web-de-controle-de-estoque-para-hamburgueria-801907) |
-| 65% | Freelancer.com | VIN & Plate Owner Lookup | USD 10–1000 (fixo) · 9 propostas | 30/11 00:33 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup) |
+| 65% | Freelancer.com | VIN & Plate Owner Lookup | USD 10–1000 (fixo) · 8 propostas | 30/11 00:33 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup) |
 | 60% | Workana | Contratação de Especialistas em Inteligência Artificial para Gravação de Cursos Online | USD 500 - 1.000 · pagamento verificado · 29 propostas | 29/11 23:32 | [Ver projeto](https://www.workana.com/job/contratacao-de-especialistas-em-inteligencia-artificial-para-gravacao-de-cursos-online) |
 | 100% | Workana | Implementação de Atendente Virtual com Ia para Automação de Atendimento via Whatsapp | USD 500 - 1.000 · 27 propostas | 29/11 23:29 | [Ver projeto](https://www.workana.com/job/implementacao-de-atendente-virtual-com-ia-para-automacao-de-atendimento-via-whatsapp) |
 | 95% | Workana | Desenvolvimento de Agente de Ia para Whatsapp com N8n + Chatgpt —Automação e Atendimento Inteligente | USD 100 - 250 · 30 propostas | 29/11 23:28 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-com-n8n-chatgpt-automacao-e-atendimento-inteligente) |
