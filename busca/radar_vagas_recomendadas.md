@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 05:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2271 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 05:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2275 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,8 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | Workana | Desenvolvimento de Aplicativo Empresarial com Integração Erp para Gestão de Pagamentos e Uso | USD 250 - 500 · 20 propostas | 01/12 04:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-empresarial-com-integracao-erp-para-gestao-de-pagamentos-e-uso) |
-| 60% | Freelancer.com | Solar Thermal Demonstration Model Report | USD 250–750 (fixo) · 19 propostas | 01/12 04:04 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report) |
+| 65% | Workana | Desenvolvimento de Aplicativo Empresarial com Integração Erp para Gestão de Pagamentos e Uso | USD 250 - 500 · 24 propostas | 01/12 04:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-empresarial-com-integracao-erp-para-gestao-de-pagamentos-e-uso) |
+| 60% | Freelancer.com | Solar Thermal Demonstration Model Report | USD 250–750 (fixo) · 20 propostas | 01/12 04:04 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report) |
 | 100% | Workana | Desenvolvimento de Automação com Ia para Whatsapp e Geração de Conteúdo Multimídia | USD 250 - 500 · 13 propostas | 01/12 03:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-ia-para-whatsapp-e-geracao-de-conteudo-multimidia) |
 | 55% | Freelancer.com | Harden Existing Microsoft 365 Security | CAD 25–50 (por hora) · 29 propostas | 01/12 03:42 | [Ver projeto](https://www.freelancer.com/projects/microsoft-365/Harden-Existing-Microsoft-Security) |
 | 55% | Freelancer.com | TikTok Shop Growth & Automation Manager | USD 250–750 (fixo) · 28 propostas | 01/12 03:39 | [Ver projeto](https://www.freelancer.com/projects/tiktok/TikTok-Shop-Growth-Automation-Manager) |
@@ -83,7 +83,7 @@
 | 60% | Workana | Desenvolvedor de Jogos para Criação de Jogo 2d/3d Multiplataform | USD 1.000 - 3.000 · 28 propostas | 30/11 23:29 | [Ver projeto](https://www.workana.com/job/desenvolvedor-de-jogos-para-criacao-de-jogo-2d-3d-multiplataform) |
 | 95% | Workana | Automação e Integração de E-commerce (Wix, Dsers, Crm, Ia) para Crescimento Profissional | USD 100 - 250 · 25 propostas | 30/11 20:52 | [Ver projeto](https://www.workana.com/job/automacao-e-integracao-de-e-commerce-wix-dsers-crm-ia-para-crescimento-profissional) |
 | 60% | Workana | Desenvolvimento de Aplicativo Android: Samsung Turbo Ia para Otimização de Desempenho | USD 100 - 250 · 27 propostas | 30/11 20:43 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-android-samsung-turbo-ia-para-otimizacao-de-desempenho) |
-| 55% | Freelancer.com | Fresh Verified Homeowner Leads Needed | USD 30–250 (fixo) · 21 propostas | 30/11 20:35 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed) |
+| 55% | Freelancer.com | Fresh Verified Homeowner Leads Needed | USD 30–250 (fixo) · 22 propostas | 30/11 20:35 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed) |
 | 70% | Freelancer.com | Remote AI Project Assistant Opportunities | USD 750–1500 (fixo) · 30 propostas | 30/11 20:21 | [Ver projeto](https://www.freelancer.com/projects/ai-app-development/Remote-Project-Assistant-Opportunities) |
 | 80% | Freelancer.com | AI Enhancement for Existing Websites | INR 75000–150000 (fixo) · 26 propostas | 30/11 19:42 | [Ver projeto](https://www.freelancer.com/projects/web-development/Enhancement-for-Existing-Websites) |
 | 65% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 15 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
