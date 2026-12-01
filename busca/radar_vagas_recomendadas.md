@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 21:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2457 vagas | **Elegíveis (Score >= 60):** 88 vagas
+> **Última Atualização:** 01/12/2026 às 21:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2458 vagas | **Elegíveis (Score >= 60):** 88 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Freelancer.com | Armed Policing and Public Trust Analysis | GBP 20–250 (fixo) · 29 propostas | 01/12 21:08 | [Ver projeto](https://www.freelancer.com/projects/public-relations/Armed-Policing-Public-Trust-Analysis) |
+| 55% | Freelancer.com | Armed Policing and Public Trust Analysis | GBP 20–250 (fixo) · 30 propostas | 01/12 21:08 | [Ver projeto](https://www.freelancer.com/projects/public-relations/Armed-Policing-Public-Trust-Analysis) |
 | 75% | Freelancer.com | Acquire Mature Codebase | USD 250–750 (fixo) · 4 propostas | 01/12 21:00 | [Ver projeto](https://www.freelancer.com/projects/nextjs/Acquire-Mature-Codebase) |
 | 80% | Freelancer.com | Polymarket & Crypto Trading Bot Signals | USD 250–750 (fixo) · 22 propostas | 01/12 18:26 | [Ver projeto](https://www.freelancer.com/projects/api/Polymarket-Crypto-Trading-Bot-Signals) |
 | 70% | Freelancer.com | AI Generated Social Posts | INR 12500–37500 (fixo) · 27 propostas | 01/12 18:20 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Generated-Social-Posts) |
