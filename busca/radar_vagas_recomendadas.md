@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 19:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2427 vagas | **Elegíveis (Score >= 60):** 86 vagas
+> **Última Atualização:** 01/12/2026 às 19:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2437 vagas | **Elegíveis (Score >= 60):** 87 vagas
 
 ---
 
@@ -23,6 +23,7 @@
 | **100%** | backend-br | [Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12493) |
 | **95%** | Oportunidades | ANALISTA DE DADOS JUNIOR | Remoto | `Python, SQL` | [Candidatar-se](https://bancorbras.gupy.io/job/eyJqb2JJZCI6MTI4NDgzOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 | **90%** | StarShip Aceleradora | Desenvolvedor - Analista Sistemas IA Claude Code | Remoto | `Python, IA/LLM` | [Candidatar-se](https://gabyreisrh.abler.com.br/vagas/desenvolvedor-analista-sistemas-ia-claude-code-855417?utm_source=remotar) |
+| **85%** | It4us | Pentester Júnior (madrugada) | Remoto | `IA/LLM` | [Candidatar-se](https://it4us-trial.inhire.app/vagas/c1335b73-4e99-4f23-a198-04f5540b4648/pentester-junior-madrugada) |
 | **85%** | MadeinWeb | Pessoa Desenvolvedora (.NET CORE + ORACLE) - BackEnd ou FullStack | Remoto | `SQL, IA/LLM` | [Candidatar-se](https://madeinweb.inhire.app/vagas/bfec5617-0166-4835-b0c0-160d20b3ea9e/pessoa-desenvolvedora-net-core-oracle-or-backend-ou-fullstack) |
 | **85%** | Dock | Software Engineer Junior | Remoto | `Go` | [Candidatar-se](https://dock.inhire.app/vagas/22b71f01-87d2-42fa-bef9-385d0a399665/software-engineer-junior) |
 | **85%** | AZ Tecnologia em Gestão | Desenvolvedor(a) Fullstack Júnior | Remoto | `IA/LLM` | [Candidatar-se](https://aztecnologia.vagas.solides.com.br/vaga/957052?origem=remotar) |
@@ -58,7 +59,6 @@
 | **75%** | backend-br | [Remoto] Dev java junior - DB1 | Remoto | `Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12444) |
 | **70%** | MJV Technology & Innovation | Trainee de Qualidade (QA / Testes) | Remoto | `-` | [Candidatar-se](https://mjv.inhire.app/vagas/b4a56dc7-cb0e-454d-a1a7-8f597be5272f/trainee-de-qualidade-qa-testes) |
 | **70%** | VExpenses | Desenvolvedor(a) Back-End Laravel Júnior | Remoto | `-` | [Candidatar-se](https://vexpenses.gupy.io/job/eyJqb2JJZCI6MTI5NDk0NTIsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
-| **70%** | Celcoin | Software Engineer PHP - Júnior | Remoto | `-` | [Candidatar-se](https://celcoin.inhire.app/vagas/3d9c8a59-a428-4e60-bdd1-3e458b697a5e/software-engineer-php-junior) |
 
 ---
 
@@ -84,7 +84,7 @@
 | 70% | Freelancer.com | Bangalore Reels Creator for Conversions | INR 12500–37500 (fixo) · 10 propostas | 01/12 12:36 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Bangalore-Reels-Creator-for-Conversions) |
 | 55% | Freelancer.com | Build Secure Laundry Management System | USD 250–750 (fixo) · 21 propostas | 01/12 11:44 | [Ver projeto](https://www.freelancer.com/projects/ado-net/Build-Secure-Laundry-Management-System) |
 | 60% | Freelancer.com | Education Service Product Manager | INR 12500–37500 (fixo) · 14 propostas | 01/12 11:10 | [Ver projeto](https://www.freelancer.com/projects/product-management/Education-Service-Product-Manager) |
-| 65% | Freelancer.com | 4BHK MEP & Wired Automation | INR 12500–37500 (fixo) · 3 propostas | 01/12 10:21 | [Ver projeto](https://www.freelancer.com/projects/mep-design/BHK-MEP-Wired-Automation) |
+| 65% | Freelancer.com | 4BHK MEP & Wired Automation | INR 12500–37500 (fixo) · 4 propostas | 01/12 10:21 | [Ver projeto](https://www.freelancer.com/projects/mep-design/BHK-MEP-Wired-Automation) |
 | 85% | Freelancer.com | Senior Full-Stack TypeScript Developer (AI-First: Claude Code, Open AI Codex & Cursor) – B2B SaaS MVP | USD 250–750 (fixo) · 12 propostas | 01/12 09:59 | [Ver projeto](https://www.freelancer.com/projects/typescript/Senior-Full-Stack-TypeScript-Developer) |
 | 85% | Freelancer.com | LinkedIn Profile Longevity Test | USD 1000–1001 (fixo) · 16 propostas | 01/12 08:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/LinkedIn-Profile-Longevity-Test) |
 | 100% | Workana | Desenvolvimento de Fintech Inovadora e Escalável para Milhões de Usuários | USD 100 - 250 · 12 propostas | 01/12 08:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-fintech-inovadora-e-escalavel-para-milhoes-de-usuarios) |
