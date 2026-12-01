@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 07:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2282 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 07:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2283 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -70,7 +70,7 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 60% | 99Freelas | Criacao website para empresa com IA para consulta de site e informacao site | Orçamento não informado · 24 propostas | 01/12 05:14 | [Ver projeto](https://www.99freelas.com.br/project/criacao-website-para-empresa-com-ia-para-consulta-de-site-e-informacao-site-802169) |
 | 65% | Workana | Desenvolvimento de Aplicativo Empresarial com Integração Erp para Gestão de Pagamentos e Uso | USD 250 - 500 · 30 propostas | 01/12 04:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-empresarial-com-integracao-erp-para-gestao-de-pagamentos-e-uso) |
-| 55% | Freelancer.com | Solar Thermal Demonstration Model Report | USD 250–750 (fixo) · 22 propostas | 01/12 04:04 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report) |
+| 55% | Freelancer.com | Solar Thermal Demonstration Model Report | USD 250–750 (fixo) · 24 propostas | 01/12 04:04 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report) |
 | 100% | Workana | Desenvolvimento de Automação com Ia para Whatsapp e Geração de Conteúdo Multimídia | USD 250 - 500 · 14 propostas | 01/12 03:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-ia-para-whatsapp-e-geracao-de-conteudo-multimidia) |
 | 55% | Freelancer.com | Harden Existing Microsoft 365 Security | CAD 25–50 (por hora) · 29 propostas | 01/12 03:42 | [Ver projeto](https://www.freelancer.com/projects/microsoft-365/Harden-Existing-Microsoft-Security) |
 | 55% | Freelancer.com | TikTok Shop Growth & Automation Manager | USD 250–750 (fixo) · 28 propostas | 01/12 03:39 | [Ver projeto](https://www.freelancer.com/projects/tiktok/TikTok-Shop-Growth-Automation-Manager) |
