@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 02:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2242 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 02:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2243 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Freelancer.com | Viral Reels for German RPG Promotion | EUR 30–250 (fixo) · 21 propostas | 01/12 02:18 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Viral-Reels-for-German-RPG) |
 | 60% | 99Freelas | Plataforma SaaS de Gestão Financeira Familia | Orçamento não informado · 17 propostas | 01/12 01:52 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-saas-de-gestao-financeira-familia-802135) |
 | 55% | Freelancer.com | New PLC-HMI SCADA Build | USD 250–750 (fixo) · 29 propostas | 01/12 01:31 | [Ver projeto](https://www.freelancer.com/projects/plc/New-PLC-HMI-SCADA-Build) |
 | 80% | Workana | Automação de Respostas e Gestão de Comunicação em Whatsapp e Redes Sociais | USD 100 - 250 · 21 propostas | 01/12 00:42 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-e-gestao-de-comunicacao-em-whatsapp-e-redes-sociais) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | Excel Plastic Shop Management System | INR 12000–13500 (fixo) · 27 propostas | 30/11 13:56 | [Ver projeto](https://www.freelancer.com/projects/data-management/Excel-Plastic-Shop-Management-System) |
 | 60% | Freelancer.com | Rent Oracle RMS Practice Sandbox | INR 10000–25000 (fixo) · 17 propostas | 30/11 13:41 | [Ver projeto](https://www.freelancer.com/projects/oracle-retail/Rent-Oracle-RMS-Practice-Sandbox) |
 | 85% | Workana | Desenvolvimento de Bot de Resposta Automática com Ia para Whatsapp | USD 250 - 500 · 30 propostas | 30/11 12:12 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-resposta-automatica-com-ia-para-whatsapp-2) |
-| 55% | Workana | Desenvolvimento de Aplicativo Móvel Simples com Login de Usuário | USD 100 - 250 · 26 propostas | 30/11 11:08 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-simples-com-login-de-usuario) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
