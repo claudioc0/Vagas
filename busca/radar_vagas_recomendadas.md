@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 04:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2267 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 05:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2271 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,11 +68,12 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | Solar Thermal Demonstration Model Report | USD 250–750 (fixo) · 18 propostas | 01/12 04:04 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report) |
-| 100% | Workana | Desenvolvimento de Automação com Ia para Whatsapp e Geração de Conteúdo Multimídia | USD 250 - 500 · 11 propostas | 01/12 03:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-ia-para-whatsapp-e-geracao-de-conteudo-multimidia) |
+| 70% | Workana | Desenvolvimento de Aplicativo Empresarial com Integração Erp para Gestão de Pagamentos e Uso | USD 250 - 500 · 20 propostas | 01/12 04:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-empresarial-com-integracao-erp-para-gestao-de-pagamentos-e-uso) |
+| 60% | Freelancer.com | Solar Thermal Demonstration Model Report | USD 250–750 (fixo) · 19 propostas | 01/12 04:04 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report) |
+| 100% | Workana | Desenvolvimento de Automação com Ia para Whatsapp e Geração de Conteúdo Multimídia | USD 250 - 500 · 13 propostas | 01/12 03:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-ia-para-whatsapp-e-geracao-de-conteudo-multimidia) |
 | 55% | Freelancer.com | Harden Existing Microsoft 365 Security | CAD 25–50 (por hora) · 29 propostas | 01/12 03:42 | [Ver projeto](https://www.freelancer.com/projects/microsoft-365/Harden-Existing-Microsoft-Security) |
 | 55% | Freelancer.com | TikTok Shop Growth & Automation Manager | USD 250–750 (fixo) · 28 propostas | 01/12 03:39 | [Ver projeto](https://www.freelancer.com/projects/tiktok/TikTok-Shop-Growth-Automation-Manager) |
-| 100% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 100 - 250 · 14 propostas | 01/12 02:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-314) |
+| 100% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 100 - 250 · 15 propostas | 01/12 02:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-314) |
 | 60% | Freelancer.com | Viral Reels for German RPG Promotion | EUR 30–250 (fixo) · 30 propostas | 01/12 02:18 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Viral-Reels-for-German-RPG) |
 | 60% | 99Freelas | Plataforma SaaS de Gestão Financeira Familia | Orçamento não informado · 17 propostas | 01/12 01:52 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-saas-de-gestao-financeira-familia-802135) |
 | 55% | Freelancer.com | New PLC-HMI SCADA Build | USD 250–750 (fixo) · 29 propostas | 01/12 01:31 | [Ver projeto](https://www.freelancer.com/projects/plc/New-PLC-HMI-SCADA-Build) |
@@ -97,7 +98,6 @@
 | 55% | 99Freelas | Arquitetura de atualização automática para aplicação local | Orçamento não informado · 28 propostas | 30/11 16:10 | [Ver projeto](https://www.99freelas.com.br/project/arquitetura-de-atualizacao-automatica-para-aplicacao-local-802022) |
 | 55% | Freelancer.com | 2.4 GHz Signal Source Investigation -- 2 | USD 250–750 (fixo) · 29 propostas | 30/11 16:04 | [Ver projeto](https://www.freelancer.com/projects/wireless/GHz-Signal-Source-Investigation) |
 | 75% | Freelancer.com | Social Messaging App Clone - 30/11/2026 10:32 EST | INR 12500–37500 (fixo) · 12 propostas | 30/11 15:44 | [Ver projeto](https://www.freelancer.com/projects/android/Social-Messaging-App-Clone-EST) |
-| 60% | Freelancer.com | Copy Data into Excel | INR 12500–37500 (fixo) · 14 propostas | 30/11 15:38 | [Ver projeto](https://www.freelancer.com/projects/data-management/Copy-Data-into-Excel) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
