@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 01:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2236 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 01:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2238 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 85% | Workana | Automação de Respostas e Gestão de Comunicação em Whatsapp e Redes Sociais | USD 100 - 250 · 15 propostas | 01/12 00:42 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-e-gestao-de-comunicacao-em-whatsapp-e-redes-sociais) |
+| 85% | Workana | Automação de Respostas e Gestão de Comunicação em Whatsapp e Redes Sociais | USD 100 - 250 · 16 propostas | 01/12 00:42 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-e-gestao-de-comunicacao-em-whatsapp-e-redes-sociais) |
 | 55% | Freelancer.com | Appointment Booking Mobile App Build | INR 12500–37500 (fixo) · 27 propostas | 01/12 00:40 | [Ver projeto](https://www.freelancer.com/projects/ios/Appointment-Booking-Mobile-App-Build) |
 | 55% | Workana | Desenvolvimento de Aplicativo Interativo de Reforço Escolar para Jovens Estudantes | USD 250 - 500 · 29 propostas | 30/11 23:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-interativo-de-reforco-escolar-para-jovens-estudantes) |
 | 60% | Workana | Desenvolvedor de Jogos para Criação de Jogo 2d/3d Multiplataform | USD 1.000 - 3.000 · 28 propostas | 30/11 23:29 | [Ver projeto](https://www.workana.com/job/desenvolvedor-de-jogos-para-criacao-de-jogo-2d-3d-multiplataform) |
