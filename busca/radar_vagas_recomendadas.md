@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 23:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2473 vagas | **Elegíveis (Score >= 60):** 88 vagas
+> **Última Atualização:** 01/12/2026 às 23:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2478 vagas | **Elegíveis (Score >= 60):** 88 vagas
 
 ---
 
@@ -68,8 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 95% | Workana | Profissional Experiente para Auditoria e Evolução de Plataforma Saas B2b | USD 100 - 250 · 25 propostas | 01/12 22:28 | [Ver projeto](https://www.workana.com/job/profissional-experiente-para-auditoria-e-evolucao-de-plataforma-saas-b2b) |
-| 70% | 99Freelas | Automatização com IA no TikTok | Orçamento não informado · 27 propostas | 01/12 21:51 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-com-ia-no-tiktok-802384) |
+| 95% | Workana | Profissional Experiente para Auditoria e Evolução de Plataforma Saas B2b | USD 100 - 250 · 28 propostas | 01/12 22:28 | [Ver projeto](https://www.workana.com/job/profissional-experiente-para-auditoria-e-evolucao-de-plataforma-saas-b2b) |
+| 70% | 99Freelas | Automatização com IA no TikTok | Orçamento não informado · 28 propostas | 01/12 21:51 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-com-ia-no-tiktok-802384) |
 | 55% | Freelancer.com | Armed Policing and Public Trust Analysis | GBP 20–250 (fixo) · 30 propostas | 01/12 21:08 | [Ver projeto](https://www.freelancer.com/projects/public-relations/Armed-Policing-Public-Trust-Analysis) |
 | 75% | Freelancer.com | Acquire Mature Codebase | USD 250–750 (fixo) · 4 propostas | 01/12 21:00 | [Ver projeto](https://www.freelancer.com/projects/nextjs/Acquire-Mature-Codebase) |
 | 80% | Freelancer.com | Polymarket & Crypto Trading Bot Signals | USD 250–750 (fixo) · 22 propostas | 01/12 18:26 | [Ver projeto](https://www.freelancer.com/projects/api/Polymarket-Crypto-Trading-Bot-Signals) |
@@ -87,7 +87,7 @@
 | 70% | Freelancer.com | MediBookHome Web and Apps | INR 20000–25000 (fixo) · 19 propostas | 01/12 13:28 | [Ver projeto](https://www.freelancer.com/projects/flutter/MediBookHome-Web-Apps-40844989) |
 | 70% | Freelancer.com | Bangalore Reels Creator for Conversions | INR 12500–37500 (fixo) · 10 propostas | 01/12 12:36 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Bangalore-Reels-Creator-for-Conversions) |
 | 55% | Freelancer.com | Build Secure Laundry Management System | USD 250–750 (fixo) · 21 propostas | 01/12 11:44 | [Ver projeto](https://www.freelancer.com/projects/ado-net/Build-Secure-Laundry-Management-System) |
-| 60% | Freelancer.com | Education Service Product Manager | INR 12500–37500 (fixo) · 14 propostas | 01/12 11:10 | [Ver projeto](https://www.freelancer.com/projects/product-management/Education-Service-Product-Manager) |
+| 60% | Freelancer.com | Education Service Product Manager | INR 12500–37500 (fixo) · 15 propostas | 01/12 11:10 | [Ver projeto](https://www.freelancer.com/projects/product-management/Education-Service-Product-Manager) |
 | 65% | Freelancer.com | 4BHK MEP & Wired Automation | INR 12500–37500 (fixo) · 4 propostas | 01/12 10:21 | [Ver projeto](https://www.freelancer.com/projects/mep-design/BHK-MEP-Wired-Automation) |
 | 85% | Freelancer.com | Senior Full-Stack TypeScript Developer (AI-First: Claude Code, Open AI Codex & Cursor) – B2B SaaS MVP | USD 250–750 (fixo) · 12 propostas | 01/12 09:59 | [Ver projeto](https://www.freelancer.com/projects/typescript/Senior-Full-Stack-TypeScript-Developer) |
 | 85% | Freelancer.com | LinkedIn Profile Longevity Test | USD 1000–1001 (fixo) · 16 propostas | 01/12 08:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/LinkedIn-Profile-Longevity-Test) |
