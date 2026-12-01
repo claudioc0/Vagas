@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 19:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2437 vagas | **Elegíveis (Score >= 60):** 87 vagas
+> **Última Atualização:** 01/12/2026 às 19:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2441 vagas | **Elegíveis (Score >= 60):** 88 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | SoftExpert | Engenheiro(a) de Software Júnior | Remoto | `Python, Node.js, SQL, IA/LLM` | [Candidatar-se](https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI5NjY5OTYsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **100%** | Geekhunter | Desenvolvedor Java/Kotlin Júnior | Remoto | `SQL, Docker, IA/LLM, Git` | [Candidatar-se](https://www.geekhunter.com/pt/ntt-data/jobs/desenvolvedor-java-kotlin-junior-1?utm_source=remotar) |
 | **100%** | Carreiras SoftExpert | Engenheiro(a) de Software Júnior (Python/Node.js/IA/automação) | Remoto | `Python, Node.js, SQL, IA/LLM, Git` | [Candidatar-se](https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI5NjY5OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 | **100%** | SoftExpert | Engenheiro(a) de Software Júnior (IA e Automação) | Remoto | `Python, Node.js, SQL, IA/LLM` | [Candidatar-se](https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI5NTQ3NDMsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
@@ -58,7 +59,6 @@
 | **75%** | react-brasil | [Nova Lima, Brasil] Full Cycle Developer (Júnior) na Coodesh | Indefinido | `React, Git` | [Candidatar-se](https://github.com/react-brasil/vagas/issues/3038) |
 | **75%** | backend-br | [Remoto] Dev java junior - DB1 | Remoto | `Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12444) |
 | **70%** | MJV Technology & Innovation | Trainee de Qualidade (QA / Testes) | Remoto | `-` | [Candidatar-se](https://mjv.inhire.app/vagas/b4a56dc7-cb0e-454d-a1a7-8f597be5272f/trainee-de-qualidade-qa-testes) |
-| **70%** | VExpenses | Desenvolvedor(a) Back-End Laravel Júnior | Remoto | `-` | [Candidatar-se](https://vexpenses.gupy.io/job/eyJqb2JJZCI6MTI5NDk0NTIsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 
 ---
 
@@ -88,7 +88,7 @@
 | 85% | Freelancer.com | Senior Full-Stack TypeScript Developer (AI-First: Claude Code, Open AI Codex & Cursor) – B2B SaaS MVP | USD 250–750 (fixo) · 12 propostas | 01/12 09:59 | [Ver projeto](https://www.freelancer.com/projects/typescript/Senior-Full-Stack-TypeScript-Developer) |
 | 85% | Freelancer.com | LinkedIn Profile Longevity Test | USD 1000–1001 (fixo) · 16 propostas | 01/12 08:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/LinkedIn-Profile-Longevity-Test) |
 | 100% | Workana | Desenvolvimento de Fintech Inovadora e Escalável para Milhões de Usuários | USD 100 - 250 · 12 propostas | 01/12 08:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-fintech-inovadora-e-escalavel-para-milhoes-de-usuarios) |
-| 70% | Freelancer.com | Windows App Reverse Engineering Automation | INR 12500–37500 (fixo) · 25 propostas | 01/12 08:30 | [Ver projeto](https://www.freelancer.com/projects/reverse-engineering/Windows-App-Reverse-Engineering-40844577) |
+| 70% | Freelancer.com | Windows App Reverse Engineering Automation | INR 12500–37500 (fixo) · 26 propostas | 01/12 08:30 | [Ver projeto](https://www.freelancer.com/projects/reverse-engineering/Windows-App-Reverse-Engineering-40844577) |
 | 55% | Freelancer.com | Data Cleaning for Customer Records | INR 12500–37500 (fixo) · 30 propostas | 01/12 08:17 | [Ver projeto](https://www.freelancer.com/projects/data-management/Data-Cleaning-for-Customer-Records) |
 | 55% | Freelancer.com | Pricing & Profit Optimization Plan | USD 50 (por hora) · 25 propostas | 01/12 08:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Pricing-Profit-Optimization-Plan) |
 | 75% | Workana | Desenvolvimento de Ia para Respostas Rápidas, Correção de Textos e Explicações Detalhadas | USD 100 - 250 · 28 propostas | 01/12 07:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-respostas-rapidas-correcao-de-textos-e-explicacoes-detalhadas) |
