@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 15:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2371 vagas | **Elegíveis (Score >= 60):** 84 vagas
+> **Última Atualização:** 01/12/2026 às 15:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2372 vagas | **Elegíveis (Score >= 60):** 84 vagas
 
 ---
 
@@ -81,7 +81,7 @@
 | 100% | Workana | Desenvolvimento de Fintech Inovadora e Escalável para Milhões de Usuários | USD 100 - 250 · 12 propostas | 01/12 08:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-fintech-inovadora-e-escalavel-para-milhoes-de-usuarios) |
 | 70% | Freelancer.com | Windows App Reverse Engineering Automation | INR 12500–37500 (fixo) · 22 propostas | 01/12 08:30 | [Ver projeto](https://www.freelancer.com/projects/reverse-engineering/Windows-App-Reverse-Engineering-40844577) |
 | 55% | Freelancer.com | Data Cleaning for Customer Records | INR 12500–37500 (fixo) · 30 propostas | 01/12 08:17 | [Ver projeto](https://www.freelancer.com/projects/data-management/Data-Cleaning-for-Customer-Records) |
-| 55% | Freelancer.com | Pricing & Profit Optimization Plan | USD 50 (por hora) · 22 propostas | 01/12 08:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Pricing-Profit-Optimization-Plan) |
+| 55% | Freelancer.com | Pricing & Profit Optimization Plan | USD 50 (por hora) · 23 propostas | 01/12 08:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Pricing-Profit-Optimization-Plan) |
 | 75% | Workana | Desenvolvimento de Ia para Respostas Rápidas, Correção de Textos e Explicações Detalhadas | USD 100 - 250 · 28 propostas | 01/12 07:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-respostas-rapidas-correcao-de-textos-e-explicacoes-detalhadas) |
 | 60% | Freelancer.com | Heartwarming AI Promo Reel | INR 12500–37500 (fixo) · 29 propostas | 01/12 07:36 | [Ver projeto](https://www.freelancer.com/projects/after-effects/Heartwarming-Promo-Reel) |
 | 55% | Freelancer.com | Convert PDF Tables to Excel | INR 12500–37500 (fixo) · 28 propostas | 01/12 07:16 | [Ver projeto](https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Tables-Excel-40844467) |
