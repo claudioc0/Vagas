@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 03:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2247 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 03:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2251 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 100% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 100 - 250 · 7 propostas | 01/12 02:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-314) |
-| 60% | Freelancer.com | Viral Reels for German RPG Promotion | EUR 30–250 (fixo) · 29 propostas | 01/12 02:18 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Viral-Reels-for-German-RPG) |
+| 60% | Freelancer.com | Viral Reels for German RPG Promotion | EUR 30–250 (fixo) · 30 propostas | 01/12 02:18 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Viral-Reels-for-German-RPG) |
 | 60% | 99Freelas | Plataforma SaaS de Gestão Financeira Familia | Orçamento não informado · 17 propostas | 01/12 01:52 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-saas-de-gestao-financeira-familia-802135) |
 | 55% | Freelancer.com | New PLC-HMI SCADA Build | USD 250–750 (fixo) · 29 propostas | 01/12 01:31 | [Ver projeto](https://www.freelancer.com/projects/plc/New-PLC-HMI-SCADA-Build) |
 | 80% | Workana | Automação de Respostas e Gestão de Comunicação em Whatsapp e Redes Sociais | USD 100 - 250 · 25 propostas | 01/12 00:42 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-e-gestao-de-comunicacao-em-whatsapp-e-redes-sociais) |
@@ -81,7 +81,7 @@
 | 55% | Freelancer.com | Fresh Verified Homeowner Leads Needed | USD 30–250 (fixo) · 21 propostas | 30/11 20:35 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed) |
 | 70% | Freelancer.com | Remote AI Project Assistant Opportunities | USD 750–1500 (fixo) · 30 propostas | 30/11 20:21 | [Ver projeto](https://www.freelancer.com/projects/ai-app-development/Remote-Project-Assistant-Opportunities) |
 | 80% | Freelancer.com | AI Enhancement for Existing Websites | INR 75000–150000 (fixo) · 26 propostas | 30/11 19:42 | [Ver projeto](https://www.freelancer.com/projects/web-development/Enhancement-for-Existing-Websites) |
-| 65% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 13 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
+| 65% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 14 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
 | 55% | Freelancer.com | Colour Trading App & Website | INR 12500–37500 (fixo) · 26 propostas | 30/11 18:49 | [Ver projeto](https://www.freelancer.com/projects/ios/Colour-Trading-App-Website) |
 | 55% | Freelancer.com | Complete Zoho Recruit Setup | INR 12500–37500 (fixo) · 30 propostas | 30/11 18:02 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Complete-Zoho-Recruit-Setup) |
 | 100% | Workana | Bpo financeiro | USD 100 - 250 · 7 propostas | 30/11 17:58 | [Ver projeto](https://www.workana.com/job/bpo-financeiro-38) |
