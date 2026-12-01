@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 03:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2251 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 03:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2252 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,11 +68,11 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 100% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 100 - 250 · 7 propostas | 01/12 02:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-314) |
+| 100% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 100 - 250 · 11 propostas | 01/12 02:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-314) |
 | 60% | Freelancer.com | Viral Reels for German RPG Promotion | EUR 30–250 (fixo) · 30 propostas | 01/12 02:18 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Viral-Reels-for-German-RPG) |
 | 60% | 99Freelas | Plataforma SaaS de Gestão Financeira Familia | Orçamento não informado · 17 propostas | 01/12 01:52 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-saas-de-gestao-financeira-familia-802135) |
 | 55% | Freelancer.com | New PLC-HMI SCADA Build | USD 250–750 (fixo) · 29 propostas | 01/12 01:31 | [Ver projeto](https://www.freelancer.com/projects/plc/New-PLC-HMI-SCADA-Build) |
-| 80% | Workana | Automação de Respostas e Gestão de Comunicação em Whatsapp e Redes Sociais | USD 100 - 250 · 25 propostas | 01/12 00:42 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-e-gestao-de-comunicacao-em-whatsapp-e-redes-sociais) |
+| 80% | Workana | Automação de Respostas e Gestão de Comunicação em Whatsapp e Redes Sociais | USD 100 - 250 · 26 propostas | 01/12 00:42 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-e-gestao-de-comunicacao-em-whatsapp-e-redes-sociais) |
 | 55% | Freelancer.com | Appointment Booking Mobile App Build | INR 12500–37500 (fixo) · 27 propostas | 01/12 00:40 | [Ver projeto](https://www.freelancer.com/projects/ios/Appointment-Booking-Mobile-App-Build) |
 | 55% | Workana | Desenvolvimento de Aplicativo Interativo de Reforço Escolar para Jovens Estudantes | USD 250 - 500 · 29 propostas | 30/11 23:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-interativo-de-reforco-escolar-para-jovens-estudantes) |
 | 60% | Workana | Desenvolvedor de Jogos para Criação de Jogo 2d/3d Multiplataform | USD 1.000 - 3.000 · 28 propostas | 30/11 23:29 | [Ver projeto](https://www.workana.com/job/desenvolvedor-de-jogos-para-criacao-de-jogo-2d-3d-multiplataform) |
