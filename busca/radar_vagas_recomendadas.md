@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 07:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2283 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 07:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2284 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Freelancer.com | Convert PDF Tables to Excel | INR 12500–37500 (fixo) · 14 propostas | 01/12 07:16 | [Ver projeto](https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Tables-Excel-40844467) |
 | 60% | 99Freelas | Criacao website para empresa com IA para consulta de site e informacao site | Orçamento não informado · 24 propostas | 01/12 05:14 | [Ver projeto](https://www.99freelas.com.br/project/criacao-website-para-empresa-com-ia-para-consulta-de-site-e-informacao-site-802169) |
 | 65% | Workana | Desenvolvimento de Aplicativo Empresarial com Integração Erp para Gestão de Pagamentos e Uso | USD 250 - 500 · 30 propostas | 01/12 04:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-empresarial-com-integracao-erp-para-gestao-de-pagamentos-e-uso) |
 | 55% | Freelancer.com | Solar Thermal Demonstration Model Report | USD 250–750 (fixo) · 24 propostas | 01/12 04:04 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report) |
@@ -87,7 +88,7 @@
 | 55% | Freelancer.com | Fresh Verified Homeowner Leads Needed | USD 30–250 (fixo) · 23 propostas | 30/11 20:35 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed) |
 | 70% | Freelancer.com | Remote AI Project Assistant Opportunities | USD 750–1500 (fixo) · 30 propostas | 30/11 20:21 | [Ver projeto](https://www.freelancer.com/projects/ai-app-development/Remote-Project-Assistant-Opportunities) |
 | 80% | Freelancer.com | AI Enhancement for Existing Websites | INR 75000–150000 (fixo) · 26 propostas | 30/11 19:42 | [Ver projeto](https://www.freelancer.com/projects/web-development/Enhancement-for-Existing-Websites) |
-| 65% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 16 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
+| 65% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 17 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
 | 55% | Freelancer.com | Colour Trading App & Website | INR 12500–37500 (fixo) · 26 propostas | 30/11 18:49 | [Ver projeto](https://www.freelancer.com/projects/ios/Colour-Trading-App-Website) |
 | 55% | Freelancer.com | Complete Zoho Recruit Setup | INR 12500–37500 (fixo) · 30 propostas | 30/11 18:02 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Complete-Zoho-Recruit-Setup) |
 | 100% | Workana | Bpo financeiro | USD 100 - 250 · 7 propostas | 30/11 17:58 | [Ver projeto](https://www.workana.com/job/bpo-financeiro-38) |
@@ -97,7 +98,6 @@
 | 75% | Freelancer.com | Remote AI Automation Appointment Setter | EUR 20000–50000 (fixo) · 11 propostas | 30/11 17:05 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Remote-Automation-Appointment-Setter) |
 | 55% | 99Freelas | Atualização automática para uma aplicação local | Orçamento não informado · 24 propostas | 30/11 16:10 | [Ver projeto](https://www.99freelas.com.br/project/atualizacao-automatica-para-uma-aplicacao-local-802022) |
 | 55% | 99Freelas | Arquitetura de atualização automática para aplicação local | Orçamento não informado · 28 propostas | 30/11 16:10 | [Ver projeto](https://www.99freelas.com.br/project/arquitetura-de-atualizacao-automatica-para-aplicacao-local-802022) |
-| 55% | Freelancer.com | 2.4 GHz Signal Source Investigation -- 2 | USD 250–750 (fixo) · 29 propostas | 30/11 16:04 | [Ver projeto](https://www.freelancer.com/projects/wireless/GHz-Signal-Source-Investigation) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
