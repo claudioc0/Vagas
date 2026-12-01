@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 05:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2276 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 05:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2277 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,17 +68,17 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | 99Freelas | Criacao website para empresa com IA para consulta de site e informacao site | Orçamento não informado · 14 propostas | 01/12 05:14 | [Ver projeto](https://www.99freelas.com.br/project/criacao-website-para-empresa-com-ia-para-consulta-de-site-e-informacao-site-802169) |
+| 65% | 99Freelas | Criacao website para empresa com IA para consulta de site e informacao site | Orçamento não informado · 20 propostas | 01/12 05:14 | [Ver projeto](https://www.99freelas.com.br/project/criacao-website-para-empresa-com-ia-para-consulta-de-site-e-informacao-site-802169) |
 | 65% | Workana | Desenvolvimento de Aplicativo Empresarial com Integração Erp para Gestão de Pagamentos e Uso | USD 250 - 500 · 25 propostas | 01/12 04:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-empresarial-com-integracao-erp-para-gestao-de-pagamentos-e-uso) |
 | 55% | Freelancer.com | Solar Thermal Demonstration Model Report | USD 250–750 (fixo) · 21 propostas | 01/12 04:04 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report) |
-| 100% | Workana | Desenvolvimento de Automação com Ia para Whatsapp e Geração de Conteúdo Multimídia | USD 250 - 500 · 13 propostas | 01/12 03:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-ia-para-whatsapp-e-geracao-de-conteudo-multimidia) |
+| 100% | Workana | Desenvolvimento de Automação com Ia para Whatsapp e Geração de Conteúdo Multimídia | USD 250 - 500 · 14 propostas | 01/12 03:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-ia-para-whatsapp-e-geracao-de-conteudo-multimidia) |
 | 55% | Freelancer.com | Harden Existing Microsoft 365 Security | CAD 25–50 (por hora) · 29 propostas | 01/12 03:42 | [Ver projeto](https://www.freelancer.com/projects/microsoft-365/Harden-Existing-Microsoft-Security) |
 | 55% | Freelancer.com | TikTok Shop Growth & Automation Manager | USD 250–750 (fixo) · 28 propostas | 01/12 03:39 | [Ver projeto](https://www.freelancer.com/projects/tiktok/TikTok-Shop-Growth-Automation-Manager) |
-| 100% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 100 - 250 · 15 propostas | 01/12 02:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-314) |
+| 100% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 100 - 250 · 16 propostas | 01/12 02:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-314) |
 | 60% | Freelancer.com | Viral Reels for German RPG Promotion | EUR 30–250 (fixo) · 30 propostas | 01/12 02:18 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Viral-Reels-for-German-RPG) |
 | 60% | 99Freelas | Plataforma SaaS de Gestão Financeira Familia | Orçamento não informado · 17 propostas | 01/12 01:52 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-saas-de-gestao-financeira-familia-802135) |
 | 55% | Freelancer.com | New PLC-HMI SCADA Build | USD 250–750 (fixo) · 29 propostas | 01/12 01:31 | [Ver projeto](https://www.freelancer.com/projects/plc/New-PLC-HMI-SCADA-Build) |
-| 80% | Workana | Automação de Respostas e Gestão de Comunicação em Whatsapp e Redes Sociais | USD 100 - 250 · 27 propostas | 01/12 00:42 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-e-gestao-de-comunicacao-em-whatsapp-e-redes-sociais) |
+| 80% | Workana | Automação de Respostas e Gestão de Comunicação em Whatsapp e Redes Sociais | USD 100 - 250 · 28 propostas | 01/12 00:42 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-e-gestao-de-comunicacao-em-whatsapp-e-redes-sociais) |
 | 55% | Freelancer.com | Appointment Booking Mobile App Build | INR 12500–37500 (fixo) · 27 propostas | 01/12 00:40 | [Ver projeto](https://www.freelancer.com/projects/ios/Appointment-Booking-Mobile-App-Build) |
 | 55% | Workana | Desenvolvimento de Aplicativo Interativo de Reforço Escolar para Jovens Estudantes | USD 250 - 500 · 29 propostas | 30/11 23:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-interativo-de-reforco-escolar-para-jovens-estudantes) |
 | 60% | Workana | Desenvolvedor de Jogos para Criação de Jogo 2d/3d Multiplataform | USD 1.000 - 3.000 · 28 propostas | 30/11 23:29 | [Ver projeto](https://www.workana.com/job/desenvolvedor-de-jogos-para-criacao-de-jogo-2d-3d-multiplataform) |
