@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 00:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2224 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 00:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2227 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,11 +68,12 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 55% | Freelancer.com | Appointment Booking Mobile App Build | INR 12500–37500 (fixo) · 27 propostas | 01/12 00:40 | [Ver projeto](https://www.freelancer.com/projects/ios/Appointment-Booking-Mobile-App-Build) |
 | 55% | Workana | Desenvolvimento de Aplicativo Interativo de Reforço Escolar para Jovens Estudantes | USD 250 - 500 · 29 propostas | 30/11 23:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-interativo-de-reforco-escolar-para-jovens-estudantes) |
 | 60% | Workana | Desenvolvedor de Jogos para Criação de Jogo 2d/3d Multiplataform | USD 1.000 - 3.000 · 28 propostas | 30/11 23:29 | [Ver projeto](https://www.workana.com/job/desenvolvedor-de-jogos-para-criacao-de-jogo-2d-3d-multiplataform) |
 | 95% | Workana | Automação e Integração de E-commerce (Wix, Dsers, Crm, Ia) para Crescimento Profissional | USD 100 - 250 · 25 propostas | 30/11 20:52 | [Ver projeto](https://www.workana.com/job/automacao-e-integracao-de-e-commerce-wix-dsers-crm-ia-para-crescimento-profissional) |
 | 60% | Workana | Desenvolvimento de Aplicativo Android: Samsung Turbo Ia para Otimização de Desempenho | USD 100 - 250 · 27 propostas | 30/11 20:43 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-android-samsung-turbo-ia-para-otimizacao-de-desempenho) |
-| 60% | Freelancer.com | Fresh Verified Homeowner Leads Needed | USD 30–250 (fixo) · 20 propostas | 30/11 20:35 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed) |
+| 55% | Freelancer.com | Fresh Verified Homeowner Leads Needed | USD 30–250 (fixo) · 21 propostas | 30/11 20:35 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed) |
 | 70% | Freelancer.com | Remote AI Project Assistant Opportunities | USD 750–1500 (fixo) · 30 propostas | 30/11 20:21 | [Ver projeto](https://www.freelancer.com/projects/ai-app-development/Remote-Project-Assistant-Opportunities) |
 | 80% | Freelancer.com | AI Enhancement for Existing Websites | INR 75000–150000 (fixo) · 26 propostas | 30/11 19:42 | [Ver projeto](https://www.freelancer.com/projects/web-development/Enhancement-for-Existing-Websites) |
 | 65% | Freelancer.com | Confidentiality Protection Assistance | INR 1250–2500 (por hora) · 13 propostas | 30/11 19:39 | [Ver projeto](https://www.freelancer.com/projects/website-testing/Confidentiality-Protection-Assistance) |
@@ -97,7 +98,6 @@
 | 55% | Workana | Automatização de Respostas no Whatsapp para Atendimento Empresarial Eficiente | USD 100 - 250 · 28 propostas | 30/11 10:00 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-para-atendimento-empresarial-eficiente) |
 | 70% | Freelancer.com | Automotive Services Booking Website | INR 12500–37500 (fixo) · 0 propostas | 30/11 10:00 | [Ver projeto](https://www.freelancer.com/projects/web-development/Automotive-Services-Booking-Website) |
 | 100% | Workana | Automatização de Respostas com Ia para Atendimento ao Cliente no Whatsapp | USD 100 - 250 · 13 propostas | 30/11 09:48 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-com-ia-para-atendimento-ao-cliente-no-whatsapp) |
-| 55% | Freelancer.com | Create 50 Social Media Profiles | GBP 20–250 (fixo) · 29 propostas | 30/11 08:43 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/Create-Social-Media-Profiles-40842775) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
