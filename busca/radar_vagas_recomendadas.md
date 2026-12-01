@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 18:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2418 vagas | **Elegíveis (Score >= 60):** 86 vagas
+> **Última Atualização:** 01/12/2026 às 18:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2422 vagas | **Elegíveis (Score >= 60):** 86 vagas
 
 ---
 
@@ -68,8 +68,10 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 85% | Freelancer.com | AI Social Post Drafting | INR 12500–37500 (fixo) · 20 propostas | 01/12 18:03 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Social-Post-Drafting) |
-| 95% | Workana | Desenvolvimento de Automação Inteligente para Whatsapp com Ia | USD 100 - 250 · 21 propostas | 01/12 17:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-para-whatsapp-com-ia) |
+| 80% | Freelancer.com | Polymarket & Crypto Trading Bot Signals | USD 250–750 (fixo) · 22 propostas | 01/12 18:26 | [Ver projeto](https://www.freelancer.com/projects/api/Polymarket-Crypto-Trading-Bot-Signals) |
+| 70% | Freelancer.com | AI Generated Social Posts | INR 12500–37500 (fixo) · 27 propostas | 01/12 18:20 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Generated-Social-Posts) |
+| 80% | Freelancer.com | AI Social Post Drafting | INR 12500–37500 (fixo) · 26 propostas | 01/12 18:03 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Social-Post-Drafting) |
+| 95% | Workana | Desenvolvimento de Automação Inteligente para Whatsapp com Ia | USD 100 - 250 · 23 propostas | 01/12 17:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-para-whatsapp-com-ia) |
 | 55% | 99Freelas | Automação de notícias para site e integração com redes sociais | Orçamento não informado · 27 propostas | 01/12 17:05 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-noticias-para-site-e-integracao-com-redes-sociais-802271) |
 | 80% | Workana | Desenvolvimento de Aplicativo 5m Alimentos com Inteligência Artificial para Avaliação Nutricional | USD 100 - 250 · 19 propostas | 01/12 16:50 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-5m-alimentos-com-inteligencia-artificial-para-avaliacao-nutricional) |
 | 80% | Workana | Desenvolvimento de Bot para Automatização de Respostas no Whatsapp | USD 500 - 1.000 · 30 propostas | 01/12 16:43 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-automatizacao-de-respostas-no-whatsapp) |
@@ -96,8 +98,6 @@
 | 65% | Workana | Desenvolvimento de Aplicativo Empresarial com Integração Erp para Gestão de Pagamentos e Uso | USD 250 - 500 · 30 propostas | 01/12 04:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-empresarial-com-integracao-erp-para-gestao-de-pagamentos-e-uso) |
 | 55% | Freelancer.com | Solar Thermal Demonstration Model Report | USD 250–750 (fixo) · 24 propostas | 01/12 04:04 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report) |
 | 95% | Workana | Desenvolvimento de Automação com Ia para Whatsapp e Geração de Conteúdo Multimídia | USD 250 - 500 · 24 propostas | 01/12 03:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-ia-para-whatsapp-e-geracao-de-conteudo-multimidia) |
-| 55% | Freelancer.com | Harden Existing Microsoft 365 Security | CAD 25–50 (por hora) · 29 propostas | 01/12 03:42 | [Ver projeto](https://www.freelancer.com/projects/microsoft-365/Harden-Existing-Microsoft-Security) |
-| 55% | Freelancer.com | TikTok Shop Growth & Automation Manager | USD 250–750 (fixo) · 28 propostas | 01/12 03:39 | [Ver projeto](https://www.freelancer.com/projects/tiktok/TikTok-Shop-Growth-Automation-Manager) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
