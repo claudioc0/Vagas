@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 04:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2257 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 04:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2260 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,7 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 100% | Workana | Desenvolvimento de Automação com Ia para Whatsapp e Geração de Conteúdo Multimídia | USD 250 - 500 · 10 propostas | 01/12 03:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-ia-para-whatsapp-e-geracao-de-conteudo-multimidia) |
+| 60% | Freelancer.com | Solar Thermal Demonstration Model Report | USD 250–750 (fixo) · 14 propostas | 01/12 04:04 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report) |
+| 100% | Workana | Desenvolvimento de Automação com Ia para Whatsapp e Geração de Conteúdo Multimídia | USD 250 - 500 · 11 propostas | 01/12 03:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-ia-para-whatsapp-e-geracao-de-conteudo-multimidia) |
 | 55% | Freelancer.com | Harden Existing Microsoft 365 Security | CAD 25–50 (por hora) · 29 propostas | 01/12 03:42 | [Ver projeto](https://www.freelancer.com/projects/microsoft-365/Harden-Existing-Microsoft-Security) |
 | 55% | Freelancer.com | TikTok Shop Growth & Automation Manager | USD 250–750 (fixo) · 28 propostas | 01/12 03:39 | [Ver projeto](https://www.freelancer.com/projects/tiktok/TikTok-Shop-Growth-Automation-Manager) |
 | 100% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 100 - 250 · 12 propostas | 01/12 02:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-314) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | 2.4 GHz Signal Source Investigation -- 2 | USD 250–750 (fixo) · 29 propostas | 30/11 16:04 | [Ver projeto](https://www.freelancer.com/projects/wireless/GHz-Signal-Source-Investigation) |
 | 75% | Freelancer.com | Social Messaging App Clone - 30/11/2026 10:32 EST | INR 12500–37500 (fixo) · 12 propostas | 30/11 15:44 | [Ver projeto](https://www.freelancer.com/projects/android/Social-Messaging-App-Clone-EST) |
 | 60% | Freelancer.com | Copy Data into Excel | INR 12500–37500 (fixo) · 14 propostas | 30/11 15:38 | [Ver projeto](https://www.freelancer.com/projects/data-management/Copy-Data-into-Excel) |
-| 70% | Freelancer.com | Bulk Claude Subscriptions for Vietnam | USD 50000–100000 (fixo) · 2 propostas | 30/11 14:37 | [Ver projeto](https://www.freelancer.com/projects/software-sales/Bulk-Claude-Subscriptions-for-Vietnam) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
