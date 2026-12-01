@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 14:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2358 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 14:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2367 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,10 +68,11 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | Reddit comment posting — websites, business email, cloud & AI tools | USD 15–25 (por hora) · 22 propostas | 01/12 14:06 | [Ver projeto](https://www.freelancer.com/projects/community-management/Reddit-comment-posting-websites-business-40844994) |
+| 70% | Freelancer.com | AI Draft Instagram Carousel Copy | INR 12500–37500 (fixo) · 26 propostas | 01/12 14:31 | [Ver projeto](https://www.freelancer.com/projects/ai-chatbot-development/Draft-Instagram-Carousel-Copy) |
+| 60% | Freelancer.com | Reddit comment posting — websites, business email, cloud & AI tools | USD 15–25 (por hora) · 23 propostas | 01/12 14:06 | [Ver projeto](https://www.freelancer.com/projects/community-management/Reddit-comment-posting-websites-business-40844994) |
 | 75% | Workana | Desenvolvimento de Goleiro Robótico Autônomo com Visão Computacional | USD 250 - 500 · 25 propostas | 01/12 13:50 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-goleiro-robotico-autonomo-com-visao-computacional) |
 | 70% | Freelancer.com | MediBookHome Web and Apps | INR 20000–25000 (fixo) · 19 propostas | 01/12 13:28 | [Ver projeto](https://www.freelancer.com/projects/flutter/MediBookHome-Web-Apps-40844989) |
-| 70% | Freelancer.com | Bangalore Reels Creator for Conversions | INR 12500–37500 (fixo) · 8 propostas | 01/12 12:36 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Bangalore-Reels-Creator-for-Conversions) |
+| 70% | Freelancer.com | Bangalore Reels Creator for Conversions | INR 12500–37500 (fixo) · 9 propostas | 01/12 12:36 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Bangalore-Reels-Creator-for-Conversions) |
 | 55% | Freelancer.com | Build Secure Laundry Management System | USD 250–750 (fixo) · 21 propostas | 01/12 11:44 | [Ver projeto](https://www.freelancer.com/projects/ado-net/Build-Secure-Laundry-Management-System) |
 | 65% | Freelancer.com | Education Service Product Manager | INR 12500–37500 (fixo) · 10 propostas | 01/12 11:10 | [Ver projeto](https://www.freelancer.com/projects/product-management/Education-Service-Product-Manager) |
 | 65% | Freelancer.com | 4BHK MEP & Wired Automation | INR 12500–37500 (fixo) · 2 propostas | 01/12 10:21 | [Ver projeto](https://www.freelancer.com/projects/mep-design/BHK-MEP-Wired-Automation) |
@@ -97,7 +98,6 @@
 | 80% | Workana | Automação de Respostas e Gestão de Comunicação em Whatsapp e Redes Sociais | USD 100 - 250 · 28 propostas | 01/12 00:42 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-e-gestao-de-comunicacao-em-whatsapp-e-redes-sociais) |
 | 55% | Freelancer.com | Appointment Booking Mobile App Build | INR 12500–37500 (fixo) · 27 propostas | 01/12 00:40 | [Ver projeto](https://www.freelancer.com/projects/ios/Appointment-Booking-Mobile-App-Build) |
 | 55% | Workana | Desenvolvimento de Aplicativo Interativo de Reforço Escolar para Jovens Estudantes | USD 250 - 500 · 29 propostas | 30/11 23:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-interativo-de-reforco-escolar-para-jovens-estudantes) |
-| 60% | Workana | Desenvolvedor de Jogos para Criação de Jogo 2d/3d Multiplataform | USD 1.000 - 3.000 · 28 propostas | 30/11 23:29 | [Ver projeto](https://www.workana.com/job/desenvolvedor-de-jogos-para-criacao-de-jogo-2d-3d-multiplataform) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
