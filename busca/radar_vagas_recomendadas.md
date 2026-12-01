@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 12:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2320 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 12:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2337 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 70% | Freelancer.com | Bangalore Reels Creator for Conversions | INR 12500–37500 (fixo) · 5 propostas | 01/12 12:36 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Bangalore-Reels-Creator-for-Conversions) |
 | 55% | Freelancer.com | Build Secure Laundry Management System | USD 250–750 (fixo) · 21 propostas | 01/12 11:44 | [Ver projeto](https://www.freelancer.com/projects/ado-net/Build-Secure-Laundry-Management-System) |
 | 65% | Freelancer.com | Education Service Product Manager | INR 12500–37500 (fixo) · 8 propostas | 01/12 11:10 | [Ver projeto](https://www.freelancer.com/projects/product-management/Education-Service-Product-Manager) |
 | 65% | Freelancer.com | 4BHK MEP & Wired Automation | INR 12500–37500 (fixo) · 2 propostas | 01/12 10:21 | [Ver projeto](https://www.freelancer.com/projects/mep-design/BHK-MEP-Wired-Automation) |
@@ -97,7 +98,6 @@
 | 95% | Workana | Automação e Integração de E-commerce (Wix, Dsers, Crm, Ia) para Crescimento Profissional | USD 100 - 250 · 25 propostas | 30/11 20:52 | [Ver projeto](https://www.workana.com/job/automacao-e-integracao-de-e-commerce-wix-dsers-crm-ia-para-crescimento-profissional) |
 | 60% | Workana | Desenvolvimento de Aplicativo Android: Samsung Turbo Ia para Otimização de Desempenho | USD 100 - 250 · 27 propostas | 30/11 20:43 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-android-samsung-turbo-ia-para-otimizacao-de-desempenho) |
 | 55% | Freelancer.com | Fresh Verified Homeowner Leads Needed | USD 30–250 (fixo) · 25 propostas | 30/11 20:35 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed) |
-| 70% | Freelancer.com | Remote AI Project Assistant Opportunities | USD 750–1500 (fixo) · 30 propostas | 30/11 20:21 | [Ver projeto](https://www.freelancer.com/projects/ai-app-development/Remote-Project-Assistant-Opportunities) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
