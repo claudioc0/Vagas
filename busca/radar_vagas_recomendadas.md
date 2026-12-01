@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2396 vagas | **Elegíveis (Score >= 60):** 85 vagas
+> **Última Atualização:** 01/12/2026 às 17:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2401 vagas | **Elegíveis (Score >= 60):** 85 vagas
 
 ---
 
@@ -68,10 +68,11 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 85% | Workana | Desenvolvimento de Aplicativo 5m Alimentos com Inteligência Artificial para Avaliação Nutricional | USD 100 - 250 · 8 propostas | 01/12 16:50 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-5m-alimentos-com-inteligencia-artificial-para-avaliacao-nutricional) |
-| 80% | Workana | Desenvolvimento de Bot para Automatização de Respostas no Whatsapp | USD 500 - 1.000 · 26 propostas | 01/12 16:43 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-automatizacao-de-respostas-no-whatsapp) |
+| 55% | 99Freelas | Automação de notícias para site e integração com redes sociais | Orçamento não informado · 27 propostas | 01/12 17:05 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-noticias-para-site-e-integracao-com-redes-sociais-802271) |
+| 80% | Workana | Desenvolvimento de Aplicativo 5m Alimentos com Inteligência Artificial para Avaliação Nutricional | USD 100 - 250 · 11 propostas | 01/12 16:50 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-5m-alimentos-com-inteligencia-artificial-para-avaliacao-nutricional) |
+| 80% | Workana | Desenvolvimento de Bot para Automatização de Respostas no Whatsapp | USD 500 - 1.000 · 30 propostas | 01/12 16:43 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-automatizacao-de-respostas-no-whatsapp) |
 | 85% | Workana | Automação de Tarefas e Gestão de Redes Sociais (Instagram e Whatsapp) | USD 100 - 250 · 20 propostas | 01/12 15:44 | [Ver projeto](https://www.workana.com/job/automacao-de-tarefas-e-gestao-de-redes-sociais-instagram-e-whatsapp) |
-| 60% | Freelancer.com | Write 2026 Technology Trends Article | INR 12500–37500 (fixo) · 28 propostas | 01/12 15:41 | [Ver projeto](https://www.freelancer.com/projects/artificial-intelligence/Write-Technology-Trends-Article) |
+| 60% | Freelancer.com | Write 2026 Technology Trends Article | INR 12500–37500 (fixo) · 30 propostas | 01/12 15:41 | [Ver projeto](https://www.freelancer.com/projects/artificial-intelligence/Write-Technology-Trends-Article) |
 | 70% | Freelancer.com | AI Draft Instagram Carousel Copy | INR 12500–37500 (fixo) · 30 propostas | 01/12 14:31 | [Ver projeto](https://www.freelancer.com/projects/ai-chatbot-development/Draft-Instagram-Carousel-Copy) |
 | 60% | Freelancer.com | Reddit comment posting — websites, business email, cloud & AI tools | USD 15–25 (por hora) · 29 propostas | 01/12 14:06 | [Ver projeto](https://www.freelancer.com/projects/community-management/Reddit-comment-posting-websites-business-40844994) |
 | 75% | Workana | Desenvolvimento de Goleiro Robótico Autônomo com Visão Computacional | USD 250 - 500 · 25 propostas | 01/12 13:50 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-goleiro-robotico-autonomo-com-visao-computacional) |
@@ -85,7 +86,7 @@
 | 100% | Workana | Desenvolvimento de Fintech Inovadora e Escalável para Milhões de Usuários | USD 100 - 250 · 12 propostas | 01/12 08:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-fintech-inovadora-e-escalavel-para-milhoes-de-usuarios) |
 | 70% | Freelancer.com | Windows App Reverse Engineering Automation | INR 12500–37500 (fixo) · 24 propostas | 01/12 08:30 | [Ver projeto](https://www.freelancer.com/projects/reverse-engineering/Windows-App-Reverse-Engineering-40844577) |
 | 55% | Freelancer.com | Data Cleaning for Customer Records | INR 12500–37500 (fixo) · 30 propostas | 01/12 08:17 | [Ver projeto](https://www.freelancer.com/projects/data-management/Data-Cleaning-for-Customer-Records) |
-| 55% | Freelancer.com | Pricing & Profit Optimization Plan | USD 50 (por hora) · 23 propostas | 01/12 08:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Pricing-Profit-Optimization-Plan) |
+| 55% | Freelancer.com | Pricing & Profit Optimization Plan | USD 50 (por hora) · 24 propostas | 01/12 08:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Pricing-Profit-Optimization-Plan) |
 | 75% | Workana | Desenvolvimento de Ia para Respostas Rápidas, Correção de Textos e Explicações Detalhadas | USD 100 - 250 · 28 propostas | 01/12 07:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-respostas-rapidas-correcao-de-textos-e-explicacoes-detalhadas) |
 | 60% | Freelancer.com | Heartwarming AI Promo Reel | INR 12500–37500 (fixo) · 29 propostas | 01/12 07:36 | [Ver projeto](https://www.freelancer.com/projects/after-effects/Heartwarming-Promo-Reel) |
 | 55% | Freelancer.com | Convert PDF Tables to Excel | INR 12500–37500 (fixo) · 28 propostas | 01/12 07:16 | [Ver projeto](https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Tables-Excel-40844467) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | TikTok Shop Growth & Automation Manager | USD 250–750 (fixo) · 28 propostas | 01/12 03:39 | [Ver projeto](https://www.freelancer.com/projects/tiktok/TikTok-Shop-Growth-Automation-Manager) |
 | 95% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 100 - 250 · 29 propostas | 01/12 02:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-314) |
 | 60% | Freelancer.com | Viral Reels for German RPG Promotion | EUR 30–250 (fixo) · 30 propostas | 01/12 02:18 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Viral-Reels-for-German-RPG) |
-| 60% | 99Freelas | Plataforma SaaS de Gestão Financeira Familia | Orçamento não informado · 17 propostas | 01/12 01:52 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-saas-de-gestao-financeira-familia-802135) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
