@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 17:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2401 vagas | **Elegíveis (Score >= 60):** 85 vagas
+> **Última Atualização:** 01/12/2026 às 17:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2406 vagas | **Elegíveis (Score >= 60):** 85 vagas
 
 ---
 
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 55% | 99Freelas | Automação de notícias para site e integração com redes sociais | Orçamento não informado · 27 propostas | 01/12 17:05 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-noticias-para-site-e-integracao-com-redes-sociais-802271) |
-| 80% | Workana | Desenvolvimento de Aplicativo 5m Alimentos com Inteligência Artificial para Avaliação Nutricional | USD 100 - 250 · 11 propostas | 01/12 16:50 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-5m-alimentos-com-inteligencia-artificial-para-avaliacao-nutricional) |
+| 80% | Workana | Desenvolvimento de Aplicativo 5m Alimentos com Inteligência Artificial para Avaliação Nutricional | USD 100 - 250 · 14 propostas | 01/12 16:50 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-5m-alimentos-com-inteligencia-artificial-para-avaliacao-nutricional) |
 | 80% | Workana | Desenvolvimento de Bot para Automatização de Respostas no Whatsapp | USD 500 - 1.000 · 30 propostas | 01/12 16:43 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-automatizacao-de-respostas-no-whatsapp) |
 | 85% | Workana | Automação de Tarefas e Gestão de Redes Sociais (Instagram e Whatsapp) | USD 100 - 250 · 20 propostas | 01/12 15:44 | [Ver projeto](https://www.workana.com/job/automacao-de-tarefas-e-gestao-de-redes-sociais-instagram-e-whatsapp) |
 | 60% | Freelancer.com | Write 2026 Technology Trends Article | INR 12500–37500 (fixo) · 30 propostas | 01/12 15:41 | [Ver projeto](https://www.freelancer.com/projects/artificial-intelligence/Write-Technology-Trends-Article) |
@@ -79,7 +79,7 @@
 | 70% | Freelancer.com | MediBookHome Web and Apps | INR 20000–25000 (fixo) · 19 propostas | 01/12 13:28 | [Ver projeto](https://www.freelancer.com/projects/flutter/MediBookHome-Web-Apps-40844989) |
 | 70% | Freelancer.com | Bangalore Reels Creator for Conversions | INR 12500–37500 (fixo) · 9 propostas | 01/12 12:36 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Bangalore-Reels-Creator-for-Conversions) |
 | 55% | Freelancer.com | Build Secure Laundry Management System | USD 250–750 (fixo) · 21 propostas | 01/12 11:44 | [Ver projeto](https://www.freelancer.com/projects/ado-net/Build-Secure-Laundry-Management-System) |
-| 60% | Freelancer.com | Education Service Product Manager | INR 12500–37500 (fixo) · 11 propostas | 01/12 11:10 | [Ver projeto](https://www.freelancer.com/projects/product-management/Education-Service-Product-Manager) |
+| 60% | Freelancer.com | Education Service Product Manager | INR 12500–37500 (fixo) · 13 propostas | 01/12 11:10 | [Ver projeto](https://www.freelancer.com/projects/product-management/Education-Service-Product-Manager) |
 | 65% | Freelancer.com | 4BHK MEP & Wired Automation | INR 12500–37500 (fixo) · 2 propostas | 01/12 10:21 | [Ver projeto](https://www.freelancer.com/projects/mep-design/BHK-MEP-Wired-Automation) |
 | 85% | Freelancer.com | Senior Full-Stack TypeScript Developer (AI-First: Claude Code, Open AI Codex & Cursor) – B2B SaaS MVP | USD 250–750 (fixo) · 12 propostas | 01/12 09:59 | [Ver projeto](https://www.freelancer.com/projects/typescript/Senior-Full-Stack-TypeScript-Developer) |
 | 85% | Freelancer.com | LinkedIn Profile Longevity Test | USD 1000–1001 (fixo) · 16 propostas | 01/12 08:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/LinkedIn-Profile-Longevity-Test) |
