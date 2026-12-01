@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 21:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2453 vagas | **Elegíveis (Score >= 60):** 88 vagas
+> **Última Atualização:** 01/12/2026 às 21:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2457 vagas | **Elegíveis (Score >= 60):** 88 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 55% | Freelancer.com | Armed Policing and Public Trust Analysis | GBP 20–250 (fixo) · 29 propostas | 01/12 21:08 | [Ver projeto](https://www.freelancer.com/projects/public-relations/Armed-Policing-Public-Trust-Analysis) |
 | 75% | Freelancer.com | Acquire Mature Codebase | USD 250–750 (fixo) · 4 propostas | 01/12 21:00 | [Ver projeto](https://www.freelancer.com/projects/nextjs/Acquire-Mature-Codebase) |
 | 80% | Freelancer.com | Polymarket & Crypto Trading Bot Signals | USD 250–750 (fixo) · 22 propostas | 01/12 18:26 | [Ver projeto](https://www.freelancer.com/projects/api/Polymarket-Crypto-Trading-Bot-Signals) |
 | 70% | Freelancer.com | AI Generated Social Posts | INR 12500–37500 (fixo) · 27 propostas | 01/12 18:20 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Generated-Social-Posts) |
@@ -89,7 +90,7 @@
 | 85% | Freelancer.com | Senior Full-Stack TypeScript Developer (AI-First: Claude Code, Open AI Codex & Cursor) – B2B SaaS MVP | USD 250–750 (fixo) · 12 propostas | 01/12 09:59 | [Ver projeto](https://www.freelancer.com/projects/typescript/Senior-Full-Stack-TypeScript-Developer) |
 | 85% | Freelancer.com | LinkedIn Profile Longevity Test | USD 1000–1001 (fixo) · 16 propostas | 01/12 08:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/LinkedIn-Profile-Longevity-Test) |
 | 100% | Workana | Desenvolvimento de Fintech Inovadora e Escalável para Milhões de Usuários | USD 100 - 250 · 12 propostas | 01/12 08:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-fintech-inovadora-e-escalavel-para-milhoes-de-usuarios) |
-| 70% | Freelancer.com | Windows App Reverse Engineering Automation | INR 12500–37500 (fixo) · 26 propostas | 01/12 08:30 | [Ver projeto](https://www.freelancer.com/projects/reverse-engineering/Windows-App-Reverse-Engineering-40844577) |
+| 70% | Freelancer.com | Windows App Reverse Engineering Automation | INR 12500–37500 (fixo) · 27 propostas | 01/12 08:30 | [Ver projeto](https://www.freelancer.com/projects/reverse-engineering/Windows-App-Reverse-Engineering-40844577) |
 | 55% | Freelancer.com | Data Cleaning for Customer Records | INR 12500–37500 (fixo) · 30 propostas | 01/12 08:17 | [Ver projeto](https://www.freelancer.com/projects/data-management/Data-Cleaning-for-Customer-Records) |
 | 55% | Freelancer.com | Pricing & Profit Optimization Plan | USD 50 (por hora) · 25 propostas | 01/12 08:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Pricing-Profit-Optimization-Plan) |
 | 75% | Workana | Desenvolvimento de Ia para Respostas Rápidas, Correção de Textos e Explicações Detalhadas | USD 100 - 250 · 28 propostas | 01/12 07:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-respostas-rapidas-correcao-de-textos-e-explicacoes-detalhadas) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | Convert PDF Tables to Excel | INR 12500–37500 (fixo) · 28 propostas | 01/12 07:16 | [Ver projeto](https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Tables-Excel-40844467) |
 | 60% | 99Freelas | Criacao website para empresa com IA para consulta de site e informacao site | Orçamento não informado · 30 propostas | 01/12 05:14 | [Ver projeto](https://www.99freelas.com.br/project/criacao-website-para-empresa-com-ia-para-consulta-de-site-e-informacao-site-802169) |
 | 65% | Workana | Desenvolvimento de Aplicativo Empresarial com Integração Erp para Gestão de Pagamentos e Uso | USD 250 - 500 · 30 propostas | 01/12 04:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-empresarial-com-integracao-erp-para-gestao-de-pagamentos-e-uso) |
-| 55% | Freelancer.com | Solar Thermal Demonstration Model Report | USD 250–750 (fixo) · 24 propostas | 01/12 04:04 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
