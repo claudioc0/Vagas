@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 16:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2390 vagas | **Elegíveis (Score >= 60):** 85 vagas
+> **Última Atualização:** 01/12/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2396 vagas | **Elegíveis (Score >= 60):** 85 vagas
 
 ---
 
@@ -68,10 +68,12 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 85% | Workana | Desenvolvimento de Aplicativo 5m Alimentos com Inteligência Artificial para Avaliação Nutricional | USD 100 - 250 · 8 propostas | 01/12 16:50 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-5m-alimentos-com-inteligencia-artificial-para-avaliacao-nutricional) |
+| 80% | Workana | Desenvolvimento de Bot para Automatização de Respostas no Whatsapp | USD 500 - 1.000 · 26 propostas | 01/12 16:43 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-automatizacao-de-respostas-no-whatsapp) |
 | 85% | Workana | Automação de Tarefas e Gestão de Redes Sociais (Instagram e Whatsapp) | USD 100 - 250 · 20 propostas | 01/12 15:44 | [Ver projeto](https://www.workana.com/job/automacao-de-tarefas-e-gestao-de-redes-sociais-instagram-e-whatsapp) |
-| 60% | Freelancer.com | Write 2026 Technology Trends Article | INR 12500–37500 (fixo) · 27 propostas | 01/12 15:41 | [Ver projeto](https://www.freelancer.com/projects/artificial-intelligence/Write-Technology-Trends-Article) |
+| 60% | Freelancer.com | Write 2026 Technology Trends Article | INR 12500–37500 (fixo) · 28 propostas | 01/12 15:41 | [Ver projeto](https://www.freelancer.com/projects/artificial-intelligence/Write-Technology-Trends-Article) |
 | 70% | Freelancer.com | AI Draft Instagram Carousel Copy | INR 12500–37500 (fixo) · 30 propostas | 01/12 14:31 | [Ver projeto](https://www.freelancer.com/projects/ai-chatbot-development/Draft-Instagram-Carousel-Copy) |
-| 60% | Freelancer.com | Reddit comment posting — websites, business email, cloud & AI tools | USD 15–25 (por hora) · 28 propostas | 01/12 14:06 | [Ver projeto](https://www.freelancer.com/projects/community-management/Reddit-comment-posting-websites-business-40844994) |
+| 60% | Freelancer.com | Reddit comment posting — websites, business email, cloud & AI tools | USD 15–25 (por hora) · 29 propostas | 01/12 14:06 | [Ver projeto](https://www.freelancer.com/projects/community-management/Reddit-comment-posting-websites-business-40844994) |
 | 75% | Workana | Desenvolvimento de Goleiro Robótico Autônomo com Visão Computacional | USD 250 - 500 · 25 propostas | 01/12 13:50 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-goleiro-robotico-autonomo-com-visao-computacional) |
 | 70% | Freelancer.com | MediBookHome Web and Apps | INR 20000–25000 (fixo) · 19 propostas | 01/12 13:28 | [Ver projeto](https://www.freelancer.com/projects/flutter/MediBookHome-Web-Apps-40844989) |
 | 70% | Freelancer.com | Bangalore Reels Creator for Conversions | INR 12500–37500 (fixo) · 9 propostas | 01/12 12:36 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Bangalore-Reels-Creator-for-Conversions) |
@@ -96,8 +98,6 @@
 | 95% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 100 - 250 · 29 propostas | 01/12 02:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-314) |
 | 60% | Freelancer.com | Viral Reels for German RPG Promotion | EUR 30–250 (fixo) · 30 propostas | 01/12 02:18 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Viral-Reels-for-German-RPG) |
 | 60% | 99Freelas | Plataforma SaaS de Gestão Financeira Familia | Orçamento não informado · 17 propostas | 01/12 01:52 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-saas-de-gestao-financeira-familia-802135) |
-| 55% | Freelancer.com | New PLC-HMI SCADA Build | USD 250–750 (fixo) · 29 propostas | 01/12 01:31 | [Ver projeto](https://www.freelancer.com/projects/plc/New-PLC-HMI-SCADA-Build) |
-| 80% | Workana | Automação de Respostas e Gestão de Comunicação em Whatsapp e Redes Sociais | USD 100 - 250 · 28 propostas | 01/12 00:42 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-e-gestao-de-comunicacao-em-whatsapp-e-redes-sociais) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
