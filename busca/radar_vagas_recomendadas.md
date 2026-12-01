@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 08:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2288 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 08:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2289 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -68,10 +68,11 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Freelancer.com | Pricing & Profit Optimization Plan | USD 50 (por hora) · 17 propostas | 01/12 08:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Pricing-Profit-Optimization-Plan) |
 | 80% | Workana | Desenvolvimento de Ia para Respostas Rápidas, Correção de Textos e Explicações Detalhadas | USD 100 - 250 · 16 propostas | 01/12 07:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-respostas-rapidas-correcao-de-textos-e-explicacoes-detalhadas) |
-| 60% | Freelancer.com | Heartwarming AI Promo Reel | INR 12500–37500 (fixo) · 24 propostas | 01/12 07:36 | [Ver projeto](https://www.freelancer.com/projects/after-effects/Heartwarming-Promo-Reel) |
-| 55% | Freelancer.com | Convert PDF Tables to Excel | INR 12500–37500 (fixo) · 25 propostas | 01/12 07:16 | [Ver projeto](https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Tables-Excel-40844467) |
-| 60% | 99Freelas | Criacao website para empresa com IA para consulta de site e informacao site | Orçamento não informado · 24 propostas | 01/12 05:14 | [Ver projeto](https://www.99freelas.com.br/project/criacao-website-para-empresa-com-ia-para-consulta-de-site-e-informacao-site-802169) |
+| 60% | Freelancer.com | Heartwarming AI Promo Reel | INR 12500–37500 (fixo) · 26 propostas | 01/12 07:36 | [Ver projeto](https://www.freelancer.com/projects/after-effects/Heartwarming-Promo-Reel) |
+| 55% | Freelancer.com | Convert PDF Tables to Excel | INR 12500–37500 (fixo) · 28 propostas | 01/12 07:16 | [Ver projeto](https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Tables-Excel-40844467) |
+| 60% | 99Freelas | Criacao website para empresa com IA para consulta de site e informacao site | Orçamento não informado · 25 propostas | 01/12 05:14 | [Ver projeto](https://www.99freelas.com.br/project/criacao-website-para-empresa-com-ia-para-consulta-de-site-e-informacao-site-802169) |
 | 65% | Workana | Desenvolvimento de Aplicativo Empresarial com Integração Erp para Gestão de Pagamentos e Uso | USD 250 - 500 · 30 propostas | 01/12 04:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-empresarial-com-integracao-erp-para-gestao-de-pagamentos-e-uso) |
 | 55% | Freelancer.com | Solar Thermal Demonstration Model Report | USD 250–750 (fixo) · 24 propostas | 01/12 04:04 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report) |
 | 100% | Workana | Desenvolvimento de Automação com Ia para Whatsapp e Geração de Conteúdo Multimídia | USD 250 - 500 · 15 propostas | 01/12 03:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-ia-para-whatsapp-e-geracao-de-conteudo-multimidia) |
@@ -97,7 +98,6 @@
 | 60% | 99Freelas | Configuração de NAS e dublagem por IA | Orçamento não informado · 30 propostas | 30/11 17:51 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-de-nas-e-dublagem-por-ia-802049) |
 | 70% | 99Freelas | Automação de assistente com IA no WhatsApp: Make, OpenAI e Google Sheets | Orçamento não informado · 30 propostas | 30/11 17:49 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-assistente-com-ia-no-whatsapp-make-openai-e-google-sheets-802047) |
 | 70% | 99Freelas | Desenvolvimento de Prontuário React com Inteligência Artificial | Orçamento não informado · 24 propostas | 30/11 17:32 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-prontuario-react-com-inteligencia-artificial-802042) |
-| 75% | Freelancer.com | Remote AI Automation Appointment Setter | EUR 20000–50000 (fixo) · 11 propostas | 30/11 17:05 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Remote-Automation-Appointment-Setter) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
