@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/12/2026 às 09:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2298 vagas | **Elegíveis (Score >= 60):** 83 vagas
+> **Última Atualização:** 01/12/2026 às 09:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2300 vagas | **Elegíveis (Score >= 60):** 83 vagas
 
 ---
 
@@ -71,18 +71,18 @@
 | 85% | Freelancer.com | LinkedIn Profile Longevity Test | USD 1000–1001 (fixo) · 16 propostas | 01/12 08:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/LinkedIn-Profile-Longevity-Test) |
 | 100% | Workana | Desenvolvimento de Fintech Inovadora e Escalável para Milhões de Usuários | USD 100 - 250 · 5 propostas | 01/12 08:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-fintech-inovadora-e-escalavel-para-milhoes-de-usuarios) |
 | 75% | Freelancer.com | Windows App Reverse Engineering Automation | INR 12500–37500 (fixo) · 20 propostas | 01/12 08:30 | [Ver projeto](https://www.freelancer.com/projects/reverse-engineering/Windows-App-Reverse-Engineering-40844577) |
-| 60% | Freelancer.com | Data Cleaning for Customer Records | INR 12500–37500 (fixo) · 19 propostas | 01/12 08:17 | [Ver projeto](https://www.freelancer.com/projects/data-management/Data-Cleaning-for-Customer-Records) |
+| 55% | Freelancer.com | Data Cleaning for Customer Records | INR 12500–37500 (fixo) · 22 propostas | 01/12 08:17 | [Ver projeto](https://www.freelancer.com/projects/data-management/Data-Cleaning-for-Customer-Records) |
 | 60% | Freelancer.com | Pricing & Profit Optimization Plan | USD 50 (por hora) · 18 propostas | 01/12 08:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Pricing-Profit-Optimization-Plan) |
-| 80% | Workana | Desenvolvimento de Ia para Respostas Rápidas, Correção de Textos e Explicações Detalhadas | USD 100 - 250 · 19 propostas | 01/12 07:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-respostas-rapidas-correcao-de-textos-e-explicacoes-detalhadas) |
+| 75% | Workana | Desenvolvimento de Ia para Respostas Rápidas, Correção de Textos e Explicações Detalhadas | USD 100 - 250 · 21 propostas | 01/12 07:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-respostas-rapidas-correcao-de-textos-e-explicacoes-detalhadas) |
 | 60% | Freelancer.com | Heartwarming AI Promo Reel | INR 12500–37500 (fixo) · 29 propostas | 01/12 07:36 | [Ver projeto](https://www.freelancer.com/projects/after-effects/Heartwarming-Promo-Reel) |
 | 55% | Freelancer.com | Convert PDF Tables to Excel | INR 12500–37500 (fixo) · 28 propostas | 01/12 07:16 | [Ver projeto](https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Tables-Excel-40844467) |
-| 60% | 99Freelas | Criacao website para empresa com IA para consulta de site e informacao site | Orçamento não informado · 26 propostas | 01/12 05:14 | [Ver projeto](https://www.99freelas.com.br/project/criacao-website-para-empresa-com-ia-para-consulta-de-site-e-informacao-site-802169) |
+| 60% | 99Freelas | Criacao website para empresa com IA para consulta de site e informacao site | Orçamento não informado · 29 propostas | 01/12 05:14 | [Ver projeto](https://www.99freelas.com.br/project/criacao-website-para-empresa-com-ia-para-consulta-de-site-e-informacao-site-802169) |
 | 65% | Workana | Desenvolvimento de Aplicativo Empresarial com Integração Erp para Gestão de Pagamentos e Uso | USD 250 - 500 · 30 propostas | 01/12 04:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-empresarial-com-integracao-erp-para-gestao-de-pagamentos-e-uso) |
 | 55% | Freelancer.com | Solar Thermal Demonstration Model Report | USD 250–750 (fixo) · 24 propostas | 01/12 04:04 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report) |
-| 100% | Workana | Desenvolvimento de Automação com Ia para Whatsapp e Geração de Conteúdo Multimídia | USD 250 - 500 · 15 propostas | 01/12 03:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-ia-para-whatsapp-e-geracao-de-conteudo-multimidia) |
+| 100% | Workana | Desenvolvimento de Automação com Ia para Whatsapp e Geração de Conteúdo Multimídia | USD 250 - 500 · 17 propostas | 01/12 03:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-ia-para-whatsapp-e-geracao-de-conteudo-multimidia) |
 | 55% | Freelancer.com | Harden Existing Microsoft 365 Security | CAD 25–50 (por hora) · 29 propostas | 01/12 03:42 | [Ver projeto](https://www.freelancer.com/projects/microsoft-365/Harden-Existing-Microsoft-Security) |
 | 55% | Freelancer.com | TikTok Shop Growth & Automation Manager | USD 250–750 (fixo) · 28 propostas | 01/12 03:39 | [Ver projeto](https://www.freelancer.com/projects/tiktok/TikTok-Shop-Growth-Automation-Manager) |
-| 100% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 100 - 250 · 17 propostas | 01/12 02:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-314) |
+| 100% | Workana | Desenvolvimento de Chatbot com Ia para Automação de Respostas no Whatsapp | USD 100 - 250 · 19 propostas | 01/12 02:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-ia-para-automacao-de-respostas-no-whatsapp-314) |
 | 60% | Freelancer.com | Viral Reels for German RPG Promotion | EUR 30–250 (fixo) · 30 propostas | 01/12 02:18 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Viral-Reels-for-German-RPG) |
 | 60% | 99Freelas | Plataforma SaaS de Gestão Financeira Familia | Orçamento não informado · 17 propostas | 01/12 01:52 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-saas-de-gestao-financeira-familia-802135) |
 | 55% | Freelancer.com | New PLC-HMI SCADA Build | USD 250–750 (fixo) · 29 propostas | 01/12 01:31 | [Ver projeto](https://www.freelancer.com/projects/plc/New-PLC-HMI-SCADA-Build) |
