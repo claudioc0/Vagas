@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 01:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2513 vagas | **Elegíveis (Score >= 60):** 88 vagas
+> **Última Atualização:** 02/12/2026 às 01:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2514 vagas | **Elegíveis (Score >= 60):** 88 vagas
 
 ---
 
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 60% | Freelancer.com | I would like to have an AI image of my wife, in various "adult " scenarios, outfits, extra things, etc.. | USD 30–250 (fixo) · 24 propostas | 02/12 00:39 | [Ver projeto](https://www.freelancer.com/projects/ai-image-generation/would-like-have-image-wife) |
-| 70% | Freelancer.com | Telegram-to-PocketOption Auto Trading Bot | INR 12500–37500 (fixo) · 26 propostas | 02/12 00:10 | [Ver projeto](https://www.freelancer.com/projects/python/Telegram-PocketOption-Auto-Trading-Bot) |
+| 70% | Freelancer.com | Telegram-to-PocketOption Auto Trading Bot | INR 12500–37500 (fixo) · 27 propostas | 02/12 00:10 | [Ver projeto](https://www.freelancer.com/projects/python/Telegram-PocketOption-Auto-Trading-Bot) |
 | 95% | Workana | Profissional Experiente para Auditoria e Evolução de Plataforma Saas B2b | USD 100 - 250 · 28 propostas | 01/12 22:28 | [Ver projeto](https://www.workana.com/job/profissional-experiente-para-auditoria-e-evolucao-de-plataforma-saas-b2b) |
 | 70% | 99Freelas | Automatização com IA no TikTok | Orçamento não informado · 30 propostas | 01/12 21:51 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-com-ia-no-tiktok-802384) |
 | 55% | Freelancer.com | Armed Policing and Public Trust Analysis | GBP 20–250 (fixo) · 30 propostas | 01/12 21:08 | [Ver projeto](https://www.freelancer.com/projects/public-relations/Armed-Policing-Public-Trust-Analysis) |
@@ -87,7 +87,7 @@
 | 60% | Freelancer.com | Reddit comment posting — websites, business email, cloud & AI tools | USD 15–25 (por hora) · 30 propostas | 01/12 14:06 | [Ver projeto](https://www.freelancer.com/projects/community-management/Reddit-comment-posting-websites-business-40844994) |
 | 75% | Workana | Desenvolvimento de Goleiro Robótico Autônomo com Visão Computacional | USD 250 - 500 · 25 propostas | 01/12 13:50 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-goleiro-robotico-autonomo-com-visao-computacional) |
 | 70% | Freelancer.com | MediBookHome Web and Apps | INR 20000–25000 (fixo) · 19 propostas | 01/12 13:28 | [Ver projeto](https://www.freelancer.com/projects/flutter/MediBookHome-Web-Apps-40844989) |
-| 65% | Freelancer.com | Bangalore Reels Creator for Conversions | INR 12500–37500 (fixo) · 11 propostas | 01/12 12:36 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Bangalore-Reels-Creator-for-Conversions) |
+| 65% | Freelancer.com | Bangalore Reels Creator for Conversions | INR 12500–37500 (fixo) · 12 propostas | 01/12 12:36 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Bangalore-Reels-Creator-for-Conversions) |
 | 55% | Freelancer.com | Build Secure Laundry Management System | USD 250–750 (fixo) · 21 propostas | 01/12 11:44 | [Ver projeto](https://www.freelancer.com/projects/ado-net/Build-Secure-Laundry-Management-System) |
 | 60% | Freelancer.com | Education Service Product Manager | INR 12500–37500 (fixo) · 16 propostas | 01/12 11:10 | [Ver projeto](https://www.freelancer.com/projects/product-management/Education-Service-Product-Manager) |
 | 65% | Freelancer.com | 4BHK MEP & Wired Automation | INR 12500–37500 (fixo) · 4 propostas | 01/12 10:21 | [Ver projeto](https://www.freelancer.com/projects/mep-design/BHK-MEP-Wired-Automation) |
