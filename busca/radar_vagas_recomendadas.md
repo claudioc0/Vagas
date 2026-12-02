@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 19:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2912 vagas | **Elegíveis (Score >= 60):** 115 vagas
+> **Última Atualização:** 02/12/2026 às 19:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2921 vagas | **Elegíveis (Score >= 60):** 117 vagas
 
 ---
 
@@ -45,6 +45,7 @@
 | **85%** | KPMG | Analista de IA Junior - Aplicada ao Mercado Financeiro | Remoto | `IA/LLM` | [Candidatar-se](https://kpmg.inhire.app/vagas/e63d02d2-3044-4b1a-976b-eb8a097329b8/analista-de-ia-junior-aplicada-ao-mercado-financeiro) |
 | **85%** | Fast2Mine | Analista de Testes e Qualidade Júnior | Remoto | `Python` | [Candidatar-se](https://fast2mine.vagas.solides.com.br/vaga/951758?origem=remotar) |
 | **85%** | BIP Brasil | Desenvolvedor Full Stack Júnior | Remoto | `IA/LLM` | [Candidatar-se](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ4NDksInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
+| **80%** | Jump | Desenvolvedor Backend | Remoto | `TypeScript, Node.js` | [Candidatar-se](https://jump.inhire.app/vagas/20afeca3-18bb-4069-b597-f01d045dc3c2/desenvolvedora-backend) |
 | **80%** | Orizon | Engenheiro de Dados Júnior | Remoto | `SQL` | [Candidatar-se](https://orizon.inhire.app/vagas/b7a7ae31-b508-46da-8751-25d109879293/engenheiro-de-dados-junior) |
 | **80%** | mazzatech | 3762: Desenvolvedor(a) Full Stack Júnior – PHP | Remoto | `React` | [Candidatar-se](https://mazzatech.inhire.app/vagas/aa9cc8b0-d04f-4626-8b27-c9eccc704d6c/3762-desenvolvedora-full-stack-junior-php) |
 | **80%** | Smart NX | Desenvolvedor Back-end Jr. | Remoto | `Node.js` | [Candidatar-se](https://smartnx.gupy.io/job/eyJqb2JJZCI6MTI4OTcxMjEsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
@@ -58,7 +59,6 @@
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Marketplace de Lojistas) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1973) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Integração de Pedidos) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1972) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Gestão de Pedidos de Compra) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1971) |
-| **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Fila de Pedidos) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1969) |
 
 ---
 
