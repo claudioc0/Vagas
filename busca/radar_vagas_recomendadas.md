@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 21:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2946 vagas | **Elegíveis (Score >= 60):** 117 vagas
+> **Última Atualização:** 02/12/2026 às 21:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2955 vagas | **Elegíveis (Score >= 60):** 118 vagas
 
 ---
 
@@ -45,6 +45,7 @@
 | **85%** | KPMG | Analista de IA Junior - Aplicada ao Mercado Financeiro | Remoto | `IA/LLM` | [Candidatar-se](https://kpmg.inhire.app/vagas/e63d02d2-3044-4b1a-976b-eb8a097329b8/analista-de-ia-junior-aplicada-ao-mercado-financeiro) |
 | **85%** | Fast2Mine | Analista de Testes e Qualidade Júnior | Remoto | `Python` | [Candidatar-se](https://fast2mine.vagas.solides.com.br/vaga/951758?origem=remotar) |
 | **85%** | BIP Brasil | Desenvolvedor Full Stack Júnior | Remoto | `IA/LLM` | [Candidatar-se](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ4NDksInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
+| **80%** | Unimed Guarulhos | ANALISTA DE SISTEMAS JR - SGU | Remoto | `SQL` | [Candidatar-se](https://www.linkedin.com/jobs/view/4495405912) |
 | **80%** | Jump | Desenvolvedor Backend | Remoto | `TypeScript, Node.js` | [Candidatar-se](https://jump.inhire.app/vagas/20afeca3-18bb-4069-b597-f01d045dc3c2/desenvolvedora-backend) |
 | **80%** | Orizon | Engenheiro de Dados Júnior | Remoto | `SQL` | [Candidatar-se](https://orizon.inhire.app/vagas/b7a7ae31-b508-46da-8751-25d109879293/engenheiro-de-dados-junior) |
 | **80%** | mazzatech | 3762: Desenvolvedor(a) Full Stack Júnior – PHP | Remoto | `React` | [Candidatar-se](https://mazzatech.inhire.app/vagas/aa9cc8b0-d04f-4626-8b27-c9eccc704d6c/3762-desenvolvedora-full-stack-junior-php) |
@@ -58,7 +59,6 @@
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Notificações) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1974) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Marketplace de Lojistas) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1973) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Integração de Pedidos) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1972) |
-| **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Gestão de Pedidos de Compra) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1971) |
 
 ---
 
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 60% | Freelancer.com | PLC Control for Synchronized Stepper Motors -- 2 | GBP 20–250 (fixo) · 13 propostas | 02/12 20:44 | [Ver projeto](https://www.freelancer.com/projects/engineering/PLC-Control-for-Synchronized-Stepper) |
-| 55% | Freelancer.com | Best Country for IV Facility | USD 250–750 (fixo) · 26 propostas | 02/12 20:08 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Best-Country-for-Facility) |
+| 55% | Freelancer.com | Best Country for IV Facility | USD 250–750 (fixo) · 28 propostas | 02/12 20:08 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Best-Country-for-Facility) |
 | 85% | Freelancer.com | AI Forex Trading Dashboard | INR 12000–25000 (fixo) · 26 propostas | 02/12 20:05 | [Ver projeto](https://www.freelancer.com/projects/web-development/Forex-Trading-Dashboard) |
 | 75% | 99Freelas | Desenvolvimento de aplicativo PWA com IA para reconhecimento de alimentos | Orçamento não informado · 19 propostas | 02/12 19:56 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-aplicativo-pwa-com-ia-para-reconhecimento-de-alimentos-802626) |
 | 80% | 99Freelas | Desenvolvimento de assistente com IA (chatbot RAG) para aplicação web | Orçamento não informado · 2 propostas | 02/12 18:59 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-com-ia-chatbot-rag-para-aplicacao-web-802618) |
