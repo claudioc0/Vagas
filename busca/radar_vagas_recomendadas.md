@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 10:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2566 vagas | **Elegíveis (Score >= 60):** 88 vagas
+> **Última Atualização:** 02/12/2026 às 11:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2567 vagas | **Elegíveis (Score >= 60):** 88 vagas
 
 ---
 
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 55% | Freelancer.com | Operational Performance and Efficiency Analysis Using Data Envelopment Analysis | GBP 20–250 (fixo) · 26 propostas | 02/12 10:23 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Operational-Performance-Efficiency) |
-| 60% | Freelancer.com | Saudi Day Surgery Feasibility Study | USD 750–1000 (fixo) · 20 propostas | 02/12 10:20 | [Ver projeto](https://www.freelancer.com/projects/financial-modeling/Saudi-Day-Surgery-Feasibility-Study) |
+| 55% | Freelancer.com | Saudi Day Surgery Feasibility Study | USD 750–1000 (fixo) · 22 propostas | 02/12 10:20 | [Ver projeto](https://www.freelancer.com/projects/financial-modeling/Saudi-Day-Surgery-Feasibility-Study) |
 | 55% | Workana | Criacao do aplicativo de renda facil - plataforma de oportunidades e geracao de renda | USD 500 - 1.000 · 28 propostas | 02/12 09:05 | [Ver projeto](https://www.workana.com/job/criacao-do-aplicativo-de-renda-facil-plataforma-de-oportunidades-e-geracao-de-renda) |
 | 70% | Freelancer.com | Academic Editing for AI Social Media Manuscript | HKD 2000–6000 (fixo) · 4 propostas | 02/12 08:14 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Academic-Editing-for-Social-Media-40846408) |
 | 70% | Freelancer.com | AI & Big Data Report | EUR 30–250 (fixo) · 27 propostas | 02/12 07:39 | [Ver projeto](https://www.freelancer.com/projects/big-data/Big-Data-Report) |
