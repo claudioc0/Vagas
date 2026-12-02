@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 20:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2931 vagas | **Elegíveis (Score >= 60):** 117 vagas
+> **Última Atualização:** 02/12/2026 às 20:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2937 vagas | **Elegíveis (Score >= 60):** 117 vagas
 
 ---
 
@@ -68,6 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Freelancer.com | Best Country for IV Facility | USD 250–750 (fixo) · 16 propostas | 02/12 20:08 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Best-Country-for-Facility) |
+| 85% | Freelancer.com | AI Forex Trading Dashboard | INR 12000–25000 (fixo) · 26 propostas | 02/12 20:05 | [Ver projeto](https://www.freelancer.com/projects/web-development/Forex-Trading-Dashboard) |
 | 75% | 99Freelas | Desenvolvimento de aplicativo PWA com IA para reconhecimento de alimentos | Orçamento não informado · 19 propostas | 02/12 19:56 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-aplicativo-pwa-com-ia-para-reconhecimento-de-alimentos-802626) |
 | 80% | 99Freelas | Desenvolvimento de assistente com IA (chatbot RAG) para aplicação web | Orçamento não informado · 2 propostas | 02/12 18:59 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-com-ia-chatbot-rag-para-aplicacao-web-802618) |
 | 80% | Freelancer.com | AI GoHighLevel Lead Follow-Up Workflow | INR 12500–37500 (fixo) · 26 propostas | 02/12 17:23 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/GoHighLevel-Lead-Follow-Workflow) |
@@ -76,7 +78,7 @@
 | 80% | Workana | Desenvolvedor Full Stack Sênior para Evolução e Recuperação de Plataforma Saas | USD 1.000 - 3.000 · 27 propostas | 02/12 16:50 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-senior-para-evolucao-e-recuperacao-de-plataforma-saas) |
 | 60% | Freelancer.com | Convert Scanned PDFs to Excel | INR 12500–37500 (fixo) · 28 propostas | 02/12 16:32 | [Ver projeto](https://www.freelancer.com/projects/abbyy-finereader/Convert-Scanned-PDFs-Excel-40847119) |
 | 55% | Freelancer.com | Engine Failure Analysis Report | GBP 250–750 (fixo) · 30 propostas | 02/12 16:03 | [Ver projeto](https://www.freelancer.com/projects/automotive-engineering/Engine-Failure-Analysis-Report) |
-| 60% | Freelancer.com | Exploring the Human Side of AI: Seeking Professionals in Changing Industries | USD 250–750 (fixo) · 29 propostas | 02/12 15:45 | [Ver projeto](https://www.freelancer.com/projects/content-writing/Exploring-the-Human-Side-Seeking) |
+| 60% | Freelancer.com | Exploring the Human Side of AI: Seeking Professionals in Changing Industries | USD 250–750 (fixo) · 30 propostas | 02/12 15:45 | [Ver projeto](https://www.freelancer.com/projects/content-writing/Exploring-the-Human-Side-Seeking) |
 | 65% | 99Freelas | Finalizar e Publicar App Web com IA (Protótipo Google AI Studio) | Orçamento não informado · 12 propostas | 02/12 13:27 | [Ver projeto](https://www.99freelas.com.br/project/finalizar-e-publicar-app-web-com-ia-prototipo-google-ai-studio-802518) |
 | 60% | 99Freelas | Consultoria e implementação de ecossistemas de IA: ChatGPT Business e Claude | Orçamento não informado · 29 propostas | 02/12 13:19 | [Ver projeto](https://www.99freelas.com.br/project/consultoria-e-implementacao-de-ecossistemas-de-ia-chatgpt-business-e-claude-802516) |
 | 55% | Freelancer.com | Publishable Medical Literature Review | USD 250–750 (fixo) · 27 propostas | 02/12 12:23 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Publishable-Medical-Literature-Review) |
@@ -96,8 +98,6 @@
 | 75% | Freelancer.com | Acquire Mature Codebase | USD 250–750 (fixo) · 4 propostas | 01/12 21:00 | [Ver projeto](https://www.freelancer.com/projects/nextjs/Acquire-Mature-Codebase) |
 | 80% | Freelancer.com | Polymarket & Crypto Trading Bot Signals | USD 250–750 (fixo) · 22 propostas | 01/12 18:26 | [Ver projeto](https://www.freelancer.com/projects/api/Polymarket-Crypto-Trading-Bot-Signals) |
 | 70% | Freelancer.com | AI Generated Social Posts | INR 12500–37500 (fixo) · 27 propostas | 01/12 18:20 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Generated-Social-Posts) |
-| 80% | Freelancer.com | AI Social Post Drafting | INR 12500–37500 (fixo) · 26 propostas | 01/12 18:03 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Social-Post-Drafting) |
-| 95% | Workana | Desenvolvimento de Automação Inteligente para Whatsapp com Ia | USD 100 - 250 · 23 propostas | 01/12 17:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-para-whatsapp-com-ia) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
