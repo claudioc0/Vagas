@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 09:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2562 vagas | **Elegíveis (Score >= 60):** 88 vagas
+> **Última Atualização:** 02/12/2026 às 09:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2563 vagas | **Elegíveis (Score >= 60):** 88 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Workana | Criacao do aplicativo de renda facil - plataforma de oportunidades e geracao de renda | USD 500 - 1.000 · 13 propostas | 02/12 09:05 | [Ver projeto](https://www.workana.com/job/criacao-do-aplicativo-de-renda-facil-plataforma-de-oportunidades-e-geracao-de-renda) |
 | 70% | Freelancer.com | Academic Editing for AI Social Media Manuscript | HKD 2000–6000 (fixo) · 4 propostas | 02/12 08:14 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Academic-Editing-for-Social-Media-40846408) |
 | 70% | Freelancer.com | AI & Big Data Report | EUR 30–250 (fixo) · 27 propostas | 02/12 07:39 | [Ver projeto](https://www.freelancer.com/projects/big-data/Big-Data-Report) |
 | 65% | Freelancer.com | Grow CASI’s AI Community | INR 12500–37500 (fixo) · 14 propostas | 02/12 05:49 | [Ver projeto](https://www.freelancer.com/projects/content-creation/Grow-CASI-Community) |
@@ -97,7 +98,6 @@
 | 85% | Freelancer.com | Senior Full-Stack TypeScript Developer (AI-First: Claude Code, Open AI Codex & Cursor) – B2B SaaS MVP | USD 250–750 (fixo) · 12 propostas | 01/12 09:59 | [Ver projeto](https://www.freelancer.com/projects/typescript/Senior-Full-Stack-TypeScript-Developer) |
 | 85% | Freelancer.com | LinkedIn Profile Longevity Test | USD 1000–1001 (fixo) · 16 propostas | 01/12 08:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/LinkedIn-Profile-Longevity-Test) |
 | 100% | Workana | Desenvolvimento de Fintech Inovadora e Escalável para Milhões de Usuários | USD 100 - 250 · 12 propostas | 01/12 08:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-fintech-inovadora-e-escalavel-para-milhoes-de-usuarios) |
-| 70% | Freelancer.com | Windows App Reverse Engineering Automation | INR 12500–37500 (fixo) · 27 propostas | 01/12 08:30 | [Ver projeto](https://www.freelancer.com/projects/reverse-engineering/Windows-App-Reverse-Engineering-40844577) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
