@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 21:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2960 vagas | **Elegíveis (Score >= 60):** 118 vagas
+> **Última Atualização:** 02/12/2026 às 22:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2964 vagas | **Elegíveis (Score >= 60):** 118 vagas
 
 ---
 
@@ -68,6 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Freelancer.com | Profit Growth Strategy Consultant | USD 1500–3000 (fixo) · 20 propostas | 02/12 21:53 | [Ver projeto](https://www.freelancer.com/projects/business-consultant/Profit-Growth-Strategy-Consultant) |
+| 75% | Freelancer.com | AI Romance Roleplay Scripts | USD 15–25 (por hora) · 20 propostas | 02/12 21:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Romance-Roleplay-Scripts) |
 | 60% | Freelancer.com | PLC Control for Synchronized Stepper Motors -- 2 | GBP 20–250 (fixo) · 13 propostas | 02/12 20:44 | [Ver projeto](https://www.freelancer.com/projects/engineering/PLC-Control-for-Synchronized-Stepper) |
 | 55% | Freelancer.com | Best Country for IV Facility | USD 250–750 (fixo) · 30 propostas | 02/12 20:08 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Best-Country-for-Facility) |
 | 85% | Freelancer.com | AI Forex Trading Dashboard | INR 12000–25000 (fixo) · 26 propostas | 02/12 20:05 | [Ver projeto](https://www.freelancer.com/projects/web-development/Forex-Trading-Dashboard) |
@@ -96,8 +98,6 @@
 | 95% | Workana | Profissional Experiente para Auditoria e Evolução de Plataforma Saas B2b | USD 100 - 250 · 28 propostas | 01/12 22:28 | [Ver projeto](https://www.workana.com/job/profissional-experiente-para-auditoria-e-evolucao-de-plataforma-saas-b2b) |
 | 70% | 99Freelas | Automatização com IA no TikTok | Orçamento não informado · 30 propostas | 01/12 21:51 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-com-ia-no-tiktok-802384) |
 | 55% | Freelancer.com | Armed Policing and Public Trust Analysis | GBP 20–250 (fixo) · 30 propostas | 01/12 21:08 | [Ver projeto](https://www.freelancer.com/projects/public-relations/Armed-Policing-Public-Trust-Analysis) |
-| 75% | Freelancer.com | Acquire Mature Codebase | USD 250–750 (fixo) · 4 propostas | 01/12 21:00 | [Ver projeto](https://www.freelancer.com/projects/nextjs/Acquire-Mature-Codebase) |
-| 80% | Freelancer.com | Polymarket & Crypto Trading Bot Signals | USD 250–750 (fixo) · 22 propostas | 01/12 18:26 | [Ver projeto](https://www.freelancer.com/projects/api/Polymarket-Crypto-Trading-Bot-Signals) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
