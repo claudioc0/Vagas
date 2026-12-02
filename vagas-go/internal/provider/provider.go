@@ -2,6 +2,7 @@ package provider
 
 import (
 	"context"
+	"io"
 	"vagas-go/internal/domain"
 )
 
@@ -10,6 +11,11 @@ type Provider interface {
 	ID() string
 	Name() string
 	Fetch(ctx context.Context) ([]domain.Job, error)
+}
+
+// bufCopy copia até max bytes de r para w
+func bufCopy(w io.Writer, r io.Reader, max int64) (int64, error) {
+	return io.Copy(w, io.LimitReader(r, max))
 }
 
 // maxDescLen limita a descrição guardada; longa o bastante para o scorer enxergar

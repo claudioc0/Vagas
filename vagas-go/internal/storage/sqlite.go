@@ -89,6 +89,11 @@ func (db *DB) migrate() error {
 		FOREIGN KEY(vaga_id) REFERENCES vagas(id)
 	);
 
+	CREATE TABLE IF NOT EXISTS estado (
+		chave TEXT PRIMARY KEY,
+		valor TEXT
+	);
+
 	CREATE INDEX IF NOT EXISTS idx_vagas_score ON vagas(fit_score DESC);
 	CREATE INDEX IF NOT EXISTS idx_vagas_empresa ON vagas(empresa);
 	CREATE INDEX IF NOT EXISTS idx_candidaturas_status ON candidaturas(status);
@@ -348,6 +353,23 @@ func (db *DB) ListUnnotifiedJobs(ctx context.Context, minScore int, canal string
 	}
 
 	return jobs, nil
+}
+
+// GetState lê um estado persistente simples (vazio se não existir)
+func (db *DB) GetState(ctx context.Context, key string) (string, error) {
+	var v sql.NullString
+	err := db.conn.QueryRowContext(ctx, "SELECT valor FROM estado WHERE chave = ?", key).Scan(&v)
+	if err == sql.ErrNoRows {
+		return "", nil
+	}
+	return v.String, err
+}
+
+// SetState grava um estado persistente simples
+func (db *DB) SetState(ctx context.Context, key, value string) error {
+	_, err := db.conn.ExecContext(ctx,
+		"INSERT INTO estado (chave, valor) VALUES (?, ?) ON CONFLICT(chave) DO UPDATE SET valor = excluded.valor", key, value)
+	return err
 }
 
 // JobLinksBySource devolve os links já salvos de uma fonte (para não reprocessá-los)
