@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 18:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2898 vagas | **Elegíveis (Score >= 60):** 115 vagas
+> **Última Atualização:** 02/12/2026 às 19:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2902 vagas | **Elegíveis (Score >= 60):** 115 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 80% | 99Freelas | Desenvolvimento de assistente com IA (chatbot RAG) para aplicação web | Orçamento não informado · 2 propostas | 02/12 18:59 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-com-ia-chatbot-rag-para-aplicacao-web-802618) |
 | 80% | Freelancer.com | AI GoHighLevel Lead Follow-Up Workflow | INR 12500–37500 (fixo) · 26 propostas | 02/12 17:23 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/GoHighLevel-Lead-Follow-Workflow) |
 | 65% | Freelancer.com | Custom CRM & Property Platform | INR 40000–50000 (fixo) · 1 propostas | 02/12 17:15 | [Ver projeto](https://www.freelancer.com/projects/crm/Custom-CRM-Property-Platform) |
 | 70% | 99Freelas | Site para venda de agente de IA | Orçamento não informado · 21 propostas | 02/12 16:59 | [Ver projeto](https://www.99freelas.com.br/project/site-para-venda-de-agente-de-ia-802583) |
@@ -97,7 +98,6 @@
 | 80% | Freelancer.com | AI Social Post Drafting | INR 12500–37500 (fixo) · 26 propostas | 01/12 18:03 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Social-Post-Drafting) |
 | 95% | Workana | Desenvolvimento de Automação Inteligente para Whatsapp com Ia | USD 100 - 250 · 23 propostas | 01/12 17:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-para-whatsapp-com-ia) |
 | 55% | 99Freelas | Automação de notícias para site e integração com redes sociais | Orçamento não informado · 27 propostas | 01/12 17:05 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-noticias-para-site-e-integracao-com-redes-sociais-802271) |
-| 80% | Workana | Desenvolvimento de Aplicativo 5m Alimentos com Inteligência Artificial para Avaliação Nutricional | USD 100 - 250 · 19 propostas | 01/12 16:50 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-5m-alimentos-com-inteligencia-artificial-para-avaliacao-nutricional) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
