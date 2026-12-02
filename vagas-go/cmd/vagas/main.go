@@ -87,7 +87,9 @@ func main() {
 			}
 			geek := provider.NewGeekHunterProvider(knownGeek)
 			lin := provider.NewLinkedInProvider(db)
-			engine := pipeline.NewEngine(db, gh, rem, gup, cat, free, f99, wk, geek, lin)
+			ij := provider.NewInfoJobsProvider()
+			thor := provider.NewProgramaThorProvider()
+			engine := pipeline.NewEngine(db, gh, rem, gup, cat, free, f99, wk, geek, lin, ij, thor)
 
 			stats, err := engine.Run(ctx, false)
 			if err != nil {
