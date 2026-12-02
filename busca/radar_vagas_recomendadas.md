@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2871 vagas | **Elegíveis (Score >= 60):** 113 vagas
+> **Última Atualização:** 02/12/2026 às 18:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2876 vagas | **Elegíveis (Score >= 60):** 114 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | Sigma Software Group | Junior Data Engineer | Remoto | `Python, SQL, IA/LLM` | [Candidatar-se](https://jobs.smartrecruiters.com/SigmaSoftware2/744000164575110-junior-data-engineer?utm_source=remotar) |
 | **100%** | SoftExpert | Engenheiro(a) de Software Júnior | Remoto | `Python, Node.js, SQL, IA/LLM` | [Candidatar-se](https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI5NjY5OTYsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **100%** | Geekhunter | Desenvolvedor Java/Kotlin Júnior | Remoto | `SQL, Docker, IA/LLM, Git` | [Candidatar-se](https://www.geekhunter.com/pt/ntt-data/jobs/desenvolvedor-java-kotlin-junior-1?utm_source=remotar) |
 | **100%** | Carreiras SoftExpert | Engenheiro(a) de Software Júnior (Python/Node.js/IA/automação) | Remoto | `Python, Node.js, SQL, IA/LLM, Git` | [Candidatar-se](https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI5NjY5OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
@@ -58,7 +59,6 @@
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Integração de Pedidos) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1972) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Gestão de Pedidos de Compra) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1971) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Fila de Pedidos) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1969) |
-| **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Catalogo e Busca) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1967) |
 
 ---
 
@@ -74,7 +74,7 @@
 | 80% | Workana | Desenvolvedor Full Stack Sênior para Evolução e Recuperação de Plataforma Saas | USD 1.000 - 3.000 · 27 propostas | 02/12 16:50 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-senior-para-evolucao-e-recuperacao-de-plataforma-saas) |
 | 60% | Freelancer.com | Convert Scanned PDFs to Excel | INR 12500–37500 (fixo) · 28 propostas | 02/12 16:32 | [Ver projeto](https://www.freelancer.com/projects/abbyy-finereader/Convert-Scanned-PDFs-Excel-40847119) |
 | 55% | Freelancer.com | Engine Failure Analysis Report | GBP 250–750 (fixo) · 30 propostas | 02/12 16:03 | [Ver projeto](https://www.freelancer.com/projects/automotive-engineering/Engine-Failure-Analysis-Report) |
-| 60% | Freelancer.com | Exploring the Human Side of AI: Seeking Professionals in Changing Industries | USD 250–750 (fixo) · 26 propostas | 02/12 15:45 | [Ver projeto](https://www.freelancer.com/projects/content-writing/Exploring-the-Human-Side-Seeking) |
+| 60% | Freelancer.com | Exploring the Human Side of AI: Seeking Professionals in Changing Industries | USD 250–750 (fixo) · 28 propostas | 02/12 15:45 | [Ver projeto](https://www.freelancer.com/projects/content-writing/Exploring-the-Human-Side-Seeking) |
 | 65% | 99Freelas | Finalizar e Publicar App Web com IA (Protótipo Google AI Studio) | Orçamento não informado · 12 propostas | 02/12 13:27 | [Ver projeto](https://www.99freelas.com.br/project/finalizar-e-publicar-app-web-com-ia-prototipo-google-ai-studio-802518) |
 | 60% | 99Freelas | Consultoria e implementação de ecossistemas de IA: ChatGPT Business e Claude | Orçamento não informado · 29 propostas | 02/12 13:19 | [Ver projeto](https://www.99freelas.com.br/project/consultoria-e-implementacao-de-ecossistemas-de-ia-chatgpt-business-e-claude-802516) |
 | 55% | Freelancer.com | Publishable Medical Literature Review | USD 250–750 (fixo) · 27 propostas | 02/12 12:23 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Publishable-Medical-Literature-Review) |
@@ -85,7 +85,7 @@
 | 55% | Workana | Criacao do aplicativo de renda facil - plataforma de oportunidades e geracao de renda | USD 500 - 1.000 · 28 propostas | 02/12 09:05 | [Ver projeto](https://www.workana.com/job/criacao-do-aplicativo-de-renda-facil-plataforma-de-oportunidades-e-geracao-de-renda) |
 | 70% | Freelancer.com | Academic Editing for AI Social Media Manuscript | HKD 2000–6000 (fixo) · 4 propostas | 02/12 08:14 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Academic-Editing-for-Social-Media-40846408) |
 | 70% | Freelancer.com | AI & Big Data Report | EUR 30–250 (fixo) · 27 propostas | 02/12 07:39 | [Ver projeto](https://www.freelancer.com/projects/big-data/Big-Data-Report) |
-| 60% | Freelancer.com | Grow CASI’s AI Community | INR 12500–37500 (fixo) · 21 propostas | 02/12 05:49 | [Ver projeto](https://www.freelancer.com/projects/content-creation/Grow-CASI-Community) |
+| 60% | Freelancer.com | Grow CASI’s AI Community | INR 12500–37500 (fixo) · 22 propostas | 02/12 05:49 | [Ver projeto](https://www.freelancer.com/projects/content-creation/Grow-CASI-Community) |
 | 60% | Freelancer.com | I would like to have an AI image of my wife, in various "adult " scenarios, outfits, extra things, etc.. | USD 30–250 (fixo) · 24 propostas | 02/12 00:39 | [Ver projeto](https://www.freelancer.com/projects/ai-image-generation/would-like-have-image-wife) |
 | 70% | Freelancer.com | Telegram-to-PocketOption Auto Trading Bot | INR 12500–37500 (fixo) · 30 propostas | 02/12 00:10 | [Ver projeto](https://www.freelancer.com/projects/python/Telegram-PocketOption-Auto-Trading-Bot) |
 | 95% | Workana | Profissional Experiente para Auditoria e Evolução de Plataforma Saas B2b | USD 100 - 250 · 28 propostas | 01/12 22:28 | [Ver projeto](https://www.workana.com/job/profissional-experiente-para-auditoria-e-evolucao-de-plataforma-saas-b2b) |
