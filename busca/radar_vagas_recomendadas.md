@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2490 vagas | **Elegíveis (Score >= 60):** 88 vagas
+> **Última Atualização:** 02/12/2026 às 00:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2493 vagas | **Elegíveis (Score >= 60):** 88 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | Freelancer.com | Telegram-to-PocketOption Auto Trading Bot | INR 12500–37500 (fixo) · 12 propostas | 02/12 00:10 | [Ver projeto](https://www.freelancer.com/projects/python/Telegram-PocketOption-Auto-Trading-Bot) |
 | 95% | Workana | Profissional Experiente para Auditoria e Evolução de Plataforma Saas B2b | USD 100 - 250 · 28 propostas | 01/12 22:28 | [Ver projeto](https://www.workana.com/job/profissional-experiente-para-auditoria-e-evolucao-de-plataforma-saas-b2b) |
 | 70% | 99Freelas | Automatização com IA no TikTok | Orçamento não informado · 30 propostas | 01/12 21:51 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-com-ia-no-tiktok-802384) |
 | 55% | Freelancer.com | Armed Policing and Public Trust Analysis | GBP 20–250 (fixo) · 30 propostas | 01/12 21:08 | [Ver projeto](https://www.freelancer.com/projects/public-relations/Armed-Policing-Public-Trust-Analysis) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | Pricing & Profit Optimization Plan | USD 50 (por hora) · 25 propostas | 01/12 08:03 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Pricing-Profit-Optimization-Plan) |
 | 75% | Workana | Desenvolvimento de Ia para Respostas Rápidas, Correção de Textos e Explicações Detalhadas | USD 100 - 250 · 28 propostas | 01/12 07:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-respostas-rapidas-correcao-de-textos-e-explicacoes-detalhadas) |
 | 60% | Freelancer.com | Heartwarming AI Promo Reel | INR 12500–37500 (fixo) · 29 propostas | 01/12 07:36 | [Ver projeto](https://www.freelancer.com/projects/after-effects/Heartwarming-Promo-Reel) |
-| 55% | Freelancer.com | Convert PDF Tables to Excel | INR 12500–37500 (fixo) · 28 propostas | 01/12 07:16 | [Ver projeto](https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Tables-Excel-40844467) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
