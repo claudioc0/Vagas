@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 08:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2554 vagas | **Elegíveis (Score >= 60):** 88 vagas
+> **Última Atualização:** 02/12/2026 às 08:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2558 vagas | **Elegíveis (Score >= 60):** 88 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 70% | Freelancer.com | Academic Editing for AI Social Media Manuscript | HKD 2000–6000 (fixo) · 4 propostas | 02/12 08:14 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Academic-Editing-for-Social-Media-40846408) |
 | 70% | Freelancer.com | AI & Big Data Report | EUR 30–250 (fixo) · 27 propostas | 02/12 07:39 | [Ver projeto](https://www.freelancer.com/projects/big-data/Big-Data-Report) |
 | 65% | Freelancer.com | Grow CASI’s AI Community | INR 12500–37500 (fixo) · 14 propostas | 02/12 05:49 | [Ver projeto](https://www.freelancer.com/projects/content-creation/Grow-CASI-Community) |
 | 60% | Freelancer.com | I would like to have an AI image of my wife, in various "adult " scenarios, outfits, extra things, etc.. | USD 30–250 (fixo) · 24 propostas | 02/12 00:39 | [Ver projeto](https://www.freelancer.com/projects/ai-image-generation/would-like-have-image-wife) |
@@ -97,7 +98,6 @@
 | 85% | Freelancer.com | LinkedIn Profile Longevity Test | USD 1000–1001 (fixo) · 16 propostas | 01/12 08:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/LinkedIn-Profile-Longevity-Test) |
 | 100% | Workana | Desenvolvimento de Fintech Inovadora e Escalável para Milhões de Usuários | USD 100 - 250 · 12 propostas | 01/12 08:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-fintech-inovadora-e-escalavel-para-milhoes-de-usuarios) |
 | 70% | Freelancer.com | Windows App Reverse Engineering Automation | INR 12500–37500 (fixo) · 27 propostas | 01/12 08:30 | [Ver projeto](https://www.freelancer.com/projects/reverse-engineering/Windows-App-Reverse-Engineering-40844577) |
-| 55% | Freelancer.com | Data Cleaning for Customer Records | INR 12500–37500 (fixo) · 30 propostas | 01/12 08:17 | [Ver projeto](https://www.freelancer.com/projects/data-management/Data-Cleaning-for-Customer-Records) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
