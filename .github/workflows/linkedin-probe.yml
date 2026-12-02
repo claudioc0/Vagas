@@ -1,0 +1,20 @@
+name: LinkedIn probe (temporário)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Testar rota pública de vagas do LinkedIn
+        run: |
+          base='https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search'
+          for q in \
+            'keywords=desenvolvedor%20junior&location=Brazil&f_TPR=r86400&f_WT=2&start=0' \
+            'keywords=desenvolvedor&location=Curitiba%2C%20Paran%C3%A1%2C%20Brasil&f_TPR=r86400&start=0' \
+            'keywords=python%20junior&location=Brazil&f_TPR=r604800&start=0'; do
+            code=$(curl -s -o /tmp/out.html -w '%{http_code}' -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) VagasHunter/1.0' -H 'Accept-Language: pt-BR,pt;q=0.9' "$base?$q")
+            echo "status=$code cards=$(grep -c 'base-search-card__title' /tmp/out.html) bytes=$(wc -c < /tmp/out.html) :: $q"
+            sleep 6
+          done
