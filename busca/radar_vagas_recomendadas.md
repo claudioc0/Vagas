@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 06:15 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 02/12/2026 às 06:30 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 2543 vagas | **Elegíveis (Score >= 60):** 88 vagas
 
 ---
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | Freelancer.com | Grow CASI’s AI Community | INR 12500–37500 (fixo) · 8 propostas | 02/12 05:49 | [Ver projeto](https://www.freelancer.com/projects/content-creation/Grow-CASI-Community) |
+| 70% | Freelancer.com | Grow CASI’s AI Community | INR 12500–37500 (fixo) · 10 propostas | 02/12 05:49 | [Ver projeto](https://www.freelancer.com/projects/content-creation/Grow-CASI-Community) |
 | 60% | Freelancer.com | I would like to have an AI image of my wife, in various "adult " scenarios, outfits, extra things, etc.. | USD 30–250 (fixo) · 24 propostas | 02/12 00:39 | [Ver projeto](https://www.freelancer.com/projects/ai-image-generation/would-like-have-image-wife) |
 | 70% | Freelancer.com | Telegram-to-PocketOption Auto Trading Bot | INR 12500–37500 (fixo) · 30 propostas | 02/12 00:10 | [Ver projeto](https://www.freelancer.com/projects/python/Telegram-PocketOption-Auto-Trading-Bot) |
 | 95% | Workana | Profissional Experiente para Auditoria e Evolução de Plataforma Saas B2b | USD 100 - 250 · 28 propostas | 01/12 22:28 | [Ver projeto](https://www.workana.com/job/profissional-experiente-para-auditoria-e-evolucao-de-plataforma-saas-b2b) |
