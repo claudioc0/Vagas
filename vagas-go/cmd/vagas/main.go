@@ -77,10 +77,16 @@ func main() {
 			free := provider.NewFreelancerProvider()
 			f99 := provider.NewFreelas99Provider()
 			wk := provider.NewWorkanaProvider()
-			engine := pipeline.NewEngine(db, gh, rem, gup, cat, free, f99, wk)
 
 			ctx, cancel := context.WithTimeout(context.Background(), 60*time.Second)
 			defer cancel()
+
+			knownGeek, err := db.JobLinksBySource(ctx, "geekhunter")
+			if err != nil {
+				fmt.Printf("  [Aviso] Não foi possível listar vagas já conhecidas do GeekHunter: %v\n", err)
+			}
+			geek := provider.NewGeekHunterProvider(knownGeek)
+			engine := pipeline.NewEngine(db, gh, rem, gup, cat, free, f99, wk, geek)
 
 			stats, err := engine.Run(ctx, false)
 			if err != nil {

@@ -96,6 +96,9 @@ func (e *Engine) Run(ctx context.Context, onlyEligible bool) (*ScanStats, error)
 
 			// Avaliação com Fit Score estrito
 			score, reason, tags := fitscore.Evaluate(&job)
+			if job.Stale {
+				score, reason, tags = 0, "Vaga antiga ou encerrada", nil
+			}
 			job.FitScore = score
 			job.FitReason = reason
 			job.Tags = tags
@@ -182,7 +185,7 @@ func mayBeEmpty(p provider.Provider) bool {
 // A Gupy fica por último porque o Remotar já agrega vagas dela, e os registros
 // do Remotar existentes no banco não devem ser duplicados nem renotificados.
 func sourcePriority(source string) int {
-	if source == "gupy" {
+	if source == "gupy" || source == "geekhunter" {
 		return 1
 	}
 	return 0

@@ -350,6 +350,25 @@ func (db *DB) ListUnnotifiedJobs(ctx context.Context, minScore int, canal string
 	return jobs, nil
 }
 
+// JobLinksBySource devolve os links já salvos de uma fonte (para não reprocessá-los)
+func (db *DB) JobLinksBySource(ctx context.Context, source string) (map[string]bool, error) {
+	rows, err := db.conn.QueryContext(ctx, "SELECT link FROM vagas WHERE fonte_id = ?", source)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+
+	links := make(map[string]bool)
+	for rows.Next() {
+		var l string
+		if err := rows.Scan(&l); err != nil {
+			return nil, err
+		}
+		links[l] = true
+	}
+	return links, rows.Err()
+}
+
 // ListUnnotifiedFreelance devolve projetos publicados após "since" e ainda não enviados
 func (db *DB) ListUnnotifiedFreelance(ctx context.Context, minScore int, canal string, since time.Time, limit int) ([]domain.Job, error) {
 	rows, err := db.conn.QueryContext(ctx, `

@@ -5,6 +5,7 @@ import (
 	"encoding/base64"
 	"encoding/json"
 	"fmt"
+	"regexp"
 	"strings"
 	"time"
 )
@@ -18,6 +19,8 @@ const (
 	ModalityOnSite  Modality = "Presencial"
 	ModalityUnknown Modality = "Indefinido"
 )
+
+var reGeekHunterJob = regexp.MustCompile(`geekhunter\.com(?:\.br)?/(?:(?:pt|en|es)/)?([^/?#]+)/jobs/([^/?#]+)`)
 
 // SeniorityFreelance marca projetos freelance, avaliados e notificados à parte das vagas
 const SeniorityFreelance = "Freelance"
@@ -42,6 +45,8 @@ type Job struct {
 	// Usados só na avaliação de freelance; não são persistidos
 	Skills []string `json:"-"`
 	Bids   int      `json:"-"`
+	// Stale: vaga antiga ou encerrada; é guardada, mas nunca pontuada
+	Stale bool `json:"-"`
 }
 
 // GenerateID calcula um identificador único imutável para a vaga
@@ -59,6 +64,10 @@ func (j *Job) GenerateID() string {
 // um token base64 ({"jobId":N,"source":"..."}) no caminho; o jobId é estável entre fontes.
 func (j *Job) DedupKey() string {
 	u := strings.ToLower(j.URL)
+	// A mesma vaga do GeekHunter aparece com domínios, idiomas e utm diferentes
+	if m := reGeekHunterJob.FindStringSubmatch(u); m != nil {
+		return "geekhunter:" + m[1] + "/" + m[2]
+	}
 	if !strings.Contains(u, "gupy.io/") {
 		return j.ID
 	}
