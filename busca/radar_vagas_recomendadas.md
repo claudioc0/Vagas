@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 20:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2937 vagas | **Elegíveis (Score >= 60):** 117 vagas
+> **Última Atualização:** 02/12/2026 às 20:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2945 vagas | **Elegíveis (Score >= 60):** 117 vagas
 
 ---
 
@@ -68,7 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Freelancer.com | Best Country for IV Facility | USD 250–750 (fixo) · 22 propostas | 02/12 20:08 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Best-Country-for-Facility) |
+| 60% | Freelancer.com | PLC Control for Synchronized Stepper Motors -- 2 | GBP 20–250 (fixo) · 13 propostas | 02/12 20:44 | [Ver projeto](https://www.freelancer.com/projects/engineering/PLC-Control-for-Synchronized-Stepper) |
+| 55% | Freelancer.com | Best Country for IV Facility | USD 250–750 (fixo) · 25 propostas | 02/12 20:08 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Best-Country-for-Facility) |
 | 85% | Freelancer.com | AI Forex Trading Dashboard | INR 12000–25000 (fixo) · 26 propostas | 02/12 20:05 | [Ver projeto](https://www.freelancer.com/projects/web-development/Forex-Trading-Dashboard) |
 | 75% | 99Freelas | Desenvolvimento de aplicativo PWA com IA para reconhecimento de alimentos | Orçamento não informado · 19 propostas | 02/12 19:56 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-aplicativo-pwa-com-ia-para-reconhecimento-de-alimentos-802626) |
 | 80% | 99Freelas | Desenvolvimento de assistente com IA (chatbot RAG) para aplicação web | Orçamento não informado · 2 propostas | 02/12 18:59 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-com-ia-chatbot-rag-para-aplicacao-web-802618) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | Armed Policing and Public Trust Analysis | GBP 20–250 (fixo) · 30 propostas | 01/12 21:08 | [Ver projeto](https://www.freelancer.com/projects/public-relations/Armed-Policing-Public-Trust-Analysis) |
 | 75% | Freelancer.com | Acquire Mature Codebase | USD 250–750 (fixo) · 4 propostas | 01/12 21:00 | [Ver projeto](https://www.freelancer.com/projects/nextjs/Acquire-Mature-Codebase) |
 | 80% | Freelancer.com | Polymarket & Crypto Trading Bot Signals | USD 250–750 (fixo) · 22 propostas | 01/12 18:26 | [Ver projeto](https://www.freelancer.com/projects/api/Polymarket-Crypto-Trading-Bot-Signals) |
-| 70% | Freelancer.com | AI Generated Social Posts | INR 12500–37500 (fixo) · 27 propostas | 01/12 18:20 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Generated-Social-Posts) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
