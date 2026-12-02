@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 13:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2590 vagas | **Elegíveis (Score >= 60):** 88 vagas
+> **Última Atualização:** 02/12/2026 às 13:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2592 vagas | **Elegíveis (Score >= 60):** 88 vagas
 
 ---
 
@@ -68,11 +68,13 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | 99Freelas | Finalizar e Publicar App Web com IA (Protótipo Google AI Studio) | Orçamento não informado · 12 propostas | 02/12 13:27 | [Ver projeto](https://www.99freelas.com.br/project/finalizar-e-publicar-app-web-com-ia-prototipo-google-ai-studio-802518) |
+| 60% | 99Freelas | Consultoria e implementação de ecossistemas de IA: ChatGPT Business e Claude | Orçamento não informado · 29 propostas | 02/12 13:19 | [Ver projeto](https://www.99freelas.com.br/project/consultoria-e-implementacao-de-ecossistemas-de-ia-chatgpt-business-e-claude-802516) |
 | 55% | Freelancer.com | Publishable Medical Literature Review | USD 250–750 (fixo) · 27 propostas | 02/12 12:23 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Publishable-Medical-Literature-Review) |
-| 55% | Freelancer.com | Recruit 200 UAE Faculty Respondents | USD 250–750 (fixo) · 29 propostas | 02/12 12:11 | [Ver projeto](https://www.freelancer.com/projects/recruitment/Recruit-UAE-Faculty-Respondents) |
-| 60% | Workana | Configuracao e disparo unico de mensagens via Whatsapp para 2.400 contatos em Csv | USD 100 - 250 · 23 propostas | 02/12 11:54 | [Ver projeto](https://www.workana.com/job/configuracao-e-disparo-unico-de-mensagens-via-whatsapp-para-2-400-contatos-em-csv) |
+| 55% | Freelancer.com | Recruit 200 UAE Faculty Respondents | USD 250–750 (fixo) · 30 propostas | 02/12 12:11 | [Ver projeto](https://www.freelancer.com/projects/recruitment/Recruit-UAE-Faculty-Respondents) |
+| 60% | Workana | Configuracao e disparo unico de mensagens via Whatsapp para 2.400 contatos em Csv | USD 100 - 250 · 24 propostas | 02/12 11:54 | [Ver projeto](https://www.workana.com/job/configuracao-e-disparo-unico-de-mensagens-via-whatsapp-para-2-400-contatos-em-csv) |
 | 55% | Freelancer.com | Operational Performance and Efficiency Analysis Using Data Envelopment Analysis | GBP 20–250 (fixo) · 26 propostas | 02/12 10:23 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Operational-Performance-Efficiency) |
-| 55% | Freelancer.com | Saudi Day Surgery Feasibility Study | USD 750–1000 (fixo) · 28 propostas | 02/12 10:20 | [Ver projeto](https://www.freelancer.com/projects/financial-modeling/Saudi-Day-Surgery-Feasibility-Study) |
+| 55% | Freelancer.com | Saudi Day Surgery Feasibility Study | USD 750–1000 (fixo) · 29 propostas | 02/12 10:20 | [Ver projeto](https://www.freelancer.com/projects/financial-modeling/Saudi-Day-Surgery-Feasibility-Study) |
 | 55% | Workana | Criacao do aplicativo de renda facil - plataforma de oportunidades e geracao de renda | USD 500 - 1.000 · 28 propostas | 02/12 09:05 | [Ver projeto](https://www.workana.com/job/criacao-do-aplicativo-de-renda-facil-plataforma-de-oportunidades-e-geracao-de-renda) |
 | 70% | Freelancer.com | Academic Editing for AI Social Media Manuscript | HKD 2000–6000 (fixo) · 4 propostas | 02/12 08:14 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Academic-Editing-for-Social-Media-40846408) |
 | 70% | Freelancer.com | AI & Big Data Report | EUR 30–250 (fixo) · 27 propostas | 02/12 07:39 | [Ver projeto](https://www.freelancer.com/projects/big-data/Big-Data-Report) |
@@ -96,8 +98,6 @@
 | 60% | Freelancer.com | Reddit comment posting — websites, business email, cloud & AI tools | USD 15–25 (por hora) · 30 propostas | 01/12 14:06 | [Ver projeto](https://www.freelancer.com/projects/community-management/Reddit-comment-posting-websites-business-40844994) |
 | 75% | Workana | Desenvolvimento de Goleiro Robótico Autônomo com Visão Computacional | USD 250 - 500 · 25 propostas | 01/12 13:50 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-goleiro-robotico-autonomo-com-visao-computacional) |
 | 70% | Freelancer.com | MediBookHome Web and Apps | INR 20000–25000 (fixo) · 19 propostas | 01/12 13:28 | [Ver projeto](https://www.freelancer.com/projects/flutter/MediBookHome-Web-Apps-40844989) |
-| 65% | Freelancer.com | Bangalore Reels Creator for Conversions | INR 12500–37500 (fixo) · 13 propostas | 01/12 12:36 | [Ver projeto](https://www.freelancer.com/projects/video-editing/Bangalore-Reels-Creator-for-Conversions) |
-| 55% | Freelancer.com | Build Secure Laundry Management System | USD 250–750 (fixo) · 21 propostas | 01/12 11:44 | [Ver projeto](https://www.freelancer.com/projects/ado-net/Build-Secure-Laundry-Management-System) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
