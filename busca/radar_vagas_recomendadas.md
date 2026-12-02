@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 16:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2749 vagas | **Elegíveis (Score >= 60):** 107 vagas
+> **Última Atualização:** 02/12/2026 às 16:52 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2837 vagas | **Elegíveis (Score >= 60):** 111 vagas
 
 ---
 
@@ -24,6 +24,8 @@
 | **100%** | backend-br | [Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12493) |
 | **95%** | Oportunidades | ANALISTA DE DADOS JUNIOR | Remoto | `Python, SQL` | [Candidatar-se](https://bancorbras.gupy.io/job/eyJqb2JJZCI6MTI4NDgzOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 | **90%** | StarShip Aceleradora | Desenvolvedor - Analista Sistemas IA Claude Code | Remoto | `Python, IA/LLM` | [Candidatar-se](https://gabyreisrh.abler.com.br/vagas/desenvolvedor-analista-sistemas-ia-claude-code-855417?utm_source=remotar) |
+| **85%** | STRIDER | Software Engineer Python + Java + Node.js (USD-based pay) | Remoto | `Python, Node.js` | [Candidatar-se](https://programathor.com.br/jobs/33950-software-engineer-python-java-node-js-usd-based-pay) |
+| **85%** | Velvet | Desenvolvedor(a) Júnior · Sustentação | Remoto | `SQL, Git` | [Candidatar-se](https://programathor.com.br/jobs/33925-desenvolvedor-a-junior-sustentacao) |
 | **85%** | Serasa Experian | Desenvolvedor(a) Backend Golang Júnior ( Novo Portal do Parceiro) | Remoto | `Go` | [Candidatar-se](https://www.linkedin.com/jobs/view/4482039093) |
 | **85%** | Avex AI | Cientista de Dados Júnior - Data & AI | Remoto | `IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4495195463) |
 | **85%** | QuantumBlack, AI by McKinsey | Junior Data Engineer - QuantumBlack Studio | Remoto | `IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497044049) |
@@ -57,8 +59,6 @@
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Gestão de Pedidos de Compra) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1971) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Fila de Pedidos) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1969) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Catalogo e Busca) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1967) |
-| **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Agendamento) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1966) |
-| **75%** | soujava | [REMOTO] Desenvolvedor Java Junior na DB1/ANYMARKET | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1962) |
 
 ---
 
@@ -68,9 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | Convert Scanned PDFs to Excel | INR 12500–37500 (fixo) · 25 propostas | 02/12 16:32 | [Ver projeto](https://www.freelancer.com/projects/abbyy-finereader/Convert-Scanned-PDFs-Excel-40847119) |
+| 60% | Freelancer.com | Convert Scanned PDFs to Excel | INR 12500–37500 (fixo) · 28 propostas | 02/12 16:32 | [Ver projeto](https://www.freelancer.com/projects/abbyy-finereader/Convert-Scanned-PDFs-Excel-40847119) |
 | 55% | Freelancer.com | Engine Failure Analysis Report | GBP 250–750 (fixo) · 27 propostas | 02/12 16:03 | [Ver projeto](https://www.freelancer.com/projects/automotive-engineering/Engine-Failure-Analysis-Report) |
-| 60% | Freelancer.com | Exploring the Human Side of AI: Seeking Professionals in Changing Industries | USD 250–750 (fixo) · 22 propostas | 02/12 15:45 | [Ver projeto](https://www.freelancer.com/projects/content-writing/Exploring-the-Human-Side-Seeking) |
+| 60% | Freelancer.com | Exploring the Human Side of AI: Seeking Professionals in Changing Industries | USD 250–750 (fixo) · 23 propostas | 02/12 15:45 | [Ver projeto](https://www.freelancer.com/projects/content-writing/Exploring-the-Human-Side-Seeking) |
 | 65% | 99Freelas | Finalizar e Publicar App Web com IA (Protótipo Google AI Studio) | Orçamento não informado · 12 propostas | 02/12 13:27 | [Ver projeto](https://www.99freelas.com.br/project/finalizar-e-publicar-app-web-com-ia-prototipo-google-ai-studio-802518) |
 | 60% | 99Freelas | Consultoria e implementação de ecossistemas de IA: ChatGPT Business e Claude | Orçamento não informado · 29 propostas | 02/12 13:19 | [Ver projeto](https://www.99freelas.com.br/project/consultoria-e-implementacao-de-ecossistemas-de-ia-chatgpt-business-e-claude-802516) |
 | 55% | Freelancer.com | Publishable Medical Literature Review | USD 250–750 (fixo) · 27 propostas | 02/12 12:23 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Publishable-Medical-Literature-Review) |
