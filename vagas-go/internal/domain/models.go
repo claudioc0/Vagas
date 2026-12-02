@@ -20,7 +20,9 @@ const (
 	ModalityUnknown Modality = "Indefinido"
 )
 
-var reGeekHunterJob = regexp.MustCompile(`geekhunter\.com(?:\.br)?/(?:(?:pt|en|es)/)?([^/?#]+)/jobs/([^/?#]+)`)
+var reLinkedInJob = regexp.MustCompile(`linkedin\.com/jobs/view/(?:[^/?#]*-)?(\d{6,})`)
+
+var reGeekHunterJob =regexp.MustCompile(`geekhunter\.com(?:\.br)?/(?:(?:pt|en|es)/)?([^/?#]+)/jobs/([^/?#]+)`)
 
 // SeniorityFreelance marca projetos freelance, avaliados e notificados à parte das vagas
 const SeniorityFreelance = "Freelance"
@@ -64,6 +66,10 @@ func (j *Job) GenerateID() string {
 // um token base64 ({"jobId":N,"source":"..."}) no caminho; o jobId é estável entre fontes.
 func (j *Job) DedupKey() string {
 	u := strings.ToLower(j.URL)
+	// A mesma vaga do LinkedIn também chega pelo Remotar, com slug e utm diferentes
+	if m := reLinkedInJob.FindStringSubmatch(u); m != nil {
+		return "linkedin:" + m[1]
+	}
 	// A mesma vaga do GeekHunter aparece com domínios, idiomas e utm diferentes
 	if m := reGeekHunterJob.FindStringSubmatch(u); m != nil {
 		return "geekhunter:" + m[1] + "/" + m[2]

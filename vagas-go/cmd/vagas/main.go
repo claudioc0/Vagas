@@ -86,7 +86,11 @@ func main() {
 				fmt.Printf("  [Aviso] Não foi possível listar vagas já conhecidas do GeekHunter: %v\n", err)
 			}
 			geek := provider.NewGeekHunterProvider(knownGeek)
-			lin := provider.NewLinkedInProvider(db)
+			knownLinkedin, err := db.JobLinksBySource(ctx, "linkedin")
+			if err != nil {
+				fmt.Printf("  [Aviso] Não foi possível listar vagas já conhecidas do LinkedIn: %v\n", err)
+			}
+			lin := provider.NewLinkedInProvider(db, knownLinkedin)
 			ij := provider.NewInfoJobsProvider()
 			thor := provider.NewProgramaThorProvider()
 			engine := pipeline.NewEngine(db, gh, rem, gup, cat, free, f99, wk, geek, lin, ij, thor)

@@ -185,7 +185,9 @@ func mayBeEmpty(p provider.Provider) bool {
 // A Gupy fica por último porque o Remotar já agrega vagas dela, e os registros
 // do Remotar existentes no banco não devem ser duplicados nem renotificados.
 func sourcePriority(source string) int {
-	if source == "gupy" || source == "geekhunter" {
+	// O Remotar já traz vagas do LinkedIn, GeekHunter e Gupy; a fonte original só entra depois,
+	// para não duplicar nem renotificar o que já está no banco.
+	if source == "gupy" || source == "geekhunter" || source == "linkedin" {
 		return 1
 	}
 	return 0
