@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 22:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2964 vagas | **Elegíveis (Score >= 60):** 118 vagas
+> **Última Atualização:** 02/12/2026 às 22:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2970 vagas | **Elegíveis (Score >= 60):** 119 vagas
 
 ---
 
@@ -52,13 +52,13 @@
 | **80%** | Smart NX | Desenvolvedor Back-end Jr. | Remoto | `Node.js` | [Candidatar-se](https://smartnx.gupy.io/job/eyJqb2JJZCI6MTI4OTcxMjEsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **80%** | Grupo SysMap | Analista de Governança de Dados JR | Remoto | `SQL` | [Candidatar-se](https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI4NzkzNTMsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **80%** | Viceri | Pessoa Desenvolvedora FullStack (NodeJS / Angular / Java) - Junior | Remoto | `Node.js` | [Candidatar-se](https://viceri-vagas.gupy.io/job/eyJqb2JJZCI6MTI3ODU1MTksInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
+| **75%** | CTC | Analista de Sistemas Java - JR | Indefinido | `SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4496959245) |
 | **75%** | Semantix | Banco de Talentos - Tecnologia, Dados e IA | Remoto | `IA/LLM` | [Candidatar-se](https://carreiras-semantix.inhire.app/vagas/094d10bd-941f-4872-869a-97e209cd4886/banco-de-talentos-or-tecnologia-dados-e-ia) |
 | **75%** | Dataside | Engenheiro de Machine Learning | Remoto | `IA/LLM` | [Candidatar-se](https://dataside.inhire.app/vagas/48023727-838e-4df7-8100-d1b76d821c99/engenheiro-de-machine-learning-banco-de-talentos) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Integrações Bancárias CNAB) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1979) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Pagamentos via Pix) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1975) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Notificações) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1974) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Marketplace de Lojistas) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1973) |
-| **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Integração de Pedidos) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1972) |
 
 ---
 
@@ -68,8 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | Profit Growth Strategy Consultant | USD 1500–3000 (fixo) · 20 propostas | 02/12 21:53 | [Ver projeto](https://www.freelancer.com/projects/business-consultant/Profit-Growth-Strategy-Consultant) |
-| 75% | Freelancer.com | AI Romance Roleplay Scripts | USD 15–25 (por hora) · 20 propostas | 02/12 21:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Romance-Roleplay-Scripts) |
+| 55% | Freelancer.com | Profit Growth Strategy Consultant | USD 1500–3000 (fixo) · 22 propostas | 02/12 21:53 | [Ver projeto](https://www.freelancer.com/projects/business-consultant/Profit-Growth-Strategy-Consultant) |
+| 70% | Freelancer.com | AI Romance Roleplay Scripts | USD 15–25 (por hora) · 27 propostas | 02/12 21:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Romance-Roleplay-Scripts) |
 | 60% | Freelancer.com | PLC Control for Synchronized Stepper Motors -- 2 | GBP 20–250 (fixo) · 13 propostas | 02/12 20:44 | [Ver projeto](https://www.freelancer.com/projects/engineering/PLC-Control-for-Synchronized-Stepper) |
 | 55% | Freelancer.com | Best Country for IV Facility | USD 250–750 (fixo) · 30 propostas | 02/12 20:08 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Best-Country-for-Facility) |
 | 85% | Freelancer.com | AI Forex Trading Dashboard | INR 12000–25000 (fixo) · 26 propostas | 02/12 20:05 | [Ver projeto](https://www.freelancer.com/projects/web-development/Forex-Trading-Dashboard) |
