@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 12:45 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 02/12/2026 às 13:00 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 2588 vagas | **Elegíveis (Score >= 60):** 88 vagas
 
 ---
@@ -69,8 +69,8 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 55% | Freelancer.com | Publishable Medical Literature Review | USD 250–750 (fixo) · 27 propostas | 02/12 12:23 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Publishable-Medical-Literature-Review) |
-| 60% | Freelancer.com | Recruit 200 UAE Faculty Respondents | USD 250–750 (fixo) · 18 propostas | 02/12 12:11 | [Ver projeto](https://www.freelancer.com/projects/recruitment/Recruit-UAE-Faculty-Respondents) |
-| 60% | Workana | Configuracao e disparo unico de mensagens via Whatsapp para 2.400 contatos em Csv | USD 100 - 250 · 21 propostas | 02/12 11:54 | [Ver projeto](https://www.workana.com/job/configuracao-e-disparo-unico-de-mensagens-via-whatsapp-para-2-400-contatos-em-csv) |
+| 55% | Freelancer.com | Recruit 200 UAE Faculty Respondents | USD 250–750 (fixo) · 24 propostas | 02/12 12:11 | [Ver projeto](https://www.freelancer.com/projects/recruitment/Recruit-UAE-Faculty-Respondents) |
+| 60% | Workana | Configuracao e disparo unico de mensagens via Whatsapp para 2.400 contatos em Csv | USD 100 - 250 · 22 propostas | 02/12 11:54 | [Ver projeto](https://www.workana.com/job/configuracao-e-disparo-unico-de-mensagens-via-whatsapp-para-2-400-contatos-em-csv) |
 | 55% | Freelancer.com | Operational Performance and Efficiency Analysis Using Data Envelopment Analysis | GBP 20–250 (fixo) · 26 propostas | 02/12 10:23 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Operational-Performance-Efficiency) |
 | 55% | Freelancer.com | Saudi Day Surgery Feasibility Study | USD 750–1000 (fixo) · 28 propostas | 02/12 10:20 | [Ver projeto](https://www.freelancer.com/projects/financial-modeling/Saudi-Day-Surgery-Feasibility-Study) |
 | 55% | Workana | Criacao do aplicativo de renda facil - plataforma de oportunidades e geracao de renda | USD 500 - 1.000 · 28 propostas | 02/12 09:05 | [Ver projeto](https://www.workana.com/job/criacao-do-aplicativo-de-renda-facil-plataforma-de-oportunidades-e-geracao-de-renda) |
