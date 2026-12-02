@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 16:52 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2837 vagas | **Elegíveis (Score >= 60):** 111 vagas
+> **Última Atualização:** 02/12/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2842 vagas | **Elegíveis (Score >= 60):** 113 vagas
 
 ---
 
@@ -68,8 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 80% | Workana | Desenvolvedor Full Stack Sênior para Evolução e Recuperação de Plataforma Saas | USD 1.000 - 3.000 · 27 propostas | 02/12 16:50 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-senior-para-evolucao-e-recuperacao-de-plataforma-saas) |
 | 60% | Freelancer.com | Convert Scanned PDFs to Excel | INR 12500–37500 (fixo) · 28 propostas | 02/12 16:32 | [Ver projeto](https://www.freelancer.com/projects/abbyy-finereader/Convert-Scanned-PDFs-Excel-40847119) |
-| 55% | Freelancer.com | Engine Failure Analysis Report | GBP 250–750 (fixo) · 27 propostas | 02/12 16:03 | [Ver projeto](https://www.freelancer.com/projects/automotive-engineering/Engine-Failure-Analysis-Report) |
+| 55% | Freelancer.com | Engine Failure Analysis Report | GBP 250–750 (fixo) · 28 propostas | 02/12 16:03 | [Ver projeto](https://www.freelancer.com/projects/automotive-engineering/Engine-Failure-Analysis-Report) |
 | 60% | Freelancer.com | Exploring the Human Side of AI: Seeking Professionals in Changing Industries | USD 250–750 (fixo) · 23 propostas | 02/12 15:45 | [Ver projeto](https://www.freelancer.com/projects/content-writing/Exploring-the-Human-Side-Seeking) |
 | 65% | 99Freelas | Finalizar e Publicar App Web com IA (Protótipo Google AI Studio) | Orçamento não informado · 12 propostas | 02/12 13:27 | [Ver projeto](https://www.99freelas.com.br/project/finalizar-e-publicar-app-web-com-ia-prototipo-google-ai-studio-802518) |
 | 60% | 99Freelas | Consultoria e implementação de ecossistemas de IA: ChatGPT Business e Claude | Orçamento não informado · 29 propostas | 02/12 13:19 | [Ver projeto](https://www.99freelas.com.br/project/consultoria-e-implementacao-de-ecossistemas-de-ia-chatgpt-business-e-claude-802516) |
@@ -97,7 +98,6 @@
 | 80% | Workana | Desenvolvimento de Bot para Automatização de Respostas no Whatsapp | USD 500 - 1.000 · 30 propostas | 01/12 16:43 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-automatizacao-de-respostas-no-whatsapp) |
 | 85% | Workana | Automação de Tarefas e Gestão de Redes Sociais (Instagram e Whatsapp) | USD 100 - 250 · 20 propostas | 01/12 15:44 | [Ver projeto](https://www.workana.com/job/automacao-de-tarefas-e-gestao-de-redes-sociais-instagram-e-whatsapp) |
 | 60% | Freelancer.com | Write 2026 Technology Trends Article | INR 12500–37500 (fixo) · 30 propostas | 01/12 15:41 | [Ver projeto](https://www.freelancer.com/projects/artificial-intelligence/Write-Technology-Trends-Article) |
-| 70% | Freelancer.com | AI Draft Instagram Carousel Copy | INR 12500–37500 (fixo) · 30 propostas | 01/12 14:31 | [Ver projeto](https://www.freelancer.com/projects/ai-chatbot-development/Draft-Instagram-Carousel-Copy) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
