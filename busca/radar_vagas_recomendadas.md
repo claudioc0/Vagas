@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 09:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 02/12/2026 às 09:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 2564 vagas | **Elegíveis (Score >= 60):** 88 vagas
 
 ---
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Workana | Criacao do aplicativo de renda facil - plataforma de oportunidades e geracao de renda | USD 500 - 1.000 · 19 propostas | 02/12 09:05 | [Ver projeto](https://www.workana.com/job/criacao-do-aplicativo-de-renda-facil-plataforma-de-oportunidades-e-geracao-de-renda) |
+| 55% | Workana | Criacao do aplicativo de renda facil - plataforma de oportunidades e geracao de renda | USD 500 - 1.000 · 28 propostas | 02/12 09:05 | [Ver projeto](https://www.workana.com/job/criacao-do-aplicativo-de-renda-facil-plataforma-de-oportunidades-e-geracao-de-renda) |
 | 70% | Freelancer.com | Academic Editing for AI Social Media Manuscript | HKD 2000–6000 (fixo) · 4 propostas | 02/12 08:14 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Academic-Editing-for-Social-Media-40846408) |
 | 70% | Freelancer.com | AI & Big Data Report | EUR 30–250 (fixo) · 27 propostas | 02/12 07:39 | [Ver projeto](https://www.freelancer.com/projects/big-data/Big-Data-Report) |
 | 65% | Freelancer.com | Grow CASI’s AI Community | INR 12500–37500 (fixo) · 15 propostas | 02/12 05:49 | [Ver projeto](https://www.freelancer.com/projects/content-creation/Grow-CASI-Community) |
