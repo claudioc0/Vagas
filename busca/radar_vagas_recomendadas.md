@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 16:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2643 vagas | **Elegíveis (Score >= 60):** 88 vagas
+> **Última Atualização:** 02/12/2026 às 16:06 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2670 vagas | **Elegíveis (Score >= 60):** 89 vagas
 
 ---
 
@@ -58,7 +58,7 @@
 | **75%** | soujava | [REMOTO] Desenvolvedor Java Junior na DB1/ANYMARKET | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1962) |
 | **75%** | react-brasil | [Nova Lima, Brasil] Full Cycle Developer (Júnior) na Coodesh | Indefinido | `React, Git` | [Candidatar-se](https://github.com/react-brasil/vagas/issues/3038) |
 | **75%** | backend-br | [Remoto] Dev java junior - DB1 | Remoto | `Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12444) |
-| **70%** | MJV Technology & Innovation | Trainee de Qualidade (QA / Testes) | Remoto | `-` | [Candidatar-se](https://mjv.inhire.app/vagas/b4a56dc7-cb0e-454d-a1a7-8f597be5272f/trainee-de-qualidade-qa-testes) |
+| **70%** | Ytecnologia | Desenvolvedor SAP ABAP Júnior - PJ - Remoto | Remoto | `-` | [Candidatar-se](https://www.geekhunter.com.br/ytecnologia/jobs/desenvolvedor-sap-abap-junior-1) |
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Freelancer.com | Engine Failure Analysis Report | GBP 250–750 (fixo) · 20 propostas | 02/12 16:03 | [Ver projeto](https://www.freelancer.com/projects/automotive-engineering/Engine-Failure-Analysis-Report) |
 | 60% | Freelancer.com | Exploring the Human Side of AI: Seeking Professionals in Changing Industries | USD 250–750 (fixo) · 21 propostas | 02/12 15:45 | [Ver projeto](https://www.freelancer.com/projects/content-writing/Exploring-the-Human-Side-Seeking) |
 | 65% | 99Freelas | Finalizar e Publicar App Web com IA (Protótipo Google AI Studio) | Orçamento não informado · 12 propostas | 02/12 13:27 | [Ver projeto](https://www.99freelas.com.br/project/finalizar-e-publicar-app-web-com-ia-prototipo-google-ai-studio-802518) |
 | 60% | 99Freelas | Consultoria e implementação de ecossistemas de IA: ChatGPT Business e Claude | Orçamento não informado · 29 propostas | 02/12 13:19 | [Ver projeto](https://www.99freelas.com.br/project/consultoria-e-implementacao-de-ecossistemas-de-ia-chatgpt-business-e-claude-802516) |
@@ -97,7 +98,6 @@
 | 60% | Freelancer.com | Write 2026 Technology Trends Article | INR 12500–37500 (fixo) · 30 propostas | 01/12 15:41 | [Ver projeto](https://www.freelancer.com/projects/artificial-intelligence/Write-Technology-Trends-Article) |
 | 70% | Freelancer.com | AI Draft Instagram Carousel Copy | INR 12500–37500 (fixo) · 30 propostas | 01/12 14:31 | [Ver projeto](https://www.freelancer.com/projects/ai-chatbot-development/Draft-Instagram-Carousel-Copy) |
 | 60% | Freelancer.com | Reddit comment posting — websites, business email, cloud & AI tools | USD 15–25 (por hora) · 30 propostas | 01/12 14:06 | [Ver projeto](https://www.freelancer.com/projects/community-management/Reddit-comment-posting-websites-business-40844994) |
-| 75% | Workana | Desenvolvimento de Goleiro Robótico Autônomo com Visão Computacional | USD 250 - 500 · 25 propostas | 01/12 13:50 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-goleiro-robotico-autonomo-com-visao-computacional) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
