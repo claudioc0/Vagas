@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/12/2026 às 16:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2692 vagas | **Elegíveis (Score >= 60):** 93 vagas
+> **Última Atualização:** 02/12/2026 às 16:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 2719 vagas | **Elegíveis (Score >= 60):** 101 vagas
 
 ---
 
@@ -24,6 +24,8 @@
 | **100%** | backend-br | [Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12493) |
 | **95%** | Oportunidades | ANALISTA DE DADOS JUNIOR | Remoto | `Python, SQL` | [Candidatar-se](https://bancorbras.gupy.io/job/eyJqb2JJZCI6MTI4NDgzOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 | **90%** | StarShip Aceleradora | Desenvolvedor - Analista Sistemas IA Claude Code | Remoto | `Python, IA/LLM` | [Candidatar-se](https://gabyreisrh.abler.com.br/vagas/desenvolvedor-analista-sistemas-ia-claude-code-855417?utm_source=remotar) |
+| **85%** | Avex AI | Cientista de Dados Júnior - Data & AI | Remoto | `IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4495195463) |
+| **85%** | QuantumBlack, AI by McKinsey | Junior Data Engineer - QuantumBlack Studio | Remoto | `IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497044049) |
 | **85%** | It4us | Pentester Júnior (madrugada) | Remoto | `IA/LLM` | [Candidatar-se](https://it4us-trial.inhire.app/vagas/c1335b73-4e99-4f23-a198-04f5540b4648/pentester-junior-madrugada) |
 | **85%** | MadeinWeb | Pessoa Desenvolvedora (.NET CORE + ORACLE) - BackEnd ou FullStack | Remoto | `SQL, IA/LLM` | [Candidatar-se](https://madeinweb.inhire.app/vagas/bfec5617-0166-4835-b0c0-160d20b3ea9e/pessoa-desenvolvedora-net-core-oracle-or-backend-ou-fullstack) |
 | **85%** | Dock | Software Engineer Junior | Remoto | `Go` | [Candidatar-se](https://dock.inhire.app/vagas/22b71f01-87d2-42fa-bef9-385d0a399665/software-engineer-junior) |
@@ -57,8 +59,6 @@
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Agendamento) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1966) |
 | **75%** | soujava | [REMOTO] Desenvolvedor Java Junior na DB1/ANYMARKET | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1962) |
 | **75%** | react-brasil | [Nova Lima, Brasil] Full Cycle Developer (Júnior) na Coodesh | Indefinido | `React, Git` | [Candidatar-se](https://github.com/react-brasil/vagas/issues/3038) |
-| **75%** | backend-br | [Remoto] Dev java junior - DB1 | Remoto | `Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12444) |
-| **70%** | Jobbol | Analista de Sistemas Júnior | Remoto | `-` | [Candidatar-se](https://www.linkedin.com/jobs/view/4496786020) |
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Freelancer.com | Engine Failure Analysis Report | GBP 250–750 (fixo) · 22 propostas | 02/12 16:03 | [Ver projeto](https://www.freelancer.com/projects/automotive-engineering/Engine-Failure-Analysis-Report) |
+| 55% | Freelancer.com | Engine Failure Analysis Report | GBP 250–750 (fixo) · 26 propostas | 02/12 16:03 | [Ver projeto](https://www.freelancer.com/projects/automotive-engineering/Engine-Failure-Analysis-Report) |
 | 60% | Freelancer.com | Exploring the Human Side of AI: Seeking Professionals in Changing Industries | USD 250–750 (fixo) · 21 propostas | 02/12 15:45 | [Ver projeto](https://www.freelancer.com/projects/content-writing/Exploring-the-Human-Side-Seeking) |
 | 65% | 99Freelas | Finalizar e Publicar App Web com IA (Protótipo Google AI Studio) | Orçamento não informado · 12 propostas | 02/12 13:27 | [Ver projeto](https://www.99freelas.com.br/project/finalizar-e-publicar-app-web-com-ia-prototipo-google-ai-studio-802518) |
 | 60% | 99Freelas | Consultoria e implementação de ecossistemas de IA: ChatGPT Business e Claude | Orçamento não informado · 29 propostas | 02/12 13:19 | [Ver projeto](https://www.99freelas.com.br/project/consultoria-e-implementacao-de-ecossistemas-de-ia-chatgpt-business-e-claude-802516) |
