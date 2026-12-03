@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 00:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3015 vagas | **Elegíveis (Score >= 60):** 123 vagas
+> **Última Atualização:** 03/12/2026 às 00:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3027 vagas | **Elegíveis (Score >= 60):** 123 vagas
 
 ---
 
@@ -68,7 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | PLC Software Upgrade Needed | USD 50 (por hora) · 17 propostas | 03/12 00:25 | [Ver projeto](https://www.freelancer.com/projects/electrical-engineering/PLC-Software-Upgrade-Needed) |
+| 65% | Freelancer.com | Head of Content Growth (Organic) (Full-Time, $3,000/mo + Commissions) | USD 15–25 (por hora) · 13 propostas | 03/12 00:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Head-Content-Growth-Organic-Full) |
+| 65% | Freelancer.com | Head of Growth – Paid Ads & Affiliates (Full-Time, $5,000/mo + Bonuses) | USD 25–50 (por hora) · 12 propostas | 03/12 00:42 | [Ver projeto](https://www.freelancer.com/projects/affiliate-marketing/Head-Growth-Paid-Ads-Affiliates) |
+| 55% | Freelancer.com | PLC Software Upgrade Needed | USD 50 (por hora) · 24 propostas | 03/12 00:25 | [Ver projeto](https://www.freelancer.com/projects/electrical-engineering/PLC-Software-Upgrade-Needed) |
 | 70% | 99Freelas | Desenvolvimento de assistente virtual com IA para biblioteca utilizando n8n | Orçamento não informado · 21 propostas | 02/12 23:32 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-virtual-com-ia-para-biblioteca-utilizando-n8n-802665) |
 | 60% | Freelancer.com | Historic Accounting Data Retrieval | USD 15–25 (por hora) · 17 propostas | 02/12 23:14 | [Ver projeto](https://www.freelancer.com/projects/accounting/Historic-Accounting-Data-Retrieval) |
 | 55% | Workana | Análise de dados estatisticos para determinação de precisão do satélite Swot | USD 500 - 1.000 · 30 propostas | 02/12 22:28 | [Ver projeto](https://www.workana.com/job/analise-de-dados-estatisticos-para-determinacao-de-precisao-do-satelite-swot) |
@@ -96,8 +98,6 @@
 | 55% | Workana | Criacao do aplicativo de renda facil - plataforma de oportunidades e geracao de renda | USD 500 - 1.000 · 28 propostas | 02/12 09:05 | [Ver projeto](https://www.workana.com/job/criacao-do-aplicativo-de-renda-facil-plataforma-de-oportunidades-e-geracao-de-renda) |
 | 70% | Freelancer.com | Academic Editing for AI Social Media Manuscript | HKD 2000–6000 (fixo) · 4 propostas | 02/12 08:14 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Academic-Editing-for-Social-Media-40846408) |
 | 70% | Freelancer.com | AI & Big Data Report | EUR 30–250 (fixo) · 27 propostas | 02/12 07:39 | [Ver projeto](https://www.freelancer.com/projects/big-data/Big-Data-Report) |
-| 60% | Freelancer.com | Grow CASI’s AI Community | INR 12500–37500 (fixo) · 22 propostas | 02/12 05:49 | [Ver projeto](https://www.freelancer.com/projects/content-creation/Grow-CASI-Community) |
-| 60% | Freelancer.com | I would like to have an AI image of my wife, in various "adult " scenarios, outfits, extra things, etc.. | USD 30–250 (fixo) · 24 propostas | 02/12 00:39 | [Ver projeto](https://www.freelancer.com/projects/ai-image-generation/would-like-have-image-wife) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
