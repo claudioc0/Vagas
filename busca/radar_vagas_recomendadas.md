@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 01:45 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 03/12/2026 às 02:00 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 3036 vagas | **Elegíveis (Score >= 60):** 125 vagas
 
 ---
@@ -68,8 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | Head of Content Growth (Organic) (Full-Time, $3,000/mo + Commissions) | USD 15–25 (por hora) · 27 propostas | 03/12 00:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Head-Content-Growth-Organic-Full) |
-| 60% | Freelancer.com | Head of Growth – Paid Ads & Affiliates (Full-Time, $5,000/mo + Bonuses) | USD 25–50 (por hora) · 24 propostas | 03/12 00:42 | [Ver projeto](https://www.freelancer.com/projects/affiliate-marketing/Head-Growth-Paid-Ads-Affiliates) |
+| 60% | Freelancer.com | Head of Content Growth (Organic) (Full-Time, $3,000/mo + Commissions) | USD 15–25 (por hora) · 30 propostas | 03/12 00:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Head-Content-Growth-Organic-Full) |
+| 60% | Freelancer.com | Head of Growth – Paid Ads & Affiliates (Full-Time, $5,000/mo + Bonuses) | USD 25–50 (por hora) · 25 propostas | 03/12 00:42 | [Ver projeto](https://www.freelancer.com/projects/affiliate-marketing/Head-Growth-Paid-Ads-Affiliates) |
 | 55% | Freelancer.com | PLC Software Upgrade Needed | USD 50 (por hora) · 29 propostas | 03/12 00:25 | [Ver projeto](https://www.freelancer.com/projects/electrical-engineering/PLC-Software-Upgrade-Needed) |
 | 70% | 99Freelas | Desenvolvimento de assistente virtual com IA para biblioteca utilizando n8n | Orçamento não informado · 21 propostas | 02/12 23:32 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-virtual-com-ia-para-biblioteca-utilizando-n8n-802665) |
 | 60% | Freelancer.com | Historic Accounting Data Retrieval | USD 15–25 (por hora) · 17 propostas | 02/12 23:14 | [Ver projeto](https://www.freelancer.com/projects/accounting/Historic-Accounting-Data-Retrieval) |
