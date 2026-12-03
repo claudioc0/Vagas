@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 17:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3223 vagas | **Elegíveis (Score >= 60):** 126 vagas
+> **Última Atualização:** 03/12/2026 às 17:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3240 vagas | **Elegíveis (Score >= 60):** 129 vagas
 
 ---
 
@@ -23,6 +23,8 @@
 | **100%** | Yandeh | Desenvolvedor de Software Full Stack Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://yandeh.inhire.app/vagas/1a963223-260a-4242-bbb7-f53dd801d760/desenvolvedor-de-software-full-stack-junior) |
 | **100%** | Vericode | Desenvolvedor(a) Full Stack Júnior – Node.js - React Native | Remoto | `React, TypeScript, Node.js, IA/LLM` | [Candidatar-se](https://vericode.inhire.app/vagas/30547dcf-a40a-4904-8f21-eb4ec63cde34/desenvolvedora-full-stack-junior-nodejs-or-react-native) |
 | **100%** | backend-br | [Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12493) |
+| **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497869089) |
+| **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497857676) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497857550) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497862247) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497866241) |
@@ -57,8 +59,6 @@
 | **80%** | Orizon | Engenheiro de Dados Júnior | Remoto | `SQL` | [Candidatar-se](https://orizon.inhire.app/vagas/b7a7ae31-b508-46da-8751-25d109879293/engenheiro-de-dados-junior) |
 | **80%** | mazzatech | 3762: Desenvolvedor(a) Full Stack Júnior – PHP | Remoto | `React` | [Candidatar-se](https://mazzatech.inhire.app/vagas/aa9cc8b0-d04f-4626-8b27-c9eccc704d6c/3762-desenvolvedora-full-stack-junior-php) |
 | **80%** | Smart NX | Desenvolvedor Back-end Jr. | Remoto | `Node.js` | [Candidatar-se](https://smartnx.gupy.io/job/eyJqb2JJZCI6MTI4OTcxMjEsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
-| **80%** | Grupo SysMap | Analista de Governança de Dados JR | Remoto | `SQL` | [Candidatar-se](https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI4NzkzNTMsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
-| **80%** | Viceri | Pessoa Desenvolvedora FullStack (NodeJS / Angular / Java) - Junior | Remoto | `Node.js` | [Candidatar-se](https://viceri-vagas.gupy.io/job/eyJqb2JJZCI6MTI3ODU1MTksInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 
 ---
 
@@ -68,10 +68,12 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | Workana | Asistente virtual/atención por Whatsapp e instagram/disponible ya | USD 100 - 250 · 2 propostas | 03/12 17:24 | [Ver projeto](https://www.workana.com/job/asistente-virtual-atencion-por-whatsapp-e-instagram-disponible-ya) |
 | 75% | 99Freelas | Agente de IA Trader mini índice win | Orçamento não informado · 17 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-mini-indice-win-802855) |
+| 70% | 99Freelas | Agente de IA trader para mini índice WIN | Orçamento não informado · 26 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-para-mini-indice-win-802855) |
 | 55% | Freelancer.com | Robotics Field Commissioning Technician | USD 15–25 (por hora) · 29 propostas | 03/12 16:30 | [Ver projeto](https://www.freelancer.com/projects/robotics/Factory-Robot-Commissioning) |
 | 65% | Freelancer.com | Zoho CRM & Excel Specialist Needed | GBP 10–15 (por hora) · 28 propostas | 03/12 15:59 | [Ver projeto](https://www.freelancer.com/projects/zoho-crm/Zoho-CRM-Excel-Specialist-Needed) |
-| 55% | Freelancer.com | Andean Policy Impact Analysis | USD 15–25 (por hora) · 21 propostas | 03/12 15:28 | [Ver projeto](https://www.freelancer.com/projects/political-science/Andean-Policy-Impact-Analysis) |
+| 55% | Freelancer.com | Andean Policy Impact Analysis | USD 15–25 (por hora) · 22 propostas | 03/12 15:28 | [Ver projeto](https://www.freelancer.com/projects/political-science/Andean-Policy-Impact-Analysis) |
 | 55% | Freelancer.com | South American Political Events Analysis | USD 750–1500 (fixo) · 30 propostas | 03/12 15:05 | [Ver projeto](https://www.freelancer.com/projects/research/South-American-Political-Events-Analysis) |
 | 55% | Freelancer.com | Copy Web Data into Excel | INR 12500–37500 (fixo) · 30 propostas | 03/12 14:51 | [Ver projeto](https://www.freelancer.com/projects/data-mining/Copy-Web-Data-into-Excel) |
 | 55% | Freelancer.com | Tally Prime Workflow Customization | INR 12500–37500 (fixo) · 24 propostas | 03/12 14:28 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Tally-Prime-Workflow-Customization) |
@@ -79,7 +81,7 @@
 | 100% | Workana | Desenvolvimento de Plataforma Web Full Stack com Ia para Autopeças | USD 100 - 250 · 21 propostas | 03/12 13:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-full-stack-com-ia-para-autopecas) |
 | 90% | Freelancer.com | Windows AI model + Agent Setup + skills | USD 300–1000 (fixo) · 5 propostas | 03/12 13:36 | [Ver projeto](https://www.freelancer.com/projects/ai-model-development/Windows-model-Agent-Setup-skills) |
 | 60% | 99Freelas | Desenvolvimento de Sistema Web para gestão e prontuario diario de idoso | Orçamento não informado · 24 propostas | 03/12 13:36 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-web-para-gestao-e-prontuario-diario-de-idoso-802776) |
-| 60% | Freelancer.com | Polish Marathi AI Content | INR 12500–37500 (fixo) · 21 propostas | 03/12 12:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Marathi-Content) |
+| 60% | Freelancer.com | Polish Marathi AI Content | INR 12500–37500 (fixo) · 22 propostas | 03/12 12:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Marathi-Content) |
 | 65% | Freelancer.com | FY25 Trade Ledger Reconciliation - Phase 1 | AUD 350–400 (fixo) · 10 propostas | 03/12 11:58 | [Ver projeto](https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation-Phase) |
 | 55% | Freelancer.com | Worldwide Valuation for Two Vivino Wines | EUR 30–250 (fixo) · 29 propostas | 03/12 10:55 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Worldwide-Valuation-for-Two-Vivino) |
 | 55% | Freelancer.com | Power BI HR Analytics Dashboard | INR 12500–37500 (fixo) · 30 propostas | 03/12 09:36 | [Ver projeto](https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard) |
@@ -96,8 +98,6 @@
 | 70% | 99Freelas | Desenvolvimento de assistente virtual com IA para biblioteca utilizando n8n | Orçamento não informado · 21 propostas | 02/12 23:32 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-virtual-com-ia-para-biblioteca-utilizando-n8n-802665) |
 | 60% | Freelancer.com | Historic Accounting Data Retrieval | USD 15–25 (por hora) · 17 propostas | 02/12 23:14 | [Ver projeto](https://www.freelancer.com/projects/accounting/Historic-Accounting-Data-Retrieval) |
 | 55% | Workana | Análise de dados estatisticos para determinação de precisão do satélite Swot | USD 500 - 1.000 · 30 propostas | 02/12 22:28 | [Ver projeto](https://www.workana.com/job/analise-de-dados-estatisticos-para-determinacao-de-precisao-do-satelite-swot) |
-| 55% | Freelancer.com | Profit Growth Strategy Consultant | USD 1500–3000 (fixo) · 30 propostas | 02/12 21:53 | [Ver projeto](https://www.freelancer.com/projects/business-consultant/Profit-Growth-Strategy-Consultant) |
-| 70% | Freelancer.com | AI Romance Roleplay Scripts | USD 15–25 (por hora) · 30 propostas | 02/12 21:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Romance-Roleplay-Scripts) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
