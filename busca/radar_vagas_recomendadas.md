@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 16:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3202 vagas | **Elegíveis (Score >= 60):** 125 vagas
+> **Última Atualização:** 03/12/2026 às 16:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3204 vagas | **Elegíveis (Score >= 60):** 125 vagas
 
 ---
 
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 65% | Freelancer.com | Zoho CRM & Excel Specialist Needed | GBP 10–15 (por hora) · 28 propostas | 03/12 15:59 | [Ver projeto](https://www.freelancer.com/projects/zoho-crm/Zoho-CRM-Excel-Specialist-Needed) |
-| 60% | Freelancer.com | Andean Policy Impact Analysis | USD 15–25 (por hora) · 19 propostas | 03/12 15:28 | [Ver projeto](https://www.freelancer.com/projects/political-science/Andean-Policy-Impact-Analysis) |
+| 55% | Freelancer.com | Andean Policy Impact Analysis | USD 15–25 (por hora) · 21 propostas | 03/12 15:28 | [Ver projeto](https://www.freelancer.com/projects/political-science/Andean-Policy-Impact-Analysis) |
 | 55% | Freelancer.com | South American Political Events Analysis | USD 750–1500 (fixo) · 30 propostas | 03/12 15:05 | [Ver projeto](https://www.freelancer.com/projects/research/South-American-Political-Events-Analysis) |
 | 55% | Freelancer.com | Copy Web Data into Excel | INR 12500–37500 (fixo) · 30 propostas | 03/12 14:51 | [Ver projeto](https://www.freelancer.com/projects/data-mining/Copy-Web-Data-into-Excel) |
 | 55% | Freelancer.com | Tally Prime Workflow Customization | INR 12500–37500 (fixo) · 24 propostas | 03/12 14:28 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Tally-Prime-Workflow-Customization) |
