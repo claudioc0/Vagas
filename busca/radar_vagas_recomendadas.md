@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 02:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3037 vagas | **Elegíveis (Score >= 60):** 125 vagas
+> **Última Atualização:** 03/12/2026 às 02:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3040 vagas | **Elegíveis (Score >= 60):** 125 vagas
 
 ---
 
@@ -68,14 +68,15 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 95% | Workana | Desenvolvimento de sistema de atendimento automatico com inteligencia artificial | USD 100 - 250 · 10 propostas | 03/12 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-automatico-com-inteligencia-artificial) |
+| 65% | Freelancer.com | Web scrolling and data mining on Google sheet and auomation mail service | USD 30–250 (fixo) · 0 propostas | 03/12 02:30 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Web-scrolling-data-mining-Google) |
+| 90% | Workana | Desenvolvimento de sistema de atendimento automatico com inteligencia artificial | USD 100 - 250 · 15 propostas | 03/12 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-automatico-com-inteligencia-artificial) |
 | 60% | Freelancer.com | Head of Content Growth (Organic) (Full-Time, $3,000/mo + Commissions) | USD 15–25 (por hora) · 30 propostas | 03/12 00:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Head-Content-Growth-Organic-Full) |
-| 60% | Freelancer.com | Head of Growth – Paid Ads & Affiliates (Full-Time, $5,000/mo + Bonuses) | USD 25–50 (por hora) · 26 propostas | 03/12 00:42 | [Ver projeto](https://www.freelancer.com/projects/affiliate-marketing/Head-Growth-Paid-Ads-Affiliates) |
+| 60% | Freelancer.com | Head of Growth – Paid Ads & Affiliates (Full-Time, $5,000/mo + Bonuses) | USD 25–50 (por hora) · 27 propostas | 03/12 00:42 | [Ver projeto](https://www.freelancer.com/projects/affiliate-marketing/Head-Growth-Paid-Ads-Affiliates) |
 | 55% | Freelancer.com | PLC Software Upgrade Needed | USD 50 (por hora) · 29 propostas | 03/12 00:25 | [Ver projeto](https://www.freelancer.com/projects/electrical-engineering/PLC-Software-Upgrade-Needed) |
 | 70% | 99Freelas | Desenvolvimento de assistente virtual com IA para biblioteca utilizando n8n | Orçamento não informado · 21 propostas | 02/12 23:32 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-virtual-com-ia-para-biblioteca-utilizando-n8n-802665) |
 | 60% | Freelancer.com | Historic Accounting Data Retrieval | USD 15–25 (por hora) · 17 propostas | 02/12 23:14 | [Ver projeto](https://www.freelancer.com/projects/accounting/Historic-Accounting-Data-Retrieval) |
 | 55% | Workana | Análise de dados estatisticos para determinação de precisão do satélite Swot | USD 500 - 1.000 · 30 propostas | 02/12 22:28 | [Ver projeto](https://www.workana.com/job/analise-de-dados-estatisticos-para-determinacao-de-precisao-do-satelite-swot) |
-| 55% | Freelancer.com | Profit Growth Strategy Consultant | USD 1500–3000 (fixo) · 27 propostas | 02/12 21:53 | [Ver projeto](https://www.freelancer.com/projects/business-consultant/Profit-Growth-Strategy-Consultant) |
+| 55% | Freelancer.com | Profit Growth Strategy Consultant | USD 1500–3000 (fixo) · 28 propostas | 02/12 21:53 | [Ver projeto](https://www.freelancer.com/projects/business-consultant/Profit-Growth-Strategy-Consultant) |
 | 70% | Freelancer.com | AI Romance Roleplay Scripts | USD 15–25 (por hora) · 30 propostas | 02/12 21:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Romance-Roleplay-Scripts) |
 | 60% | Freelancer.com | PLC Control for Synchronized Stepper Motors -- 2 | GBP 20–250 (fixo) · 13 propostas | 02/12 20:44 | [Ver projeto](https://www.freelancer.com/projects/engineering/PLC-Control-for-Synchronized-Stepper) |
 | 55% | Freelancer.com | Best Country for IV Facility | USD 250–750 (fixo) · 30 propostas | 02/12 20:08 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Best-Country-for-Facility) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | Operational Performance and Efficiency Analysis Using Data Envelopment Analysis | GBP 20–250 (fixo) · 26 propostas | 02/12 10:23 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Operational-Performance-Efficiency) |
 | 55% | Freelancer.com | Saudi Day Surgery Feasibility Study | USD 750–1000 (fixo) · 30 propostas | 02/12 10:20 | [Ver projeto](https://www.freelancer.com/projects/financial-modeling/Saudi-Day-Surgery-Feasibility-Study) |
 | 55% | Workana | Criacao do aplicativo de renda facil - plataforma de oportunidades e geracao de renda | USD 500 - 1.000 · 28 propostas | 02/12 09:05 | [Ver projeto](https://www.workana.com/job/criacao-do-aplicativo-de-renda-facil-plataforma-de-oportunidades-e-geracao-de-renda) |
-| 70% | Freelancer.com | Academic Editing for AI Social Media Manuscript | HKD 2000–6000 (fixo) · 4 propostas | 02/12 08:14 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Academic-Editing-for-Social-Media-40846408) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
