@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 13:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3130 vagas | **Elegíveis (Score >= 60):** 125 vagas
+> **Última Atualização:** 03/12/2026 às 13:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3134 vagas | **Elegíveis (Score >= 60):** 125 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | Freelancer.com | Polish Marathi AI Content | INR 12500–37500 (fixo) · 6 propostas | 03/12 12:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Marathi-Content) |
+| 70% | Freelancer.com | Polish Marathi AI Content | INR 12500–37500 (fixo) · 7 propostas | 03/12 12:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Marathi-Content) |
 | 65% | Freelancer.com | FY25 Trade Ledger Reconciliation - Phase 1 | AUD 350–400 (fixo) · 10 propostas | 03/12 11:58 | [Ver projeto](https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation-Phase) |
 | 55% | Freelancer.com | Worldwide Valuation for Two Vivino Wines | EUR 30–250 (fixo) · 29 propostas | 03/12 10:55 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Worldwide-Valuation-for-Two-Vivino) |
 | 55% | Freelancer.com | Power BI HR Analytics Dashboard | INR 12500–37500 (fixo) · 30 propostas | 03/12 09:36 | [Ver projeto](https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard) |
