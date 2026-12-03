@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 14:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3155 vagas | **Elegíveis (Score >= 60):** 125 vagas
+> **Última Atualização:** 03/12/2026 às 14:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3163 vagas | **Elegíveis (Score >= 60):** 125 vagas
 
 ---
 
@@ -68,8 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Freelancer.com | Tally Prime Workflow Customization | INR 12500–37500 (fixo) · 9 propostas | 03/12 14:28 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Tally-Prime-Workflow-Customization) |
-| 75% | Freelancer.com | AI Search for Novel Drugs | INR 12500–37500 (fixo) · 23 propostas | 03/12 14:08 | [Ver projeto](https://www.freelancer.com/projects/deep-learning/Search-for-Novel-Drugs) |
+| 60% | Freelancer.com | Tally Prime Workflow Customization | INR 12500–37500 (fixo) · 16 propostas | 03/12 14:28 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Tally-Prime-Workflow-Customization) |
+| 75% | Freelancer.com | AI Search for Novel Drugs | INR 12500–37500 (fixo) · 24 propostas | 03/12 14:08 | [Ver projeto](https://www.freelancer.com/projects/deep-learning/Search-for-Novel-Drugs) |
 | 100% | Workana | Desenvolvimento de Plataforma Web Full Stack com Ia para Autopeças | USD 100 - 250 · 17 propostas | 03/12 13:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-full-stack-com-ia-para-autopecas) |
 | 90% | Freelancer.com | Windows AI model + Agent Setup + skills | USD 300–1000 (fixo) · 5 propostas | 03/12 13:36 | [Ver projeto](https://www.freelancer.com/projects/ai-model-development/Windows-model-Agent-Setup-skills) |
 | 60% | 99Freelas | Desenvolvimento de Sistema Web para gestão e prontuario diario de idoso | Orçamento não informado · 24 propostas | 03/12 13:36 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-web-para-gestao-e-prontuario-diario-de-idoso-802776) |
