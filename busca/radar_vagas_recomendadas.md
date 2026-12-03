@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 00:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3027 vagas | **Elegíveis (Score >= 60):** 123 vagas
+> **Última Atualização:** 03/12/2026 às 01:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3028 vagas | **Elegíveis (Score >= 60):** 124 vagas
 
 ---
 
@@ -23,6 +23,7 @@
 | **100%** | Yandeh | Desenvolvedor de Software Full Stack Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://yandeh.inhire.app/vagas/1a963223-260a-4242-bbb7-f53dd801d760/desenvolvedor-de-software-full-stack-junior) |
 | **100%** | Vericode | Desenvolvedor(a) Full Stack Júnior – Node.js - React Native | Remoto | `React, TypeScript, Node.js, IA/LLM` | [Candidatar-se](https://vericode.inhire.app/vagas/30547dcf-a40a-4904-8f21-eb4ec63cde34/desenvolvedora-full-stack-junior-nodejs-or-react-native) |
 | **100%** | backend-br | [Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12493) |
+| **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497862247) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497866241) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497864262) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497854829) |
@@ -58,7 +59,6 @@
 | **80%** | Viceri | Pessoa Desenvolvedora FullStack (NodeJS / Angular / Java) - Junior | Remoto | `Node.js` | [Candidatar-se](https://viceri-vagas.gupy.io/job/eyJqb2JJZCI6MTI3ODU1MTksInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **75%** | CTC | Analista de Sistemas Java - JR | Indefinido | `SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4496959245) |
 | **75%** | Semantix | Banco de Talentos - Tecnologia, Dados e IA | Remoto | `IA/LLM` | [Candidatar-se](https://carreiras-semantix.inhire.app/vagas/094d10bd-941f-4872-869a-97e209cd4886/banco-de-talentos-or-tecnologia-dados-e-ia) |
-| **75%** | Dataside | Engenheiro de Machine Learning | Remoto | `IA/LLM` | [Candidatar-se](https://dataside.inhire.app/vagas/48023727-838e-4df7-8100-d1b76d821c99/engenheiro-de-machine-learning-banco-de-talentos) |
 
 ---
 
@@ -68,9 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Freelancer.com | Head of Content Growth (Organic) (Full-Time, $3,000/mo + Commissions) | USD 15–25 (por hora) · 13 propostas | 03/12 00:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Head-Content-Growth-Organic-Full) |
-| 65% | Freelancer.com | Head of Growth – Paid Ads & Affiliates (Full-Time, $5,000/mo + Bonuses) | USD 25–50 (por hora) · 12 propostas | 03/12 00:42 | [Ver projeto](https://www.freelancer.com/projects/affiliate-marketing/Head-Growth-Paid-Ads-Affiliates) |
-| 55% | Freelancer.com | PLC Software Upgrade Needed | USD 50 (por hora) · 24 propostas | 03/12 00:25 | [Ver projeto](https://www.freelancer.com/projects/electrical-engineering/PLC-Software-Upgrade-Needed) |
+| 60% | Freelancer.com | Head of Content Growth (Organic) (Full-Time, $3,000/mo + Commissions) | USD 15–25 (por hora) · 21 propostas | 03/12 00:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Head-Content-Growth-Organic-Full) |
+| 65% | Freelancer.com | Head of Growth – Paid Ads & Affiliates (Full-Time, $5,000/mo + Bonuses) | USD 25–50 (por hora) · 18 propostas | 03/12 00:42 | [Ver projeto](https://www.freelancer.com/projects/affiliate-marketing/Head-Growth-Paid-Ads-Affiliates) |
+| 55% | Freelancer.com | PLC Software Upgrade Needed | USD 50 (por hora) · 25 propostas | 03/12 00:25 | [Ver projeto](https://www.freelancer.com/projects/electrical-engineering/PLC-Software-Upgrade-Needed) |
 | 70% | 99Freelas | Desenvolvimento de assistente virtual com IA para biblioteca utilizando n8n | Orçamento não informado · 21 propostas | 02/12 23:32 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-virtual-com-ia-para-biblioteca-utilizando-n8n-802665) |
 | 60% | Freelancer.com | Historic Accounting Data Retrieval | USD 15–25 (por hora) · 17 propostas | 02/12 23:14 | [Ver projeto](https://www.freelancer.com/projects/accounting/Historic-Accounting-Data-Retrieval) |
 | 55% | Workana | Análise de dados estatisticos para determinação de precisão do satélite Swot | USD 500 - 1.000 · 30 propostas | 02/12 22:28 | [Ver projeto](https://www.workana.com/job/analise-de-dados-estatisticos-para-determinacao-de-precisao-do-satelite-swot) |
