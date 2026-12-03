@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 05:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3069 vagas | **Elegíveis (Score >= 60):** 125 vagas
+> **Última Atualização:** 03/12/2026 às 05:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3071 vagas | **Elegíveis (Score >= 60):** 125 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 55% | Freelancer.com | Chip-Off SD Card JPEG Recovery | USD 30–250 (fixo) · 22 propostas | 03/12 05:29 | [Ver projeto](https://www.freelancer.com/projects/data-recovery/Chip-Off-Card-JPEG-Recovery) |
 | 70% | Freelancer.com | Jarvis-Style Mac Home Assistant | INR 12500–37500 (fixo) · 21 propostas | 03/12 03:11 | [Ver projeto](https://www.freelancer.com/projects/nodejs/Jarvis-Style-Mac-Home-Assistant) |
 | 65% | Freelancer.com | Web scrolling and data mining on Google sheet and auomation mail service | USD 30–250 (fixo) · 0 propostas | 03/12 02:30 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Web-scrolling-data-mining-Google) |
 | 55% | Freelancer.com | FY25 Trade Ledger Reconciliation | AUD 250–750 (fixo) · 28 propostas | 03/12 02:20 | [Ver projeto](https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | Publishable Medical Literature Review | USD 250–750 (fixo) · 27 propostas | 02/12 12:23 | [Ver projeto](https://www.freelancer.com/projects/academic-writing/Publishable-Medical-Literature-Review) |
 | 55% | Freelancer.com | Recruit 200 UAE Faculty Respondents | USD 250–750 (fixo) · 30 propostas | 02/12 12:11 | [Ver projeto](https://www.freelancer.com/projects/recruitment/Recruit-UAE-Faculty-Respondents) |
 | 60% | Workana | Configuracao e disparo unico de mensagens via Whatsapp para 2.400 contatos em Csv | USD 100 - 250 · 30 propostas | 02/12 11:54 | [Ver projeto](https://www.workana.com/job/configuracao-e-disparo-unico-de-mensagens-via-whatsapp-para-2-400-contatos-em-csv) |
-| 55% | Freelancer.com | Operational Performance and Efficiency Analysis Using Data Envelopment Analysis | GBP 20–250 (fixo) · 26 propostas | 02/12 10:23 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Operational-Performance-Efficiency) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
