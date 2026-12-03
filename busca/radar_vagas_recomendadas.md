@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 23:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3340 vagas | **Elegíveis (Score >= 60):** 131 vagas
+> **Última Atualização:** 03/12/2026 às 23:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3341 vagas | **Elegíveis (Score >= 60):** 131 vagas
 
 ---
 
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 60% | Freelancer.com | Texas VIN Owner Data Lookup | USD 25–50 (por hora) · 14 propostas | 03/12 21:42 | [Ver projeto](https://www.freelancer.com/projects/api/Texas-VIN-Owner-Data-Lookup) |
-| 95% | Freelancer.com | 24/7 Gold Analysis Livestream Automation -- 2 | INR 12500–37500 (fixo) · 23 propostas | 03/12 21:37 | [Ver projeto](https://www.freelancer.com/projects/pine-script/Gold-Analysis-Livestream-Automation) |
+| 95% | Freelancer.com | 24/7 Gold Analysis Livestream Automation -- 2 | INR 12500–37500 (fixo) · 24 propostas | 03/12 21:37 | [Ver projeto](https://www.freelancer.com/projects/pine-script/Gold-Analysis-Livestream-Automation) |
 | 55% | 99Freelas | Publicação de app na Google Play | Orçamento não informado · 29 propostas | 03/12 20:12 | [Ver projeto](https://www.99freelas.com.br/project/publicacao-de-app-na-google-play-802909) |
 | 70% | Freelancer.com | Looking for a Contributor for AI Training Work | USD 25–50 (por hora) · 25 propostas | 03/12 19:17 | [Ver projeto](https://www.freelancer.com/projects/ai-consulting/Looking-for-Contributor-for-Training) |
 | 65% | Workana | Desenvolvimento de Firmware Esp32-S3 e Azure Openai Realtime para Robo Tutor | USD 100 - 250 · 15 propostas | 03/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-firmware-esp32-s3-e-azure-openai-realtime-para-robo-tutor) |
