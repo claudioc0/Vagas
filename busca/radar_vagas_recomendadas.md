@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 02:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3044 vagas | **Elegíveis (Score >= 60):** 125 vagas
+> **Última Atualização:** 03/12/2026 às 03:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3045 vagas | **Elegíveis (Score >= 60):** 125 vagas
 
 ---
 
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 65% | Freelancer.com | Web scrolling and data mining on Google sheet and auomation mail service | USD 30–250 (fixo) · 0 propostas | 03/12 02:30 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Web-scrolling-data-mining-Google) |
-| 60% | Freelancer.com | FY25 Trade Ledger Reconciliation | AUD 250–750 (fixo) · 19 propostas | 03/12 02:20 | [Ver projeto](https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation) |
+| 55% | Freelancer.com | FY25 Trade Ledger Reconciliation | AUD 250–750 (fixo) · 22 propostas | 03/12 02:20 | [Ver projeto](https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation) |
 | 90% | Workana | Desenvolvimento de sistema de atendimento automatico com inteligencia artificial | USD 100 - 250 · 18 propostas | 03/12 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-automatico-com-inteligencia-artificial) |
 | 60% | Freelancer.com | Head of Content Growth (Organic) (Full-Time, $3,000/mo + Commissions) | USD 15–25 (por hora) · 30 propostas | 03/12 00:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Head-Content-Growth-Organic-Full) |
 | 60% | Freelancer.com | Head of Growth – Paid Ads & Affiliates (Full-Time, $5,000/mo + Bonuses) | USD 25–50 (por hora) · 27 propostas | 03/12 00:42 | [Ver projeto](https://www.freelancer.com/projects/affiliate-marketing/Head-Growth-Paid-Ads-Affiliates) |
