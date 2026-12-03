@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 19:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3290 vagas | **Elegíveis (Score >= 60):** 130 vagas
+> **Última Atualização:** 03/12/2026 às 19:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3298 vagas | **Elegíveis (Score >= 60):** 130 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 70% | Freelancer.com | Looking for a Contributor for AI Training Work | USD 25–50 (por hora) · 25 propostas | 03/12 19:17 | [Ver projeto](https://www.freelancer.com/projects/ai-consulting/Looking-for-Contributor-for-Training) |
 | 65% | Workana | Desenvolvimento de Firmware Esp32-S3 e Azure Openai Realtime para Robo Tutor | USD 100 - 250 · 11 propostas | 03/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-firmware-esp32-s3-e-azure-openai-realtime-para-robo-tutor) |
 | 65% | Workana | Asistente virtual/atención por Whatsapp e instagram/disponible ya | USD 100 - 250 · 4 propostas | 03/12 17:24 | [Ver projeto](https://www.workana.com/job/asistente-virtual-atencion-por-whatsapp-e-instagram-disponible-ya) |
 | 75% | 99Freelas | Agente de IA Trader mini índice win | Orçamento não informado · 17 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-mini-indice-win-802855) |
@@ -97,7 +98,6 @@
 | 60% | Freelancer.com | Head of Growth – Paid Ads & Affiliates (Full-Time, $5,000/mo + Bonuses) | USD 25–50 (por hora) · 27 propostas | 03/12 00:42 | [Ver projeto](https://www.freelancer.com/projects/affiliate-marketing/Head-Growth-Paid-Ads-Affiliates) |
 | 55% | Freelancer.com | PLC Software Upgrade Needed | USD 50 (por hora) · 29 propostas | 03/12 00:25 | [Ver projeto](https://www.freelancer.com/projects/electrical-engineering/PLC-Software-Upgrade-Needed) |
 | 70% | 99Freelas | Desenvolvimento de assistente virtual com IA para biblioteca utilizando n8n | Orçamento não informado · 21 propostas | 02/12 23:32 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-virtual-com-ia-para-biblioteca-utilizando-n8n-802665) |
-| 60% | Freelancer.com | Historic Accounting Data Retrieval | USD 15–25 (por hora) · 17 propostas | 02/12 23:14 | [Ver projeto](https://www.freelancer.com/projects/accounting/Historic-Accounting-Data-Retrieval) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
