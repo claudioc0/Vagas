@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 15:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3195 vagas | **Elegíveis (Score >= 60):** 125 vagas
+> **Última Atualização:** 03/12/2026 às 16:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3202 vagas | **Elegíveis (Score >= 60):** 125 vagas
 
 ---
 
@@ -68,15 +68,16 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | Freelancer.com | Zoho CRM & Excel Specialist Needed | GBP 10–15 (por hora) · 28 propostas | 03/12 15:59 | [Ver projeto](https://www.freelancer.com/projects/zoho-crm/Zoho-CRM-Excel-Specialist-Needed) |
 | 60% | Freelancer.com | Andean Policy Impact Analysis | USD 15–25 (por hora) · 19 propostas | 03/12 15:28 | [Ver projeto](https://www.freelancer.com/projects/political-science/Andean-Policy-Impact-Analysis) |
-| 55% | Freelancer.com | South American Political Events Analysis | USD 750–1500 (fixo) · 26 propostas | 03/12 15:05 | [Ver projeto](https://www.freelancer.com/projects/research/South-American-Political-Events-Analysis) |
-| 55% | Freelancer.com | Copy Web Data into Excel | INR 12500–37500 (fixo) · 29 propostas | 03/12 14:51 | [Ver projeto](https://www.freelancer.com/projects/data-mining/Copy-Web-Data-into-Excel) |
+| 55% | Freelancer.com | South American Political Events Analysis | USD 750–1500 (fixo) · 30 propostas | 03/12 15:05 | [Ver projeto](https://www.freelancer.com/projects/research/South-American-Political-Events-Analysis) |
+| 55% | Freelancer.com | Copy Web Data into Excel | INR 12500–37500 (fixo) · 30 propostas | 03/12 14:51 | [Ver projeto](https://www.freelancer.com/projects/data-mining/Copy-Web-Data-into-Excel) |
 | 55% | Freelancer.com | Tally Prime Workflow Customization | INR 12500–37500 (fixo) · 24 propostas | 03/12 14:28 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Tally-Prime-Workflow-Customization) |
 | 75% | Freelancer.com | AI Search for Novel Drugs | INR 12500–37500 (fixo) · 30 propostas | 03/12 14:08 | [Ver projeto](https://www.freelancer.com/projects/deep-learning/Search-for-Novel-Drugs) |
-| 100% | Workana | Desenvolvimento de Plataforma Web Full Stack com Ia para Autopeças | USD 100 - 250 · 19 propostas | 03/12 13:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-full-stack-com-ia-para-autopecas) |
+| 100% | Workana | Desenvolvimento de Plataforma Web Full Stack com Ia para Autopeças | USD 100 - 250 · 20 propostas | 03/12 13:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-full-stack-com-ia-para-autopecas) |
 | 90% | Freelancer.com | Windows AI model + Agent Setup + skills | USD 300–1000 (fixo) · 5 propostas | 03/12 13:36 | [Ver projeto](https://www.freelancer.com/projects/ai-model-development/Windows-model-Agent-Setup-skills) |
 | 60% | 99Freelas | Desenvolvimento de Sistema Web para gestão e prontuario diario de idoso | Orçamento não informado · 24 propostas | 03/12 13:36 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-web-para-gestao-e-prontuario-diario-de-idoso-802776) |
-| 65% | Freelancer.com | Polish Marathi AI Content | INR 12500–37500 (fixo) · 20 propostas | 03/12 12:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Marathi-Content) |
+| 60% | Freelancer.com | Polish Marathi AI Content | INR 12500–37500 (fixo) · 21 propostas | 03/12 12:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Marathi-Content) |
 | 65% | Freelancer.com | FY25 Trade Ledger Reconciliation - Phase 1 | AUD 350–400 (fixo) · 10 propostas | 03/12 11:58 | [Ver projeto](https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation-Phase) |
 | 55% | Freelancer.com | Worldwide Valuation for Two Vivino Wines | EUR 30–250 (fixo) · 29 propostas | 03/12 10:55 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Worldwide-Valuation-for-Two-Vivino) |
 | 55% | Freelancer.com | Power BI HR Analytics Dashboard | INR 12500–37500 (fixo) · 30 propostas | 03/12 09:36 | [Ver projeto](https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard) |
@@ -97,7 +98,6 @@
 | 70% | Freelancer.com | AI Romance Roleplay Scripts | USD 15–25 (por hora) · 30 propostas | 02/12 21:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Romance-Roleplay-Scripts) |
 | 60% | Freelancer.com | PLC Control for Synchronized Stepper Motors -- 2 | GBP 20–250 (fixo) · 13 propostas | 02/12 20:44 | [Ver projeto](https://www.freelancer.com/projects/engineering/PLC-Control-for-Synchronized-Stepper) |
 | 55% | Freelancer.com | Best Country for IV Facility | USD 250–750 (fixo) · 30 propostas | 02/12 20:08 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Best-Country-for-Facility) |
-| 85% | Freelancer.com | AI Forex Trading Dashboard | INR 12000–25000 (fixo) · 26 propostas | 02/12 20:05 | [Ver projeto](https://www.freelancer.com/projects/web-development/Forex-Trading-Dashboard) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
