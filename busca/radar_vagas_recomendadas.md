@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 10:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3106 vagas | **Elegíveis (Score >= 60):** 125 vagas
+> **Última Atualização:** 03/12/2026 às 10:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3107 vagas | **Elegíveis (Score >= 60):** 125 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Freelancer.com | Power BI HR Analytics Dashboard | INR 12500–37500 (fixo) · 22 propostas | 03/12 09:36 | [Ver projeto](https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard) |
+| 55% | Freelancer.com | Power BI HR Analytics Dashboard | INR 12500–37500 (fixo) · 23 propostas | 03/12 09:36 | [Ver projeto](https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard) |
 | 60% | Freelancer.com | Enhance Optical Software Tools - 03/12/2026 02:16 EST | INR 12500–37500 (fixo) · 27 propostas | 03/12 08:59 | [Ver projeto](https://www.freelancer.com/projects/agile-development/Enhance-Optical-Software-Tools-EST) |
 | 80% | Freelancer.com | Global AI Tool Testers Wanted | USD 30–250 (fixo) · 0 propostas | 03/12 05:45 | [Ver projeto](https://www.freelancer.com/projects/usability-testing/Global-Tool-Testers-Wanted) |
 | 55% | Freelancer.com | Chip-Off SD Card JPEG Recovery | USD 30–250 (fixo) · 22 propostas | 03/12 05:29 | [Ver projeto](https://www.freelancer.com/projects/data-recovery/Chip-Off-Card-JPEG-Recovery) |
