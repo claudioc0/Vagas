@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 19:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3284 vagas | **Elegíveis (Score >= 60):** 130 vagas
+> **Última Atualização:** 03/12/2026 às 19:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3290 vagas | **Elegíveis (Score >= 60):** 130 vagas
 
 ---
 
@@ -68,8 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | Workana | Desenvolvimento de Firmware Esp32-S3 e Azure Openai Realtime para Robo Tutor | USD 100 - 250 · 9 propostas | 03/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-firmware-esp32-s3-e-azure-openai-realtime-para-robo-tutor) |
-| 65% | Workana | Asistente virtual/atención por Whatsapp e instagram/disponible ya | USD 100 - 250 · 3 propostas | 03/12 17:24 | [Ver projeto](https://www.workana.com/job/asistente-virtual-atencion-por-whatsapp-e-instagram-disponible-ya) |
+| 65% | Workana | Desenvolvimento de Firmware Esp32-S3 e Azure Openai Realtime para Robo Tutor | USD 100 - 250 · 11 propostas | 03/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-firmware-esp32-s3-e-azure-openai-realtime-para-robo-tutor) |
+| 65% | Workana | Asistente virtual/atención por Whatsapp e instagram/disponible ya | USD 100 - 250 · 4 propostas | 03/12 17:24 | [Ver projeto](https://www.workana.com/job/asistente-virtual-atencion-por-whatsapp-e-instagram-disponible-ya) |
 | 75% | 99Freelas | Agente de IA Trader mini índice win | Orçamento não informado · 17 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-mini-indice-win-802855) |
 | 70% | 99Freelas | Agente de IA trader para mini índice WIN | Orçamento não informado · 28 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-para-mini-indice-win-802855) |
 | 55% | Freelancer.com | Robotics Field Commissioning Technician | USD 15–25 (por hora) · 29 propostas | 03/12 16:30 | [Ver projeto](https://www.freelancer.com/projects/robotics/Factory-Robot-Commissioning) |
@@ -82,7 +82,7 @@
 | 100% | Workana | Desenvolvimento de Plataforma Web Full Stack com Ia para Autopeças | USD 100 - 250 · 21 propostas | 03/12 13:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-full-stack-com-ia-para-autopecas) |
 | 90% | Freelancer.com | Windows AI model + Agent Setup + skills | USD 300–1000 (fixo) · 5 propostas | 03/12 13:36 | [Ver projeto](https://www.freelancer.com/projects/ai-model-development/Windows-model-Agent-Setup-skills) |
 | 60% | 99Freelas | Desenvolvimento de Sistema Web para gestão e prontuario diario de idoso | Orçamento não informado · 24 propostas | 03/12 13:36 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-web-para-gestao-e-prontuario-diario-de-idoso-802776) |
-| 60% | Freelancer.com | Polish Marathi AI Content | INR 12500–37500 (fixo) · 23 propostas | 03/12 12:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Marathi-Content) |
+| 60% | Freelancer.com | Polish Marathi AI Content | INR 12500–37500 (fixo) · 25 propostas | 03/12 12:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Marathi-Content) |
 | 65% | Freelancer.com | FY25 Trade Ledger Reconciliation - Phase 1 | AUD 350–400 (fixo) · 10 propostas | 03/12 11:58 | [Ver projeto](https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation-Phase) |
 | 55% | Freelancer.com | Worldwide Valuation for Two Vivino Wines | EUR 30–250 (fixo) · 29 propostas | 03/12 10:55 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Worldwide-Valuation-for-Two-Vivino) |
 | 55% | Freelancer.com | Power BI HR Analytics Dashboard | INR 12500–37500 (fixo) · 30 propostas | 03/12 09:36 | [Ver projeto](https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard) |
