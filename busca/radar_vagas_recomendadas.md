@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 13:37 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3140 vagas | **Elegíveis (Score >= 60):** 125 vagas
+> **Última Atualização:** 03/12/2026 às 13:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3142 vagas | **Elegíveis (Score >= 60):** 125 vagas
 
 ---
 
@@ -69,7 +69,8 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 90% | Freelancer.com | Windows AI model + Agent Setup + skills | USD 300–1000 (fixo) · 5 propostas | 03/12 13:36 | [Ver projeto](https://www.freelancer.com/projects/ai-model-development/Windows-model-Agent-Setup-skills) |
-| 65% | Freelancer.com | Polish Marathi AI Content | INR 12500–37500 (fixo) · 12 propostas | 03/12 12:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Marathi-Content) |
+| 60% | 99Freelas | Desenvolvimento de Sistema Web para gestão e prontuario diario de idoso | Orçamento não informado · 24 propostas | 03/12 13:36 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-web-para-gestao-e-prontuario-diario-de-idoso-802776) |
+| 65% | Freelancer.com | Polish Marathi AI Content | INR 12500–37500 (fixo) · 13 propostas | 03/12 12:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Marathi-Content) |
 | 65% | Freelancer.com | FY25 Trade Ledger Reconciliation - Phase 1 | AUD 350–400 (fixo) · 10 propostas | 03/12 11:58 | [Ver projeto](https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation-Phase) |
 | 55% | Freelancer.com | Worldwide Valuation for Two Vivino Wines | EUR 30–250 (fixo) · 29 propostas | 03/12 10:55 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Worldwide-Valuation-for-Two-Vivino) |
 | 55% | Freelancer.com | Power BI HR Analytics Dashboard | INR 12500–37500 (fixo) · 30 propostas | 03/12 09:36 | [Ver projeto](https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard) |
@@ -97,7 +98,6 @@
 | 65% | Freelancer.com | Custom CRM & Property Platform | INR 40000–50000 (fixo) · 1 propostas | 02/12 17:15 | [Ver projeto](https://www.freelancer.com/projects/crm/Custom-CRM-Property-Platform) |
 | 70% | 99Freelas | Site para venda de agente de IA | Orçamento não informado · 21 propostas | 02/12 16:59 | [Ver projeto](https://www.99freelas.com.br/project/site-para-venda-de-agente-de-ia-802583) |
 | 80% | Workana | Desenvolvedor Full Stack Sênior para Evolução e Recuperação de Plataforma Saas | USD 1.000 - 3.000 · 27 propostas | 02/12 16:50 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-senior-para-evolucao-e-recuperacao-de-plataforma-saas) |
-| 60% | Freelancer.com | Convert Scanned PDFs to Excel | INR 12500–37500 (fixo) · 28 propostas | 02/12 16:32 | [Ver projeto](https://www.freelancer.com/projects/abbyy-finereader/Convert-Scanned-PDFs-Excel-40847119) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
