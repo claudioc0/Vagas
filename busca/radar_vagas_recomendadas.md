@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 18:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3279 vagas | **Elegíveis (Score >= 60):** 130 vagas
+> **Última Atualização:** 03/12/2026 às 19:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3284 vagas | **Elegíveis (Score >= 60):** 130 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | Workana | Desenvolvimento de Firmware Esp32-S3 e Azure Openai Realtime para Robo Tutor | USD 100 - 250 · 6 propostas | 03/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-firmware-esp32-s3-e-azure-openai-realtime-para-robo-tutor) |
+| 70% | Workana | Desenvolvimento de Firmware Esp32-S3 e Azure Openai Realtime para Robo Tutor | USD 100 - 250 · 9 propostas | 03/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-firmware-esp32-s3-e-azure-openai-realtime-para-robo-tutor) |
 | 65% | Workana | Asistente virtual/atención por Whatsapp e instagram/disponible ya | USD 100 - 250 · 3 propostas | 03/12 17:24 | [Ver projeto](https://www.workana.com/job/asistente-virtual-atencion-por-whatsapp-e-instagram-disponible-ya) |
 | 75% | 99Freelas | Agente de IA Trader mini índice win | Orçamento não informado · 17 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-mini-indice-win-802855) |
 | 70% | 99Freelas | Agente de IA trader para mini índice WIN | Orçamento não informado · 28 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-para-mini-indice-win-802855) |
