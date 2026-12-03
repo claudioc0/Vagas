@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 10:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3101 vagas | **Elegíveis (Score >= 60):** 125 vagas
+> **Última Atualização:** 03/12/2026 às 10:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3103 vagas | **Elegíveis (Score >= 60):** 125 vagas
 
 ---
 
@@ -68,14 +68,14 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | Power BI HR Analytics Dashboard | INR 12500–37500 (fixo) · 15 propostas | 03/12 09:36 | [Ver projeto](https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard) |
+| 60% | Freelancer.com | Power BI HR Analytics Dashboard | INR 12500–37500 (fixo) · 19 propostas | 03/12 09:36 | [Ver projeto](https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard) |
 | 60% | Freelancer.com | Enhance Optical Software Tools - 03/12/2026 02:16 EST | INR 12500–37500 (fixo) · 27 propostas | 03/12 08:59 | [Ver projeto](https://www.freelancer.com/projects/agile-development/Enhance-Optical-Software-Tools-EST) |
 | 80% | Freelancer.com | Global AI Tool Testers Wanted | USD 30–250 (fixo) · 0 propostas | 03/12 05:45 | [Ver projeto](https://www.freelancer.com/projects/usability-testing/Global-Tool-Testers-Wanted) |
 | 55% | Freelancer.com | Chip-Off SD Card JPEG Recovery | USD 30–250 (fixo) · 22 propostas | 03/12 05:29 | [Ver projeto](https://www.freelancer.com/projects/data-recovery/Chip-Off-Card-JPEG-Recovery) |
 | 70% | Freelancer.com | Jarvis-Style Mac Home Assistant | INR 12500–37500 (fixo) · 21 propostas | 03/12 03:11 | [Ver projeto](https://www.freelancer.com/projects/nodejs/Jarvis-Style-Mac-Home-Assistant) |
 | 65% | Freelancer.com | Web scrolling and data mining on Google sheet and auomation mail service | USD 30–250 (fixo) · 0 propostas | 03/12 02:30 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Web-scrolling-data-mining-Google) |
 | 55% | Freelancer.com | FY25 Trade Ledger Reconciliation | AUD 250–750 (fixo) · 28 propostas | 03/12 02:20 | [Ver projeto](https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation) |
-| 85% | Workana | Desenvolvimento de sistema de atendimento automatico com inteligencia artificial | USD 100 - 250 · 27 propostas | 03/12 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-automatico-com-inteligencia-artificial) |
+| 85% | Workana | Desenvolvimento de sistema de atendimento automatico com inteligencia artificial | USD 100 - 250 · 29 propostas | 03/12 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-automatico-com-inteligencia-artificial) |
 | 60% | Freelancer.com | Head of Content Growth (Organic) (Full-Time, $3,000/mo + Commissions) | USD 15–25 (por hora) · 30 propostas | 03/12 00:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Head-Content-Growth-Organic-Full) |
 | 60% | Freelancer.com | Head of Growth – Paid Ads & Affiliates (Full-Time, $5,000/mo + Bonuses) | USD 25–50 (por hora) · 27 propostas | 03/12 00:42 | [Ver projeto](https://www.freelancer.com/projects/affiliate-marketing/Head-Growth-Paid-Ads-Affiliates) |
 | 55% | Freelancer.com | PLC Software Upgrade Needed | USD 50 (por hora) · 29 propostas | 03/12 00:25 | [Ver projeto](https://www.freelancer.com/projects/electrical-engineering/PLC-Software-Upgrade-Needed) |
