@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 16:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3211 vagas | **Elegíveis (Score >= 60):** 125 vagas
+> **Última Atualização:** 03/12/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3217 vagas | **Elegíveis (Score >= 60):** 126 vagas
 
 ---
 
@@ -31,6 +31,7 @@
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497865080) |
 | **95%** | Oportunidades | ANALISTA DE DADOS JUNIOR | Remoto | `Python, SQL` | [Candidatar-se](https://bancorbras.gupy.io/job/eyJqb2JJZCI6MTI4NDgzOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 | **90%** | StarShip Aceleradora | Desenvolvedor - Analista Sistemas IA Claude Code | Remoto | `Python, IA/LLM` | [Candidatar-se](https://gabyreisrh.abler.com.br/vagas/desenvolvedor-analista-sistemas-ia-claude-code-855417?utm_source=remotar) |
+| **85%** | ABC Fitness | Desenvolvedor Backend Jr | Remoto | `SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4480746305) |
 | **85%** | STRIDER | Software Engineer Python + Java + Node.js (USD-based pay) | Remoto | `Python, Node.js` | [Candidatar-se](https://programathor.com.br/jobs/33950-software-engineer-python-java-node-js-usd-based-pay) |
 | **85%** | Velvet | Desenvolvedor(a) Júnior · Sustentação | Remoto | `SQL, Git` | [Candidatar-se](https://programathor.com.br/jobs/33925-desenvolvedor-a-junior-sustentacao) |
 | **85%** | Serasa Experian | Desenvolvedor(a) Backend Golang Júnior ( Novo Portal do Parceiro) | Remoto | `Go` | [Candidatar-se](https://www.linkedin.com/jobs/view/4482039093) |
@@ -58,7 +59,6 @@
 | **80%** | Smart NX | Desenvolvedor Back-end Jr. | Remoto | `Node.js` | [Candidatar-se](https://smartnx.gupy.io/job/eyJqb2JJZCI6MTI4OTcxMjEsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **80%** | Grupo SysMap | Analista de Governança de Dados JR | Remoto | `SQL` | [Candidatar-se](https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI4NzkzNTMsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **80%** | Viceri | Pessoa Desenvolvedora FullStack (NodeJS / Angular / Java) - Junior | Remoto | `Node.js` | [Candidatar-se](https://viceri-vagas.gupy.io/job/eyJqb2JJZCI6MTI3ODU1MTksInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
-| **75%** | CTC | Analista de Sistemas Java - JR | Indefinido | `SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4496959245) |
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 80% | 99Freelas | Agente de IA Trader mini índice win | Orçamento não informado · 3 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-mini-indice-win-802855) |
 | 55% | Freelancer.com | Robotics Field Commissioning Technician | USD 15–25 (por hora) · 27 propostas | 03/12 16:30 | [Ver projeto](https://www.freelancer.com/projects/robotics/Factory-Robot-Commissioning) |
 | 65% | Freelancer.com | Zoho CRM & Excel Specialist Needed | GBP 10–15 (por hora) · 28 propostas | 03/12 15:59 | [Ver projeto](https://www.freelancer.com/projects/zoho-crm/Zoho-CRM-Excel-Specialist-Needed) |
 | 55% | Freelancer.com | Andean Policy Impact Analysis | USD 15–25 (por hora) · 21 propostas | 03/12 15:28 | [Ver projeto](https://www.freelancer.com/projects/political-science/Andean-Policy-Impact-Analysis) |
@@ -97,7 +98,6 @@
 | 55% | Workana | Análise de dados estatisticos para determinação de precisão do satélite Swot | USD 500 - 1.000 · 30 propostas | 02/12 22:28 | [Ver projeto](https://www.workana.com/job/analise-de-dados-estatisticos-para-determinacao-de-precisao-do-satelite-swot) |
 | 55% | Freelancer.com | Profit Growth Strategy Consultant | USD 1500–3000 (fixo) · 30 propostas | 02/12 21:53 | [Ver projeto](https://www.freelancer.com/projects/business-consultant/Profit-Growth-Strategy-Consultant) |
 | 70% | Freelancer.com | AI Romance Roleplay Scripts | USD 15–25 (por hora) · 30 propostas | 02/12 21:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Romance-Roleplay-Scripts) |
-| 60% | Freelancer.com | PLC Control for Synchronized Stepper Motors -- 2 | GBP 20–250 (fixo) · 13 propostas | 02/12 20:44 | [Ver projeto](https://www.freelancer.com/projects/engineering/PLC-Control-for-Synchronized-Stepper) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
