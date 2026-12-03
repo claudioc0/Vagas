@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 21:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3324 vagas | **Elegíveis (Score >= 60):** 131 vagas
+> **Última Atualização:** 03/12/2026 às 21:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3329 vagas | **Elegíveis (Score >= 60):** 131 vagas
 
 ---
 
@@ -68,6 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | Freelancer.com | Texas VIN Owner Data Lookup | USD 25–50 (por hora) · 8 propostas | 03/12 21:42 | [Ver projeto](https://www.freelancer.com/projects/api/Texas-VIN-Owner-Data-Lookup) |
+| 100% | Freelancer.com | 24/7 Gold Analysis Livestream Automation -- 2 | INR 12500–37500 (fixo) · 16 propostas | 03/12 21:37 | [Ver projeto](https://www.freelancer.com/projects/pine-script/Gold-Analysis-Livestream-Automation) |
 | 55% | 99Freelas | Publicação de app na Google Play | Orçamento não informado · 29 propostas | 03/12 20:12 | [Ver projeto](https://www.99freelas.com.br/project/publicacao-de-app-na-google-play-802909) |
 | 70% | Freelancer.com | Looking for a Contributor for AI Training Work | USD 25–50 (por hora) · 25 propostas | 03/12 19:17 | [Ver projeto](https://www.freelancer.com/projects/ai-consulting/Looking-for-Contributor-for-Training) |
 | 65% | Workana | Desenvolvimento de Firmware Esp32-S3 e Azure Openai Realtime para Robo Tutor | USD 100 - 250 · 15 propostas | 03/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-firmware-esp32-s3-e-azure-openai-realtime-para-robo-tutor) |
@@ -96,8 +98,6 @@
 | 55% | Freelancer.com | FY25 Trade Ledger Reconciliation | AUD 250–750 (fixo) · 28 propostas | 03/12 02:20 | [Ver projeto](https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation) |
 | 85% | Workana | Desenvolvimento de sistema de atendimento automatico com inteligencia artificial | USD 100 - 250 · 29 propostas | 03/12 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-automatico-com-inteligencia-artificial) |
 | 60% | Freelancer.com | Head of Content Growth (Organic) (Full-Time, $3,000/mo + Commissions) | USD 15–25 (por hora) · 30 propostas | 03/12 00:43 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Head-Content-Growth-Organic-Full) |
-| 60% | Freelancer.com | Head of Growth – Paid Ads & Affiliates (Full-Time, $5,000/mo + Bonuses) | USD 25–50 (por hora) · 27 propostas | 03/12 00:42 | [Ver projeto](https://www.freelancer.com/projects/affiliate-marketing/Head-Growth-Paid-Ads-Affiliates) |
-| 55% | Freelancer.com | PLC Software Upgrade Needed | USD 50 (por hora) · 29 propostas | 03/12 00:25 | [Ver projeto](https://www.freelancer.com/projects/electrical-engineering/PLC-Software-Upgrade-Needed) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
