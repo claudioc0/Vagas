@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 2996 vagas | **Elegíveis (Score >= 60):** 119 vagas
+> **Última Atualização:** 03/12/2026 às 00:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3004 vagas | **Elegíveis (Score >= 60):** 121 vagas
 
 ---
 
@@ -23,6 +23,8 @@
 | **100%** | Yandeh | Desenvolvedor de Software Full Stack Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://yandeh.inhire.app/vagas/1a963223-260a-4242-bbb7-f53dd801d760/desenvolvedor-de-software-full-stack-junior) |
 | **100%** | Vericode | Desenvolvedor(a) Full Stack Júnior – Node.js - React Native | Remoto | `React, TypeScript, Node.js, IA/LLM` | [Candidatar-se](https://vericode.inhire.app/vagas/30547dcf-a40a-4904-8f21-eb4ec63cde34/desenvolvedora-full-stack-junior-nodejs-or-react-native) |
 | **100%** | backend-br | [Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12493) |
+| **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497854829) |
+| **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497865080) |
 | **95%** | Oportunidades | ANALISTA DE DADOS JUNIOR | Remoto | `Python, SQL` | [Candidatar-se](https://bancorbras.gupy.io/job/eyJqb2JJZCI6MTI4NDgzOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 | **90%** | StarShip Aceleradora | Desenvolvedor - Analista Sistemas IA Claude Code | Remoto | `Python, IA/LLM` | [Candidatar-se](https://gabyreisrh.abler.com.br/vagas/desenvolvedor-analista-sistemas-ia-claude-code-855417?utm_source=remotar) |
 | **85%** | STRIDER | Software Engineer Python + Java + Node.js (USD-based pay) | Remoto | `Python, Node.js` | [Candidatar-se](https://programathor.com.br/jobs/33950-software-engineer-python-java-node-js-usd-based-pay) |
@@ -57,8 +59,6 @@
 | **75%** | Dataside | Engenheiro de Machine Learning | Remoto | `IA/LLM` | [Candidatar-se](https://dataside.inhire.app/vagas/48023727-838e-4df7-8100-d1b76d821c99/engenheiro-de-machine-learning-banco-de-talentos) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Integrações Bancárias CNAB) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1979) |
 | **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Pagamentos via Pix) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1975) |
-| **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Notificações) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1974) |
-| **75%** | soujava | [Remoto] Desenvolvedor(a) Java Júnior (Marketplace de Lojistas) - Confidencial (vaga via Sylision) | Remoto | `Git` | [Candidatar-se](https://github.com/soujava/vagas-java/issues/1973) |
 
 ---
 
