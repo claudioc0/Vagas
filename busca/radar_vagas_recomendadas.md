@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 15:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3535 vagas | **Elegíveis (Score >= 60):** 135 vagas
+> **Última Atualização:** 04/12/2026 às 15:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3539 vagas | **Elegíveis (Score >= 60):** 135 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 80% | Freelancer.com | Real-time web scraping and monitoring - python dashboard integrated | EUR 12–18 (por hora) · 24 propostas | 04/12 15:27 | [Ver projeto](https://www.freelancer.com/projects/api-developmet/Real-time-web-scraping-monitoring) |
 | 65% | Freelancer.com | Smartphone AI Retinopathy Screening System | INR 12500–37500 (fixo) · 20 propostas | 04/12 13:25 | [Ver projeto](https://www.freelancer.com/projects/machine-learning/Smartphone-Retinopathy-Screening-System) |
 | 75% | Workana | Consultoria sênior e auditoria de arquitetura Saas — Next.js, Postgresql e Supabase | USD 100 - 250 · 26 propostas | 04/12 11:26 | [Ver projeto](https://www.workana.com/job/consultoria-senior-e-auditoria-de-arquitetura-saas-next-js-postgresql-e-supabase) |
 | 60% | Freelancer.com | Polish AI Home-Improvement Blogs | INR 12500–37500 (fixo) · 28 propostas | 04/12 11:22 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Home-Improvement-Blogs) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | Copy Web Data into Excel | INR 12500–37500 (fixo) · 30 propostas | 03/12 14:51 | [Ver projeto](https://www.freelancer.com/projects/data-mining/Copy-Web-Data-into-Excel) |
 | 55% | Freelancer.com | Tally Prime Workflow Customization | INR 12500–37500 (fixo) · 27 propostas | 03/12 14:28 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Tally-Prime-Workflow-Customization) |
 | 75% | Freelancer.com | AI Search for Novel Drugs | INR 12500–37500 (fixo) · 30 propostas | 03/12 14:08 | [Ver projeto](https://www.freelancer.com/projects/deep-learning/Search-for-Novel-Drugs) |
-| 100% | Workana | Desenvolvimento de Plataforma Web Full Stack com Ia para Autopeças | USD 100 - 250 · 22 propostas | 03/12 13:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-full-stack-com-ia-para-autopecas) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
