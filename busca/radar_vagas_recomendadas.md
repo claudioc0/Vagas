@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 13:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3508 vagas | **Elegíveis (Score >= 60):** 135 vagas
+> **Última Atualização:** 04/12/2026 às 14:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3511 vagas | **Elegíveis (Score >= 60):** 135 vagas
 
 ---
 
@@ -68,14 +68,14 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Workana | Tela de propaganda estilo elemidia | USD 100 - 250 · 16 propostas | 04/12 13:30 | [Ver projeto](https://www.workana.com/job/tela-de-propaganda-estilo-elemidia) |
+| 60% | Workana | Tela de propaganda estilo elemidia | USD 100 - 250 · 21 propostas | 04/12 13:30 | [Ver projeto](https://www.workana.com/job/tela-de-propaganda-estilo-elemidia) |
 | 65% | Freelancer.com | Smartphone AI Retinopathy Screening System | INR 12500–37500 (fixo) · 20 propostas | 04/12 13:25 | [Ver projeto](https://www.freelancer.com/projects/machine-learning/Smartphone-Retinopathy-Screening-System) |
-| 60% | Freelancer.com | GTA-Style AI Wedding Teaser 1 min (Need in 5 days) | INR 12500–37500 (fixo) · 24 propostas | 04/12 11:42 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/GTA-Style-Wedding-Teaser-min) |
+| 60% | Freelancer.com | GTA-Style AI Wedding Teaser 1 min (Need in 5 days) | INR 12500–37500 (fixo) · 26 propostas | 04/12 11:42 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/GTA-Style-Wedding-Teaser-min) |
 | 75% | Workana | Consultoria sênior e auditoria de arquitetura Saas — Next.js, Postgresql e Supabase | USD 100 - 250 · 26 propostas | 04/12 11:26 | [Ver projeto](https://www.workana.com/job/consultoria-senior-e-auditoria-de-arquitetura-saas-next-js-postgresql-e-supabase) |
 | 60% | Freelancer.com | Polish AI Home-Improvement Blogs | INR 12500–37500 (fixo) · 28 propostas | 04/12 11:22 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Home-Improvement-Blogs) |
 | 55% | Freelancer.com | TLOxp / Accurint / IDICore User Needed: Weekly Vehicle Owner Lookups | USD 30–250 (fixo) · 30 propostas | 04/12 09:54 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/TLOxp-Accurint-IDICore-User-Needed) |
 | 55% | Freelancer.com | Licensed PI Needed: Vehicle Owner Lookups (TLOxp/Accurint/IDICore) | USD 30–250 (fixo) · 30 propostas | 04/12 09:44 | [Ver projeto](https://www.freelancer.com/projects/research/Licensed-Needed-Vehicle-Owner-Lookups) |
-| 60% | Freelancer.com | Elite Amazon US Product Hunter – Top 1% Only | USD 750–1500 (fixo) · 19 propostas | 04/12 09:41 | [Ver projeto](https://www.freelancer.com/projects/amazon/Elite-Amazon-Product-Hunter-Top) |
+| 60% | Freelancer.com | Elite Amazon US Product Hunter – Top 1% Only | USD 750–1500 (fixo) · 20 propostas | 04/12 09:41 | [Ver projeto](https://www.freelancer.com/projects/amazon/Elite-Amazon-Product-Hunter-Top) |
 | 65% | Freelancer.com | Licensed PI for Vehicle Owner Lookups | USD 10–1000 (fixo) · 9 propostas | 04/12 09:37 | [Ver projeto](https://www.freelancer.com/projects/investigation/Licensed-for-Vehicle-Owner-Lookups) |
 | 60% | Freelancer.com | TradingView Explainers With Expert Editing | USD 30–250 (fixo) · 22 propostas | 04/12 09:04 | [Ver projeto](https://www.freelancer.com/projects/video-editing/TradingView-Explainers-With-Expert) |
 | 70% | Freelancer.com | High-Volume Social Media Manager | USD 10000–20000 (fixo) · 23 propostas | 04/12 08:42 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/High-Volume-Social-Media-Manager) |
