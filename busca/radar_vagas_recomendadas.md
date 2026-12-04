@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 08:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3441 vagas | **Elegíveis (Score >= 60):** 133 vagas
+> **Última Atualização:** 04/12/2026 às 08:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3446 vagas | **Elegíveis (Score >= 60):** 133 vagas
 
 ---
 
@@ -68,10 +68,12 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 70% | Freelancer.com | High-Volume Social Media Manager | USD 10000–20000 (fixo) · 23 propostas | 04/12 08:42 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/High-Volume-Social-Media-Manager) |
+| 60% | Freelancer.com | 5K Aliyun Powered Manufacturer Business Emails | USD 30–250 (fixo) · 18 propostas | 04/12 08:32 | [Ver projeto](https://www.freelancer.com/projects/data-collection/Aliyun-Powered-Manufacturer-Business) |
 | 95% | Freelancer.com | Hiring: Full-Stack Developer: Python, Node, React-AI SaaS Monthly Basis Local prefer/freelancer Only | INR 20000–35000 (fixo) · 27 propostas | 04/12 08:28 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Hiring-Full-Stack-Developer-Python) |
 | 65% | Freelancer.com | Fix 10 Small Bugs in Mobile App & Admin Panel (1-Day Task) | USD 30–250 (fixo) · 0 propostas | 04/12 07:45 | [Ver projeto](https://www.freelancer.com/projects/android/Fix-Small-Bugs-Mobile-App) |
 | 55% | Freelancer.com | React + Spring Boot developer require (Indian residence only) | INR 9500–10000 (fixo) · 30 propostas | 04/12 07:38 | [Ver projeto](https://www.freelancer.com/projects/spring-boot/React-Spring-Boot-developer-require) |
-| 55% | Freelancer.com | Contact Details Validation & Cleanup | INR 12500–37500 (fixo) · 24 propostas | 04/12 07:01 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Contact-Details-Validation-Cleanup) |
+| 55% | Freelancer.com | Contact Details Validation & Cleanup | INR 12500–37500 (fixo) · 26 propostas | 04/12 07:01 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Contact-Details-Validation-Cleanup) |
 | 55% | Freelancer.com | 50% Payment Tracking Setup | INR 12500–37500 (fixo) · 23 propostas | 04/12 06:24 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Payment-Tracking-Setup) |
 | 60% | Freelancer.com | Urban Environmental Improvement Plan | INR 12500–37500 (fixo) · 15 propostas | 04/12 04:47 | [Ver projeto](https://www.freelancer.com/projects/environmental-consulting/Urban-Environmental-Improvement-Plan) |
 | 55% | Freelancer.com | PLC Integration for Machine Coordination | USD 250–750 (fixo) · 30 propostas | 04/12 02:03 | [Ver projeto](https://www.freelancer.com/projects/plc/PLC-Integration-for-Machine-Coordination) |
@@ -96,8 +98,6 @@
 | 90% | Freelancer.com | Windows AI model + Agent Setup + skills | USD 300–1000 (fixo) · 5 propostas | 03/12 13:36 | [Ver projeto](https://www.freelancer.com/projects/ai-model-development/Windows-model-Agent-Setup-skills) |
 | 60% | 99Freelas | Desenvolvimento de Sistema Web para gestão e prontuario diario de idoso | Orçamento não informado · 24 propostas | 03/12 13:36 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-web-para-gestao-e-prontuario-diario-de-idoso-802776) |
 | 60% | Freelancer.com | Polish Marathi AI Content | INR 12500–37500 (fixo) · 26 propostas | 03/12 12:50 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Marathi-Content) |
-| 65% | Freelancer.com | FY25 Trade Ledger Reconciliation - Phase 1 | AUD 350–400 (fixo) · 10 propostas | 03/12 11:58 | [Ver projeto](https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation-Phase) |
-| 55% | Freelancer.com | Worldwide Valuation for Two Vivino Wines | EUR 30–250 (fixo) · 29 propostas | 03/12 10:55 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Worldwide-Valuation-for-Two-Vivino) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
