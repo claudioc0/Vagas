@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 08:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3446 vagas | **Elegíveis (Score >= 60):** 133 vagas
+> **Última Atualização:** 04/12/2026 às 09:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3447 vagas | **Elegíveis (Score >= 60):** 133 vagas
 
 ---
 
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 70% | Freelancer.com | High-Volume Social Media Manager | USD 10000–20000 (fixo) · 23 propostas | 04/12 08:42 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/High-Volume-Social-Media-Manager) |
-| 60% | Freelancer.com | 5K Aliyun Powered Manufacturer Business Emails | USD 30–250 (fixo) · 18 propostas | 04/12 08:32 | [Ver projeto](https://www.freelancer.com/projects/data-collection/Aliyun-Powered-Manufacturer-Business) |
+| 55% | Freelancer.com | 5K Aliyun Powered Manufacturer Business Emails | USD 30–250 (fixo) · 21 propostas | 04/12 08:32 | [Ver projeto](https://www.freelancer.com/projects/data-collection/Aliyun-Powered-Manufacturer-Business) |
 | 95% | Freelancer.com | Hiring: Full-Stack Developer: Python, Node, React-AI SaaS Monthly Basis Local prefer/freelancer Only | INR 20000–35000 (fixo) · 27 propostas | 04/12 08:28 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Hiring-Full-Stack-Developer-Python) |
 | 65% | Freelancer.com | Fix 10 Small Bugs in Mobile App & Admin Panel (1-Day Task) | USD 30–250 (fixo) · 0 propostas | 04/12 07:45 | [Ver projeto](https://www.freelancer.com/projects/android/Fix-Small-Bugs-Mobile-App) |
 | 55% | Freelancer.com | React + Spring Boot developer require (Indian residence only) | INR 9500–10000 (fixo) · 30 propostas | 04/12 07:38 | [Ver projeto](https://www.freelancer.com/projects/spring-boot/React-Spring-Boot-developer-require) |
