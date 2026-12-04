@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 07:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3435 vagas | **Elegíveis (Score >= 60):** 133 vagas
+> **Última Atualização:** 04/12/2026 às 07:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3437 vagas | **Elegíveis (Score >= 60):** 133 vagas
 
 ---
 
@@ -68,7 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | Contact Details Validation & Cleanup | INR 12500–37500 (fixo) · 20 propostas | 04/12 07:01 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Contact-Details-Validation-Cleanup) |
+| 65% | Freelancer.com | Fix 10 Small Bugs in Mobile App & Admin Panel (1-Day Task) | USD 30–250 (fixo) · 0 propostas | 04/12 07:45 | [Ver projeto](https://www.freelancer.com/projects/android/Fix-Small-Bugs-Mobile-App) |
+| 55% | Freelancer.com | React + Spring Boot developer require (Indian residence only) | INR 9500–10000 (fixo) · 26 propostas | 04/12 07:38 | [Ver projeto](https://www.freelancer.com/projects/spring-boot/React-Spring-Boot-developer-require) |
+| 55% | Freelancer.com | Contact Details Validation & Cleanup | INR 12500–37500 (fixo) · 21 propostas | 04/12 07:01 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Contact-Details-Validation-Cleanup) |
 | 55% | Freelancer.com | 50% Payment Tracking Setup | INR 12500–37500 (fixo) · 23 propostas | 04/12 06:24 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Payment-Tracking-Setup) |
 | 60% | Freelancer.com | Urban Environmental Improvement Plan | INR 12500–37500 (fixo) · 14 propostas | 04/12 04:47 | [Ver projeto](https://www.freelancer.com/projects/environmental-consulting/Urban-Environmental-Improvement-Plan) |
 | 55% | Freelancer.com | PLC Integration for Machine Coordination | USD 250–750 (fixo) · 30 propostas | 04/12 02:03 | [Ver projeto](https://www.freelancer.com/projects/plc/PLC-Integration-for-Machine-Coordination) |
@@ -87,7 +89,7 @@
 | 55% | Freelancer.com | Andean Policy Impact Analysis | USD 15–25 (por hora) · 25 propostas | 03/12 15:28 | [Ver projeto](https://www.freelancer.com/projects/political-science/Andean-Policy-Impact-Analysis) |
 | 55% | Freelancer.com | South American Political Events Analysis | USD 750–1500 (fixo) · 30 propostas | 03/12 15:05 | [Ver projeto](https://www.freelancer.com/projects/research/South-American-Political-Events-Analysis) |
 | 55% | Freelancer.com | Copy Web Data into Excel | INR 12500–37500 (fixo) · 30 propostas | 03/12 14:51 | [Ver projeto](https://www.freelancer.com/projects/data-mining/Copy-Web-Data-into-Excel) |
-| 55% | Freelancer.com | Tally Prime Workflow Customization | INR 12500–37500 (fixo) · 26 propostas | 03/12 14:28 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Tally-Prime-Workflow-Customization) |
+| 55% | Freelancer.com | Tally Prime Workflow Customization | INR 12500–37500 (fixo) · 27 propostas | 03/12 14:28 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Tally-Prime-Workflow-Customization) |
 | 75% | Freelancer.com | AI Search for Novel Drugs | INR 12500–37500 (fixo) · 30 propostas | 03/12 14:08 | [Ver projeto](https://www.freelancer.com/projects/deep-learning/Search-for-Novel-Drugs) |
 | 100% | Workana | Desenvolvimento de Plataforma Web Full Stack com Ia para Autopeças | USD 100 - 250 · 22 propostas | 03/12 13:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-full-stack-com-ia-para-autopecas) |
 | 90% | Freelancer.com | Windows AI model + Agent Setup + skills | USD 300–1000 (fixo) · 5 propostas | 03/12 13:36 | [Ver projeto](https://www.freelancer.com/projects/ai-model-development/Windows-model-Agent-Setup-skills) |
@@ -96,8 +98,6 @@
 | 65% | Freelancer.com | FY25 Trade Ledger Reconciliation - Phase 1 | AUD 350–400 (fixo) · 10 propostas | 03/12 11:58 | [Ver projeto](https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation-Phase) |
 | 55% | Freelancer.com | Worldwide Valuation for Two Vivino Wines | EUR 30–250 (fixo) · 29 propostas | 03/12 10:55 | [Ver projeto](https://www.freelancer.com/projects/data-analysis/Worldwide-Valuation-for-Two-Vivino) |
 | 55% | Freelancer.com | Power BI HR Analytics Dashboard | INR 12500–37500 (fixo) · 30 propostas | 03/12 09:36 | [Ver projeto](https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard) |
-| 60% | Freelancer.com | Enhance Optical Software Tools - 03/12/2026 02:16 EST | INR 12500–37500 (fixo) · 27 propostas | 03/12 08:59 | [Ver projeto](https://www.freelancer.com/projects/agile-development/Enhance-Optical-Software-Tools-EST) |
-| 80% | Freelancer.com | Global AI Tool Testers Wanted | USD 30–250 (fixo) · 0 propostas | 03/12 05:45 | [Ver projeto](https://www.freelancer.com/projects/usability-testing/Global-Tool-Testers-Wanted) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
