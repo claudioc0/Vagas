@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 07:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3430 vagas | **Elegíveis (Score >= 60):** 133 vagas
+> **Última Atualização:** 04/12/2026 às 07:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3434 vagas | **Elegíveis (Score >= 60):** 133 vagas
 
 ---
 
@@ -68,9 +68,10 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Freelancer.com | Contact Details Validation & Cleanup | INR 12500–37500 (fixo) · 14 propostas | 04/12 07:01 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Contact-Details-Validation-Cleanup) |
 | 55% | Freelancer.com | 50% Payment Tracking Setup | INR 12500–37500 (fixo) · 23 propostas | 04/12 06:24 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Payment-Tracking-Setup) |
-| 60% | Freelancer.com | Urban Environmental Improvement Plan | INR 12500–37500 (fixo) · 13 propostas | 04/12 04:47 | [Ver projeto](https://www.freelancer.com/projects/environmental-consulting/Urban-Environmental-Improvement-Plan) |
-| 55% | Freelancer.com | PLC Integration for Machine Coordination | USD 250–750 (fixo) · 28 propostas | 04/12 02:03 | [Ver projeto](https://www.freelancer.com/projects/plc/PLC-Integration-for-Machine-Coordination) |
+| 60% | Freelancer.com | Urban Environmental Improvement Plan | INR 12500–37500 (fixo) · 14 propostas | 04/12 04:47 | [Ver projeto](https://www.freelancer.com/projects/environmental-consulting/Urban-Environmental-Improvement-Plan) |
+| 55% | Freelancer.com | PLC Integration for Machine Coordination | USD 250–750 (fixo) · 30 propostas | 04/12 02:03 | [Ver projeto](https://www.freelancer.com/projects/plc/PLC-Integration-for-Machine-Coordination) |
 | 60% | Freelancer.com | AI Historical Documentary Creation | AUD 50000–100000 (fixo) · 28 propostas | 04/12 01:49 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Historical-Documentary-Creation) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 30 propostas | 04/12 00:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-5) |
 | 60% | Freelancer.com | Texas VIN Owner Data Lookup | USD 25–50 (por hora) · 16 propostas | 03/12 21:42 | [Ver projeto](https://www.freelancer.com/projects/api/Texas-VIN-Owner-Data-Lookup) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | Power BI HR Analytics Dashboard | INR 12500–37500 (fixo) · 30 propostas | 03/12 09:36 | [Ver projeto](https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard) |
 | 60% | Freelancer.com | Enhance Optical Software Tools - 03/12/2026 02:16 EST | INR 12500–37500 (fixo) · 27 propostas | 03/12 08:59 | [Ver projeto](https://www.freelancer.com/projects/agile-development/Enhance-Optical-Software-Tools-EST) |
 | 80% | Freelancer.com | Global AI Tool Testers Wanted | USD 30–250 (fixo) · 0 propostas | 03/12 05:45 | [Ver projeto](https://www.freelancer.com/projects/usability-testing/Global-Tool-Testers-Wanted) |
-| 55% | Freelancer.com | Chip-Off SD Card JPEG Recovery | USD 30–250 (fixo) · 22 propostas | 03/12 05:29 | [Ver projeto](https://www.freelancer.com/projects/data-recovery/Chip-Off-Card-JPEG-Recovery) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
