@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 03/12/2026 às 23:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3354 vagas | **Elegíveis (Score >= 60):** 131 vagas
+> **Última Atualização:** 04/12/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3361 vagas | **Elegíveis (Score >= 60):** 133 vagas
 
 ---
 
@@ -33,6 +33,7 @@
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497865080) |
 | **95%** | Oportunidades | ANALISTA DE DADOS JUNIOR | Remoto | `Python, SQL` | [Candidatar-se](https://bancorbras.gupy.io/job/eyJqb2JJZCI6MTI4NDgzOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 | **90%** | StarShip Aceleradora | Desenvolvedor - Analista Sistemas IA Claude Code | Remoto | `Python, IA/LLM` | [Candidatar-se](https://gabyreisrh.abler.com.br/vagas/desenvolvedor-analista-sistemas-ia-claude-code-855417?utm_source=remotar) |
+| **85%** | Quality Digital | Pessoa Desenvolvedora Jr Golang | Remoto | `Go` | [Candidatar-se](https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4Njk0MjcsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **85%** | ABC Fitness | Desenvolvedor Backend Jr | Remoto | `SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4480746305) |
 | **85%** | STRIDER | Software Engineer Python + Java + Node.js (USD-based pay) | Remoto | `Python, Node.js` | [Candidatar-se](https://programathor.com.br/jobs/33950-software-engineer-python-java-node-js-usd-based-pay) |
 | **85%** | Velvet | Desenvolvedor(a) Júnior · Sustentação | Remoto | `SQL, Git` | [Candidatar-se](https://programathor.com.br/jobs/33925-desenvolvedor-a-junior-sustentacao) |
@@ -58,7 +59,6 @@
 | **80%** | Jump | Desenvolvedor Backend | Remoto | `TypeScript, Node.js` | [Candidatar-se](https://jump.inhire.app/vagas/20afeca3-18bb-4069-b597-f01d045dc3c2/desenvolvedora-backend) |
 | **80%** | Orizon | Engenheiro de Dados Júnior | Remoto | `SQL` | [Candidatar-se](https://orizon.inhire.app/vagas/b7a7ae31-b508-46da-8751-25d109879293/engenheiro-de-dados-junior) |
 | **80%** | mazzatech | 3762: Desenvolvedor(a) Full Stack Júnior – PHP | Remoto | `React` | [Candidatar-se](https://mazzatech.inhire.app/vagas/aa9cc8b0-d04f-4626-8b27-c9eccc704d6c/3762-desenvolvedora-full-stack-junior-php) |
-| **80%** | Smart NX | Desenvolvedor Back-end Jr. | Remoto | `Node.js` | [Candidatar-se](https://smartnx.gupy.io/job/eyJqb2JJZCI6MTI4OTcxMjEsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 
 ---
 
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 60% | Freelancer.com | Texas VIN Owner Data Lookup | USD 25–50 (por hora) · 14 propostas | 03/12 21:42 | [Ver projeto](https://www.freelancer.com/projects/api/Texas-VIN-Owner-Data-Lookup) |
-| 95% | Freelancer.com | 24/7 Gold Analysis Livestream Automation -- 2 | INR 12500–37500 (fixo) · 26 propostas | 03/12 21:37 | [Ver projeto](https://www.freelancer.com/projects/pine-script/Gold-Analysis-Livestream-Automation) |
+| 95% | Freelancer.com | 24/7 Gold Analysis Livestream Automation -- 2 | INR 12500–37500 (fixo) · 27 propostas | 03/12 21:37 | [Ver projeto](https://www.freelancer.com/projects/pine-script/Gold-Analysis-Livestream-Automation) |
 | 55% | 99Freelas | Publicação de app na Google Play | Orçamento não informado · 29 propostas | 03/12 20:12 | [Ver projeto](https://www.99freelas.com.br/project/publicacao-de-app-na-google-play-802909) |
 | 70% | Freelancer.com | Looking for a Contributor for AI Training Work | USD 25–50 (por hora) · 25 propostas | 03/12 19:17 | [Ver projeto](https://www.freelancer.com/projects/ai-consulting/Looking-for-Contributor-for-Training) |
 | 65% | Workana | Desenvolvimento de Firmware Esp32-S3 e Azure Openai Realtime para Robo Tutor | USD 100 - 250 · 15 propostas | 03/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-firmware-esp32-s3-e-azure-openai-realtime-para-robo-tutor) |
