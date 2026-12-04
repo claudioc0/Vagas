@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 10:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3458 vagas | **Elegíveis (Score >= 60):** 133 vagas
+> **Última Atualização:** 04/12/2026 às 10:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3459 vagas | **Elegíveis (Score >= 60):** 133 vagas
 
 ---
 
@@ -68,9 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Freelancer.com | TLOxp / Accurint / IDICore User Needed: Weekly Vehicle Owner Lookups | USD 30–250 (fixo) · 27 propostas | 04/12 09:54 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/TLOxp-Accurint-IDICore-User-Needed) |
-| 55% | Freelancer.com | Licensed PI Needed: Vehicle Owner Lookups (TLOxp/Accurint/IDICore) | USD 30–250 (fixo) · 24 propostas | 04/12 09:44 | [Ver projeto](https://www.freelancer.com/projects/research/Licensed-Needed-Vehicle-Owner-Lookups) |
-| 65% | Freelancer.com | Elite Amazon US Product Hunter – Top 1% Only | USD 750–1500 (fixo) · 9 propostas | 04/12 09:41 | [Ver projeto](https://www.freelancer.com/projects/amazon/Elite-Amazon-Product-Hunter-Top) |
+| 55% | Freelancer.com | TLOxp / Accurint / IDICore User Needed: Weekly Vehicle Owner Lookups | USD 30–250 (fixo) · 28 propostas | 04/12 09:54 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/TLOxp-Accurint-IDICore-User-Needed) |
+| 55% | Freelancer.com | Licensed PI Needed: Vehicle Owner Lookups (TLOxp/Accurint/IDICore) | USD 30–250 (fixo) · 25 propostas | 04/12 09:44 | [Ver projeto](https://www.freelancer.com/projects/research/Licensed-Needed-Vehicle-Owner-Lookups) |
+| 65% | Freelancer.com | Elite Amazon US Product Hunter – Top 1% Only | USD 750–1500 (fixo) · 10 propostas | 04/12 09:41 | [Ver projeto](https://www.freelancer.com/projects/amazon/Elite-Amazon-Product-Hunter-Top) |
 | 65% | Freelancer.com | Licensed PI for Vehicle Owner Lookups | USD 10–1000 (fixo) · 8 propostas | 04/12 09:37 | [Ver projeto](https://www.freelancer.com/projects/investigation/Licensed-for-Vehicle-Owner-Lookups) |
 | 65% | Freelancer.com | TradingView Explainers With Expert Editing | USD 30–250 (fixo) · 17 propostas | 04/12 09:04 | [Ver projeto](https://www.freelancer.com/projects/video-editing/TradingView-Explainers-With-Expert) |
 | 70% | Freelancer.com | High-Volume Social Media Manager | USD 10000–20000 (fixo) · 23 propostas | 04/12 08:42 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/High-Volume-Social-Media-Manager) |
