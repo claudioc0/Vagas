@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 17:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3585 vagas | **Elegíveis (Score >= 60):** 135 vagas
+> **Última Atualização:** 04/12/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3595 vagas | **Elegíveis (Score >= 60):** 136 vagas
 
 ---
 
@@ -32,6 +32,7 @@
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497854829) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497865080) |
 | **95%** | Oportunidades | ANALISTA DE DADOS JUNIOR | Remoto | `Python, SQL` | [Candidatar-se](https://bancorbras.gupy.io/job/eyJqb2JJZCI6MTI4NDgzOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
+| **90%** | TOTVS Curitiba | Desenvolvedor Junior | Presencial | `SQL, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4496136245) |
 | **90%** | StarShip Aceleradora | Desenvolvedor - Analista Sistemas IA Claude Code | Remoto | `Python, IA/LLM` | [Candidatar-se](https://gabyreisrh.abler.com.br/vagas/desenvolvedor-analista-sistemas-ia-claude-code-855417?utm_source=remotar) |
 | **85%** | Quality Digital | Pessoa Desenvolvedora Jr Golang | Remoto | `Go` | [Candidatar-se](https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4Njk0MjcsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **85%** | ABC Fitness | Desenvolvedor Backend Jr | Remoto | `SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4480746305) |
@@ -58,7 +59,6 @@
 | **80%** | Unimed Guarulhos | ANALISTA DE SISTEMAS JR - SGU | Remoto | `SQL` | [Candidatar-se](https://www.linkedin.com/jobs/view/4495405912) |
 | **80%** | Jump | Desenvolvedor Backend | Remoto | `TypeScript, Node.js` | [Candidatar-se](https://jump.inhire.app/vagas/20afeca3-18bb-4069-b597-f01d045dc3c2/desenvolvedora-backend) |
 | **80%** | Orizon | Engenheiro de Dados Júnior | Remoto | `SQL` | [Candidatar-se](https://orizon.inhire.app/vagas/b7a7ae31-b508-46da-8751-25d109879293/engenheiro-de-dados-junior) |
-| **80%** | mazzatech | 3762: Desenvolvedor(a) Full Stack Júnior – PHP | Remoto | `React` | [Candidatar-se](https://mazzatech.inhire.app/vagas/aa9cc8b0-d04f-4626-8b27-c9eccc704d6c/3762-desenvolvedora-full-stack-junior-php) |
 
 ---
 
@@ -68,7 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | 99Freelas | Desenvolver um editor de imagens com inteligência artificial | Orçamento não informado · 8 propostas | 04/12 17:24 | [Ver projeto](https://www.99freelas.com.br/project/desenvolver-um-editor-de-imagens-com-inteligencia-artificial-803084) |
+| 70% | Workana | Desenvolvimento de aplicativo movel para acompanhamento de clientes | USD 250 - 500 · 30 propostas | 04/12 17:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-para-acompanhamento-de-clientes) |
+| 65% | 99Freelas | Desenvolver um editor de imagens com inteligência artificial | Orçamento não informado · 15 propostas | 04/12 17:24 | [Ver projeto](https://www.99freelas.com.br/project/desenvolver-um-editor-de-imagens-com-inteligencia-artificial-803084) |
 | 80% | Freelancer.com | Real-time web scraping and monitoring - python dashboard integrated | EUR 12–18 (por hora) · 24 propostas | 04/12 15:27 | [Ver projeto](https://www.freelancer.com/projects/api-developmet/Real-time-web-scraping-monitoring) |
 | 65% | Freelancer.com | Smartphone AI Retinopathy Screening System | INR 12500–37500 (fixo) · 20 propostas | 04/12 13:25 | [Ver projeto](https://www.freelancer.com/projects/machine-learning/Smartphone-Retinopathy-Screening-System) |
 | 75% | Workana | Consultoria sênior e auditoria de arquitetura Saas — Next.js, Postgresql e Supabase | USD 100 - 250 · 26 propostas | 04/12 11:26 | [Ver projeto](https://www.workana.com/job/consultoria-senior-e-auditoria-de-arquitetura-saas-next-js-postgresql-e-supabase) |
@@ -97,7 +98,6 @@
 | 55% | Freelancer.com | Andean Policy Impact Analysis | USD 15–25 (por hora) · 26 propostas | 03/12 15:28 | [Ver projeto](https://www.freelancer.com/projects/political-science/Andean-Policy-Impact-Analysis) |
 | 55% | Freelancer.com | South American Political Events Analysis | USD 750–1500 (fixo) · 30 propostas | 03/12 15:05 | [Ver projeto](https://www.freelancer.com/projects/research/South-American-Political-Events-Analysis) |
 | 55% | Freelancer.com | Copy Web Data into Excel | INR 12500–37500 (fixo) · 30 propostas | 03/12 14:51 | [Ver projeto](https://www.freelancer.com/projects/data-mining/Copy-Web-Data-into-Excel) |
-| 55% | Freelancer.com | Tally Prime Workflow Customization | INR 12500–37500 (fixo) · 27 propostas | 03/12 14:28 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Tally-Prime-Workflow-Customization) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
