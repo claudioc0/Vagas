@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 02:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3400 vagas | **Elegíveis (Score >= 60):** 133 vagas
+> **Última Atualização:** 04/12/2026 às 03:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3404 vagas | **Elegíveis (Score >= 60):** 133 vagas
 
 ---
 
@@ -70,9 +70,9 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 60% | Freelancer.com | PLC Integration for Machine Coordination | USD 250–750 (fixo) · 17 propostas | 04/12 02:03 | [Ver projeto](https://www.freelancer.com/projects/plc/PLC-Integration-for-Machine-Coordination) |
 | 60% | Freelancer.com | AI Historical Documentary Creation | AUD 50000–100000 (fixo) · 25 propostas | 04/12 01:49 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Historical-Documentary-Creation) |
-| 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 24 propostas | 04/12 00:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-5) |
+| 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 25 propostas | 04/12 00:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-5) |
 | 60% | Freelancer.com | Texas VIN Owner Data Lookup | USD 25–50 (por hora) · 16 propostas | 03/12 21:42 | [Ver projeto](https://www.freelancer.com/projects/api/Texas-VIN-Owner-Data-Lookup) |
-| 95% | Freelancer.com | 24/7 Gold Analysis Livestream Automation -- 2 | INR 12500–37500 (fixo) · 28 propostas | 03/12 21:37 | [Ver projeto](https://www.freelancer.com/projects/pine-script/Gold-Analysis-Livestream-Automation) |
+| 95% | Freelancer.com | 24/7 Gold Analysis Livestream Automation -- 2 | INR 12500–37500 (fixo) · 30 propostas | 03/12 21:37 | [Ver projeto](https://www.freelancer.com/projects/pine-script/Gold-Analysis-Livestream-Automation) |
 | 55% | 99Freelas | Publicação de app na Google Play | Orçamento não informado · 29 propostas | 03/12 20:12 | [Ver projeto](https://www.99freelas.com.br/project/publicacao-de-app-na-google-play-802909) |
 | 70% | Freelancer.com | Looking for a Contributor for AI Training Work | USD 25–50 (por hora) · 25 propostas | 03/12 19:17 | [Ver projeto](https://www.freelancer.com/projects/ai-consulting/Looking-for-Contributor-for-Training) |
 | 65% | Workana | Desenvolvimento de Firmware Esp32-S3 e Azure Openai Realtime para Robo Tutor | USD 100 - 250 · 15 propostas | 03/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-firmware-esp32-s3-e-azure-openai-realtime-para-robo-tutor) |
