@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 12:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3494 vagas | **Elegíveis (Score >= 60):** 133 vagas
+> **Última Atualização:** 04/12/2026 às 13:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3496 vagas | **Elegíveis (Score >= 60):** 133 vagas
 
 ---
 
@@ -68,14 +68,14 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Freelancer.com | GTA-Style AI Wedding Teaser 1 min (Need in 5 days) | INR 12500–37500 (fixo) · 20 propostas | 04/12 11:42 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/GTA-Style-Wedding-Teaser-min) |
+| 60% | Freelancer.com | GTA-Style AI Wedding Teaser 1 min (Need in 5 days) | INR 12500–37500 (fixo) · 21 propostas | 04/12 11:42 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/GTA-Style-Wedding-Teaser-min) |
 | 75% | Workana | Consultoria sênior e auditoria de arquitetura Saas — Next.js, Postgresql e Supabase | USD 100 - 250 · 26 propostas | 04/12 11:26 | [Ver projeto](https://www.workana.com/job/consultoria-senior-e-auditoria-de-arquitetura-saas-next-js-postgresql-e-supabase) |
 | 60% | Freelancer.com | Polish AI Home-Improvement Blogs | INR 12500–37500 (fixo) · 28 propostas | 04/12 11:22 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Home-Improvement-Blogs) |
 | 55% | Freelancer.com | TLOxp / Accurint / IDICore User Needed: Weekly Vehicle Owner Lookups | USD 30–250 (fixo) · 30 propostas | 04/12 09:54 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/TLOxp-Accurint-IDICore-User-Needed) |
 | 55% | Freelancer.com | Licensed PI Needed: Vehicle Owner Lookups (TLOxp/Accurint/IDICore) | USD 30–250 (fixo) · 30 propostas | 04/12 09:44 | [Ver projeto](https://www.freelancer.com/projects/research/Licensed-Needed-Vehicle-Owner-Lookups) |
-| 60% | Freelancer.com | Elite Amazon US Product Hunter – Top 1% Only | USD 750–1500 (fixo) · 16 propostas | 04/12 09:41 | [Ver projeto](https://www.freelancer.com/projects/amazon/Elite-Amazon-Product-Hunter-Top) |
+| 60% | Freelancer.com | Elite Amazon US Product Hunter – Top 1% Only | USD 750–1500 (fixo) · 19 propostas | 04/12 09:41 | [Ver projeto](https://www.freelancer.com/projects/amazon/Elite-Amazon-Product-Hunter-Top) |
 | 65% | Freelancer.com | Licensed PI for Vehicle Owner Lookups | USD 10–1000 (fixo) · 9 propostas | 04/12 09:37 | [Ver projeto](https://www.freelancer.com/projects/investigation/Licensed-for-Vehicle-Owner-Lookups) |
-| 65% | Freelancer.com | TradingView Explainers With Expert Editing | USD 30–250 (fixo) · 20 propostas | 04/12 09:04 | [Ver projeto](https://www.freelancer.com/projects/video-editing/TradingView-Explainers-With-Expert) |
+| 60% | Freelancer.com | TradingView Explainers With Expert Editing | USD 30–250 (fixo) · 21 propostas | 04/12 09:04 | [Ver projeto](https://www.freelancer.com/projects/video-editing/TradingView-Explainers-With-Expert) |
 | 70% | Freelancer.com | High-Volume Social Media Manager | USD 10000–20000 (fixo) · 23 propostas | 04/12 08:42 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/High-Volume-Social-Media-Manager) |
 | 55% | Freelancer.com | 5K Aliyun Powered Manufacturer Business Emails | USD 30–250 (fixo) · 21 propostas | 04/12 08:32 | [Ver projeto](https://www.freelancer.com/projects/data-collection/Aliyun-Powered-Manufacturer-Business) |
 | 95% | Freelancer.com | Hiring: Full-Stack Developer: Python, Node, React-AI SaaS Monthly Basis Local prefer/freelancer Only | INR 20000–35000 (fixo) · 27 propostas | 04/12 08:28 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Hiring-Full-Stack-Developer-Python) |
@@ -87,7 +87,7 @@
 | 55% | Freelancer.com | PLC Integration for Machine Coordination | USD 250–750 (fixo) · 30 propostas | 04/12 02:03 | [Ver projeto](https://www.freelancer.com/projects/plc/PLC-Integration-for-Machine-Coordination) |
 | 60% | Freelancer.com | AI Historical Documentary Creation | AUD 50000–100000 (fixo) · 28 propostas | 04/12 01:49 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Historical-Documentary-Creation) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 30 propostas | 04/12 00:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-5) |
-| 60% | Freelancer.com | Texas VIN Owner Data Lookup | USD 25–50 (por hora) · 17 propostas | 03/12 21:42 | [Ver projeto](https://www.freelancer.com/projects/api/Texas-VIN-Owner-Data-Lookup) |
+| 60% | Freelancer.com | Texas VIN Owner Data Lookup | USD 25–50 (por hora) · 18 propostas | 03/12 21:42 | [Ver projeto](https://www.freelancer.com/projects/api/Texas-VIN-Owner-Data-Lookup) |
 | 95% | Freelancer.com | 24/7 Gold Analysis Livestream Automation -- 2 | INR 12500–37500 (fixo) · 30 propostas | 03/12 21:37 | [Ver projeto](https://www.freelancer.com/projects/pine-script/Gold-Analysis-Livestream-Automation) |
 | 55% | 99Freelas | Publicação de app na Google Play | Orçamento não informado · 29 propostas | 03/12 20:12 | [Ver projeto](https://www.99freelas.com.br/project/publicacao-de-app-na-google-play-802909) |
 | 70% | Freelancer.com | Looking for a Contributor for AI Training Work | USD 25–50 (por hora) · 25 propostas | 03/12 19:17 | [Ver projeto](https://www.freelancer.com/projects/ai-consulting/Looking-for-Contributor-for-Training) |
