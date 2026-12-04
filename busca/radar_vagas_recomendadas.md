@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3595 vagas | **Elegíveis (Score >= 60):** 136 vagas
+> **Última Atualização:** 04/12/2026 às 18:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3600 vagas | **Elegíveis (Score >= 60):** 136 vagas
 
 ---
 
@@ -68,8 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | 99Freelas | Subir aplicativo desenvolvido em IA no Hostinger usando Ubuntu | Orçamento não informado · 30 propostas | 04/12 17:40 | [Ver projeto](https://www.99freelas.com.br/project/subir-aplicativo-desenvolvido-em-ia-no-hostinger-usando-ubuntu-803102) |
 | 70% | Workana | Desenvolvimento de aplicativo movel para acompanhamento de clientes | USD 250 - 500 · 30 propostas | 04/12 17:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-para-acompanhamento-de-clientes) |
-| 65% | 99Freelas | Desenvolver um editor de imagens com inteligência artificial | Orçamento não informado · 15 propostas | 04/12 17:24 | [Ver projeto](https://www.99freelas.com.br/project/desenvolver-um-editor-de-imagens-com-inteligencia-artificial-803084) |
+| 65% | 99Freelas | Desenvolver um editor de imagens com inteligência artificial | Orçamento não informado · 18 propostas | 04/12 17:24 | [Ver projeto](https://www.99freelas.com.br/project/desenvolver-um-editor-de-imagens-com-inteligencia-artificial-803084) |
 | 80% | Freelancer.com | Real-time web scraping and monitoring - python dashboard integrated | EUR 12–18 (por hora) · 24 propostas | 04/12 15:27 | [Ver projeto](https://www.freelancer.com/projects/api-developmet/Real-time-web-scraping-monitoring) |
 | 65% | Freelancer.com | Smartphone AI Retinopathy Screening System | INR 12500–37500 (fixo) · 20 propostas | 04/12 13:25 | [Ver projeto](https://www.freelancer.com/projects/machine-learning/Smartphone-Retinopathy-Screening-System) |
 | 75% | Workana | Consultoria sênior e auditoria de arquitetura Saas — Next.js, Postgresql e Supabase | USD 100 - 250 · 26 propostas | 04/12 11:26 | [Ver projeto](https://www.workana.com/job/consultoria-senior-e-auditoria-de-arquitetura-saas-next-js-postgresql-e-supabase) |
@@ -97,7 +98,6 @@
 | 65% | Freelancer.com | Zoho CRM & Excel Specialist Needed | GBP 10–15 (por hora) · 28 propostas | 03/12 15:59 | [Ver projeto](https://www.freelancer.com/projects/zoho-crm/Zoho-CRM-Excel-Specialist-Needed) |
 | 55% | Freelancer.com | Andean Policy Impact Analysis | USD 15–25 (por hora) · 26 propostas | 03/12 15:28 | [Ver projeto](https://www.freelancer.com/projects/political-science/Andean-Policy-Impact-Analysis) |
 | 55% | Freelancer.com | South American Political Events Analysis | USD 750–1500 (fixo) · 30 propostas | 03/12 15:05 | [Ver projeto](https://www.freelancer.com/projects/research/South-American-Political-Events-Analysis) |
-| 55% | Freelancer.com | Copy Web Data into Excel | INR 12500–37500 (fixo) · 30 propostas | 03/12 14:51 | [Ver projeto](https://www.freelancer.com/projects/data-mining/Copy-Web-Data-into-Excel) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
