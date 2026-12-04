@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 01:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3389 vagas | **Elegíveis (Score >= 60):** 133 vagas
+> **Última Atualização:** 04/12/2026 às 02:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3391 vagas | **Elegíveis (Score >= 60):** 133 vagas
 
 ---
 
@@ -68,7 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 90% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 18 propostas | 04/12 00:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-5) |
+| 65% | Freelancer.com | AI Historical Documentary Creation | AUD 50000–100000 (fixo) · 15 propostas | 04/12 01:49 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Historical-Documentary-Creation) |
+| 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 21 propostas | 04/12 00:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-5) |
 | 60% | Freelancer.com | Texas VIN Owner Data Lookup | USD 25–50 (por hora) · 16 propostas | 03/12 21:42 | [Ver projeto](https://www.freelancer.com/projects/api/Texas-VIN-Owner-Data-Lookup) |
 | 95% | Freelancer.com | 24/7 Gold Analysis Livestream Automation -- 2 | INR 12500–37500 (fixo) · 27 propostas | 03/12 21:37 | [Ver projeto](https://www.freelancer.com/projects/pine-script/Gold-Analysis-Livestream-Automation) |
 | 55% | 99Freelas | Publicação de app na Google Play | Orçamento não informado · 29 propostas | 03/12 20:12 | [Ver projeto](https://www.99freelas.com.br/project/publicacao-de-app-na-google-play-802909) |
@@ -97,7 +98,6 @@
 | 70% | Freelancer.com | Jarvis-Style Mac Home Assistant | INR 12500–37500 (fixo) · 21 propostas | 03/12 03:11 | [Ver projeto](https://www.freelancer.com/projects/nodejs/Jarvis-Style-Mac-Home-Assistant) |
 | 65% | Freelancer.com | Web scrolling and data mining on Google sheet and auomation mail service | USD 30–250 (fixo) · 0 propostas | 03/12 02:30 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Web-scrolling-data-mining-Google) |
 | 55% | Freelancer.com | FY25 Trade Ledger Reconciliation | AUD 250–750 (fixo) · 28 propostas | 03/12 02:20 | [Ver projeto](https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation) |
-| 85% | Workana | Desenvolvimento de sistema de atendimento automatico com inteligencia artificial | USD 100 - 250 · 29 propostas | 03/12 02:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-automatico-com-inteligencia-artificial) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
