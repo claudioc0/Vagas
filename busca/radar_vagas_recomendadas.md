@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 22:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3681 vagas | **Elegíveis (Score >= 60):** 137 vagas
+> **Última Atualização:** 04/12/2026 às 23:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3683 vagas | **Elegíveis (Score >= 60):** 137 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | Workana | Desenvolvimento de Bot de Automacao de Likes para Jogo Mobile no Android | USD 500 - 1.000 · 4 propostas | 04/12 22:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-automacao-de-likes-para-jogo-mobile-no-android) |
 | 100% | Freelancer.com | AI Agent Amazon Listing Automation | USD 30–250 (fixo) · 19 propostas | 04/12 18:29 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Agent-Amazon-Listing-Automation) |
 | 60% | 99Freelas | Subir aplicativo desenvolvido em IA no Hostinger usando Ubuntu | Orçamento não informado · 30 propostas | 04/12 17:40 | [Ver projeto](https://www.99freelas.com.br/project/subir-aplicativo-desenvolvido-em-ia-no-hostinger-usando-ubuntu-803102) |
 | 70% | Workana | Desenvolvimento de aplicativo movel para acompanhamento de clientes | USD 250 - 500 · 30 propostas | 04/12 17:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-para-acompanhamento-de-clientes) |
@@ -97,7 +98,6 @@
 | 70% | 99Freelas | Agente de IA trader para mini índice WIN | Orçamento não informado · 28 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-para-mini-indice-win-802855) |
 | 55% | Freelancer.com | Robotics Field Commissioning Technician | USD 15–25 (por hora) · 29 propostas | 03/12 16:30 | [Ver projeto](https://www.freelancer.com/projects/robotics/Factory-Robot-Commissioning) |
 | 65% | Freelancer.com | Zoho CRM & Excel Specialist Needed | GBP 10–15 (por hora) · 28 propostas | 03/12 15:59 | [Ver projeto](https://www.freelancer.com/projects/zoho-crm/Zoho-CRM-Excel-Specialist-Needed) |
-| 55% | Freelancer.com | Andean Policy Impact Analysis | USD 15–25 (por hora) · 26 propostas | 03/12 15:28 | [Ver projeto](https://www.freelancer.com/projects/political-science/Andean-Policy-Impact-Analysis) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
