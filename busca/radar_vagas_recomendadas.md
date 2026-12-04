@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 23:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3687 vagas | **Elegíveis (Score >= 60):** 138 vagas
+> **Última Atualização:** 04/12/2026 às 23:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3692 vagas | **Elegíveis (Score >= 60):** 138 vagas
 
 ---
 
@@ -68,12 +68,12 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 80% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 250 - 500 · 8 propostas | 04/12 23:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-15) |
+| 75% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 250 - 500 · 14 propostas | 04/12 23:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-15) |
 | 65% | Workana | Desenvolvimento de Bot de Automacao de Likes para Jogo Mobile no Android | USD 500 - 1.000 · 9 propostas | 04/12 22:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-automacao-de-likes-para-jogo-mobile-no-android) |
 | 100% | Freelancer.com | AI Agent Amazon Listing Automation | USD 30–250 (fixo) · 19 propostas | 04/12 18:29 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Agent-Amazon-Listing-Automation) |
 | 60% | 99Freelas | Subir aplicativo desenvolvido em IA no Hostinger usando Ubuntu | Orçamento não informado · 30 propostas | 04/12 17:40 | [Ver projeto](https://www.99freelas.com.br/project/subir-aplicativo-desenvolvido-em-ia-no-hostinger-usando-ubuntu-803102) |
 | 70% | Workana | Desenvolvimento de aplicativo movel para acompanhamento de clientes | USD 250 - 500 · 30 propostas | 04/12 17:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-para-acompanhamento-de-clientes) |
-| 60% | 99Freelas | Desenvolver um editor de imagens com inteligência artificial | Orçamento não informado · 28 propostas | 04/12 17:24 | [Ver projeto](https://www.99freelas.com.br/project/desenvolver-um-editor-de-imagens-com-inteligencia-artificial-803084) |
+| 60% | 99Freelas | Desenvolver um editor de imagens com inteligência artificial | Orçamento não informado · 29 propostas | 04/12 17:24 | [Ver projeto](https://www.99freelas.com.br/project/desenvolver-um-editor-de-imagens-com-inteligencia-artificial-803084) |
 | 80% | Freelancer.com | Real-time web scraping and monitoring - python dashboard integrated | EUR 12–18 (por hora) · 24 propostas | 04/12 15:27 | [Ver projeto](https://www.freelancer.com/projects/api-developmet/Real-time-web-scraping-monitoring) |
 | 65% | Freelancer.com | Smartphone AI Retinopathy Screening System | INR 12500–37500 (fixo) · 20 propostas | 04/12 13:25 | [Ver projeto](https://www.freelancer.com/projects/machine-learning/Smartphone-Retinopathy-Screening-System) |
 | 75% | Workana | Consultoria sênior e auditoria de arquitetura Saas — Next.js, Postgresql e Supabase | USD 100 - 250 · 26 propostas | 04/12 11:26 | [Ver projeto](https://www.workana.com/job/consultoria-senior-e-auditoria-de-arquitetura-saas-next-js-postgresql-e-supabase) |
