@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 14:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3515 vagas | **Elegíveis (Score >= 60):** 135 vagas
+> **Última Atualização:** 04/12/2026 às 14:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3523 vagas | **Elegíveis (Score >= 60):** 135 vagas
 
 ---
 
@@ -68,7 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Workana | Tela de propaganda estilo elemidia | USD 100 - 250 · 24 propostas | 04/12 13:30 | [Ver projeto](https://www.workana.com/job/tela-de-propaganda-estilo-elemidia) |
+| 55% | Freelancer.com | Consultant needed: computational optics / machine vision expert for a technical meeting prep | USD 30–100 (por hora) · 25 propostas | 04/12 14:39 | [Ver projeto](https://www.freelancer.com/projects/optical-engineering/Consultant-needed-computational-optics) |
+| 70% | Freelancer.com | Covered Call Income Strategy Analysis | INR 2500 (por hora) · 3 propostas | 04/12 14:30 | [Ver projeto](https://www.freelancer.com/projects/financial-analysis/Covered-Call-Income-Strategy-Analysis) |
+| 60% | Workana | Tela de propaganda estilo elemidia | USD 100 - 250 · 25 propostas | 04/12 13:30 | [Ver projeto](https://www.workana.com/job/tela-de-propaganda-estilo-elemidia) |
 | 65% | Freelancer.com | Smartphone AI Retinopathy Screening System | INR 12500–37500 (fixo) · 20 propostas | 04/12 13:25 | [Ver projeto](https://www.freelancer.com/projects/machine-learning/Smartphone-Retinopathy-Screening-System) |
 | 60% | Freelancer.com | GTA-Style AI Wedding Teaser 1 min (Need in 5 days) | INR 12500–37500 (fixo) · 28 propostas | 04/12 11:42 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/GTA-Style-Wedding-Teaser-min) |
 | 75% | Workana | Consultoria sênior e auditoria de arquitetura Saas — Next.js, Postgresql e Supabase | USD 100 - 250 · 26 propostas | 04/12 11:26 | [Ver projeto](https://www.workana.com/job/consultoria-senior-e-auditoria-de-arquitetura-saas-next-js-postgresql-e-supabase) |
@@ -96,8 +98,6 @@
 | 65% | Workana | Desenvolvimento de Firmware Esp32-S3 e Azure Openai Realtime para Robo Tutor | USD 100 - 250 · 15 propostas | 03/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-firmware-esp32-s3-e-azure-openai-realtime-para-robo-tutor) |
 | 65% | Workana | Asistente virtual/atención por Whatsapp e instagram/disponible ya | USD 100 - 250 · 4 propostas | 03/12 17:24 | [Ver projeto](https://www.workana.com/job/asistente-virtual-atencion-por-whatsapp-e-instagram-disponible-ya) |
 | 75% | 99Freelas | Agente de IA Trader mini índice win | Orçamento não informado · 17 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-mini-indice-win-802855) |
-| 70% | 99Freelas | Agente de IA trader para mini índice WIN | Orçamento não informado · 28 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-para-mini-indice-win-802855) |
-| 55% | Freelancer.com | Robotics Field Commissioning Technician | USD 15–25 (por hora) · 29 propostas | 03/12 16:30 | [Ver projeto](https://www.freelancer.com/projects/robotics/Factory-Robot-Commissioning) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
