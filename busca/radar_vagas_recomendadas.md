@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 13:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3500 vagas | **Elegíveis (Score >= 60):** 133 vagas
+> **Última Atualização:** 04/12/2026 às 13:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3504 vagas | **Elegíveis (Score >= 60):** 133 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | Freelancer.com | Smartphone AI Retinopathy Screening System | INR 12500–37500 (fixo) · 20 propostas | 04/12 13:25 | [Ver projeto](https://www.freelancer.com/projects/machine-learning/Smartphone-Retinopathy-Screening-System) |
 | 60% | Freelancer.com | GTA-Style AI Wedding Teaser 1 min (Need in 5 days) | INR 12500–37500 (fixo) · 23 propostas | 04/12 11:42 | [Ver projeto](https://www.freelancer.com/projects/ai-video-editing/GTA-Style-Wedding-Teaser-min) |
 | 75% | Workana | Consultoria sênior e auditoria de arquitetura Saas — Next.js, Postgresql e Supabase | USD 100 - 250 · 26 propostas | 04/12 11:26 | [Ver projeto](https://www.workana.com/job/consultoria-senior-e-auditoria-de-arquitetura-saas-next-js-postgresql-e-supabase) |
 | 60% | Freelancer.com | Polish AI Home-Improvement Blogs | INR 12500–37500 (fixo) · 28 propostas | 04/12 11:22 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Home-Improvement-Blogs) |
@@ -83,7 +84,7 @@
 | 55% | Freelancer.com | React + Spring Boot developer require (Indian residence only) | INR 9500–10000 (fixo) · 30 propostas | 04/12 07:38 | [Ver projeto](https://www.freelancer.com/projects/spring-boot/React-Spring-Boot-developer-require) |
 | 55% | Freelancer.com | Contact Details Validation & Cleanup | INR 12500–37500 (fixo) · 30 propostas | 04/12 07:01 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Contact-Details-Validation-Cleanup) |
 | 55% | Freelancer.com | 50% Payment Tracking Setup | INR 12500–37500 (fixo) · 23 propostas | 04/12 06:24 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Payment-Tracking-Setup) |
-| 60% | Freelancer.com | Urban Environmental Improvement Plan | INR 12500–37500 (fixo) · 17 propostas | 04/12 04:47 | [Ver projeto](https://www.freelancer.com/projects/environmental-consulting/Urban-Environmental-Improvement-Plan) |
+| 60% | Freelancer.com | Urban Environmental Improvement Plan | INR 12500–37500 (fixo) · 18 propostas | 04/12 04:47 | [Ver projeto](https://www.freelancer.com/projects/environmental-consulting/Urban-Environmental-Improvement-Plan) |
 | 55% | Freelancer.com | PLC Integration for Machine Coordination | USD 250–750 (fixo) · 30 propostas | 04/12 02:03 | [Ver projeto](https://www.freelancer.com/projects/plc/PLC-Integration-for-Machine-Coordination) |
 | 60% | Freelancer.com | AI Historical Documentary Creation | AUD 50000–100000 (fixo) · 28 propostas | 04/12 01:49 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Historical-Documentary-Creation) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 30 propostas | 04/12 00:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-5) |
@@ -97,7 +98,6 @@
 | 70% | 99Freelas | Agente de IA trader para mini índice WIN | Orçamento não informado · 28 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-para-mini-indice-win-802855) |
 | 55% | Freelancer.com | Robotics Field Commissioning Technician | USD 15–25 (por hora) · 29 propostas | 03/12 16:30 | [Ver projeto](https://www.freelancer.com/projects/robotics/Factory-Robot-Commissioning) |
 | 65% | Freelancer.com | Zoho CRM & Excel Specialist Needed | GBP 10–15 (por hora) · 28 propostas | 03/12 15:59 | [Ver projeto](https://www.freelancer.com/projects/zoho-crm/Zoho-CRM-Excel-Specialist-Needed) |
-| 55% | Freelancer.com | Andean Policy Impact Analysis | USD 15–25 (por hora) · 26 propostas | 03/12 15:28 | [Ver projeto](https://www.freelancer.com/projects/political-science/Andean-Policy-Impact-Analysis) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
