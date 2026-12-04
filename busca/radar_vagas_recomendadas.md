@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 14:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3511 vagas | **Elegíveis (Score >= 60):** 135 vagas
+> **Última Atualização:** 04/12/2026 às 14:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3512 vagas | **Elegíveis (Score >= 60):** 135 vagas
 
 ---
 
@@ -75,7 +75,7 @@
 | 60% | Freelancer.com | Polish AI Home-Improvement Blogs | INR 12500–37500 (fixo) · 28 propostas | 04/12 11:22 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Home-Improvement-Blogs) |
 | 55% | Freelancer.com | TLOxp / Accurint / IDICore User Needed: Weekly Vehicle Owner Lookups | USD 30–250 (fixo) · 30 propostas | 04/12 09:54 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/TLOxp-Accurint-IDICore-User-Needed) |
 | 55% | Freelancer.com | Licensed PI Needed: Vehicle Owner Lookups (TLOxp/Accurint/IDICore) | USD 30–250 (fixo) · 30 propostas | 04/12 09:44 | [Ver projeto](https://www.freelancer.com/projects/research/Licensed-Needed-Vehicle-Owner-Lookups) |
-| 60% | Freelancer.com | Elite Amazon US Product Hunter – Top 1% Only | USD 750–1500 (fixo) · 20 propostas | 04/12 09:41 | [Ver projeto](https://www.freelancer.com/projects/amazon/Elite-Amazon-Product-Hunter-Top) |
+| 55% | Freelancer.com | Elite Amazon US Product Hunter – Top 1% Only | USD 750–1500 (fixo) · 22 propostas | 04/12 09:41 | [Ver projeto](https://www.freelancer.com/projects/amazon/Elite-Amazon-Product-Hunter-Top) |
 | 65% | Freelancer.com | Licensed PI for Vehicle Owner Lookups | USD 10–1000 (fixo) · 9 propostas | 04/12 09:37 | [Ver projeto](https://www.freelancer.com/projects/investigation/Licensed-for-Vehicle-Owner-Lookups) |
 | 60% | Freelancer.com | TradingView Explainers With Expert Editing | USD 30–250 (fixo) · 22 propostas | 04/12 09:04 | [Ver projeto](https://www.freelancer.com/projects/video-editing/TradingView-Explainers-With-Expert) |
 | 70% | Freelancer.com | High-Volume Social Media Manager | USD 10000–20000 (fixo) · 23 propostas | 04/12 08:42 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/High-Volume-Social-Media-Manager) |
