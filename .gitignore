@@ -18,6 +18,9 @@ ms-playwright/
 *.pdf
 *.pptx
 
+# Exportações de conversas do Telegram
+mensagens-bot/
+
 # Logs e arquivos de sistema
 *.log
 Thumbs.db
