@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 04:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3414 vagas | **Elegíveis (Score >= 60):** 133 vagas
+> **Última Atualização:** 04/12/2026 às 04:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3415 vagas | **Elegíveis (Score >= 60):** 133 vagas
 
 ---
 
@@ -69,8 +69,8 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 60% | Freelancer.com | PLC Integration for Machine Coordination | USD 250–750 (fixo) · 20 propostas | 04/12 02:03 | [Ver projeto](https://www.freelancer.com/projects/plc/PLC-Integration-for-Machine-Coordination) |
-| 60% | Freelancer.com | AI Historical Documentary Creation | AUD 50000–100000 (fixo) · 27 propostas | 04/12 01:49 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Historical-Documentary-Creation) |
-| 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 29 propostas | 04/12 00:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-5) |
+| 60% | Freelancer.com | AI Historical Documentary Creation | AUD 50000–100000 (fixo) · 28 propostas | 04/12 01:49 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Historical-Documentary-Creation) |
+| 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 30 propostas | 04/12 00:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-5) |
 | 60% | Freelancer.com | Texas VIN Owner Data Lookup | USD 25–50 (por hora) · 16 propostas | 03/12 21:42 | [Ver projeto](https://www.freelancer.com/projects/api/Texas-VIN-Owner-Data-Lookup) |
 | 95% | Freelancer.com | 24/7 Gold Analysis Livestream Automation -- 2 | INR 12500–37500 (fixo) · 30 propostas | 03/12 21:37 | [Ver projeto](https://www.freelancer.com/projects/pine-script/Gold-Analysis-Livestream-Automation) |
 | 55% | 99Freelas | Publicação de app na Google Play | Orçamento não informado · 29 propostas | 03/12 20:12 | [Ver projeto](https://www.99freelas.com.br/project/publicacao-de-app-na-google-play-802909) |
@@ -81,10 +81,10 @@
 | 70% | 99Freelas | Agente de IA trader para mini índice WIN | Orçamento não informado · 28 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-para-mini-indice-win-802855) |
 | 55% | Freelancer.com | Robotics Field Commissioning Technician | USD 15–25 (por hora) · 29 propostas | 03/12 16:30 | [Ver projeto](https://www.freelancer.com/projects/robotics/Factory-Robot-Commissioning) |
 | 65% | Freelancer.com | Zoho CRM & Excel Specialist Needed | GBP 10–15 (por hora) · 28 propostas | 03/12 15:59 | [Ver projeto](https://www.freelancer.com/projects/zoho-crm/Zoho-CRM-Excel-Specialist-Needed) |
-| 55% | Freelancer.com | Andean Policy Impact Analysis | USD 15–25 (por hora) · 24 propostas | 03/12 15:28 | [Ver projeto](https://www.freelancer.com/projects/political-science/Andean-Policy-Impact-Analysis) |
+| 55% | Freelancer.com | Andean Policy Impact Analysis | USD 15–25 (por hora) · 25 propostas | 03/12 15:28 | [Ver projeto](https://www.freelancer.com/projects/political-science/Andean-Policy-Impact-Analysis) |
 | 55% | Freelancer.com | South American Political Events Analysis | USD 750–1500 (fixo) · 30 propostas | 03/12 15:05 | [Ver projeto](https://www.freelancer.com/projects/research/South-American-Political-Events-Analysis) |
 | 55% | Freelancer.com | Copy Web Data into Excel | INR 12500–37500 (fixo) · 30 propostas | 03/12 14:51 | [Ver projeto](https://www.freelancer.com/projects/data-mining/Copy-Web-Data-into-Excel) |
-| 55% | Freelancer.com | Tally Prime Workflow Customization | INR 12500–37500 (fixo) · 24 propostas | 03/12 14:28 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Tally-Prime-Workflow-Customization) |
+| 55% | Freelancer.com | Tally Prime Workflow Customization | INR 12500–37500 (fixo) · 25 propostas | 03/12 14:28 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/Tally-Prime-Workflow-Customization) |
 | 75% | Freelancer.com | AI Search for Novel Drugs | INR 12500–37500 (fixo) · 30 propostas | 03/12 14:08 | [Ver projeto](https://www.freelancer.com/projects/deep-learning/Search-for-Novel-Drugs) |
 | 100% | Workana | Desenvolvimento de Plataforma Web Full Stack com Ia para Autopeças | USD 100 - 250 · 22 propostas | 03/12 13:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-full-stack-com-ia-para-autopecas) |
 | 90% | Freelancer.com | Windows AI model + Agent Setup + skills | USD 300–1000 (fixo) · 5 propostas | 03/12 13:36 | [Ver projeto](https://www.freelancer.com/projects/ai-model-development/Windows-model-Agent-Setup-skills) |
