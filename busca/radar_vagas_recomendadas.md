@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 04/12/2026 às 04:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3417 vagas | **Elegíveis (Score >= 60):** 133 vagas
+> **Última Atualização:** 04/12/2026 às 05:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3420 vagas | **Elegíveis (Score >= 60):** 133 vagas
 
 ---
 
@@ -68,7 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | PLC Integration for Machine Coordination | USD 250–750 (fixo) · 20 propostas | 04/12 02:03 | [Ver projeto](https://www.freelancer.com/projects/plc/PLC-Integration-for-Machine-Coordination) |
+| 65% | Freelancer.com | Urban Environmental Improvement Plan | INR 12500–37500 (fixo) · 5 propostas | 04/12 04:47 | [Ver projeto](https://www.freelancer.com/projects/environmental-consulting/Urban-Environmental-Improvement-Plan) |
+| 55% | Freelancer.com | PLC Integration for Machine Coordination | USD 250–750 (fixo) · 22 propostas | 04/12 02:03 | [Ver projeto](https://www.freelancer.com/projects/plc/PLC-Integration-for-Machine-Coordination) |
 | 60% | Freelancer.com | AI Historical Documentary Creation | AUD 50000–100000 (fixo) · 28 propostas | 04/12 01:49 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Historical-Documentary-Creation) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 30 propostas | 04/12 00:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-5) |
 | 60% | Freelancer.com | Texas VIN Owner Data Lookup | USD 25–50 (por hora) · 16 propostas | 03/12 21:42 | [Ver projeto](https://www.freelancer.com/projects/api/Texas-VIN-Owner-Data-Lookup) |
@@ -97,7 +98,6 @@
 | 80% | Freelancer.com | Global AI Tool Testers Wanted | USD 30–250 (fixo) · 0 propostas | 03/12 05:45 | [Ver projeto](https://www.freelancer.com/projects/usability-testing/Global-Tool-Testers-Wanted) |
 | 55% | Freelancer.com | Chip-Off SD Card JPEG Recovery | USD 30–250 (fixo) · 22 propostas | 03/12 05:29 | [Ver projeto](https://www.freelancer.com/projects/data-recovery/Chip-Off-Card-JPEG-Recovery) |
 | 70% | Freelancer.com | Jarvis-Style Mac Home Assistant | INR 12500–37500 (fixo) · 21 propostas | 03/12 03:11 | [Ver projeto](https://www.freelancer.com/projects/nodejs/Jarvis-Style-Mac-Home-Assistant) |
-| 65% | Freelancer.com | Web scrolling and data mining on Google sheet and auomation mail service | USD 30–250 (fixo) · 0 propostas | 03/12 02:30 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/Web-scrolling-data-mining-Google) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
