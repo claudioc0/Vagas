@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 05/12/2026 às 08:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3775 vagas | **Elegíveis (Score >= 60):** 139 vagas
+> **Última Atualização:** 05/12/2026 às 09:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3777 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
 
@@ -68,10 +68,11 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Freelancer.com | React Native + React Audit App with Geo-Fencing (Android, iOS, Web) – Software Houses Only – Working App by 12 December 2026, Fixed Price | USD 750–1500 (fixo) · 15 propostas | 05/12 08:57 | [Ver projeto](https://www.freelancer.com/projects/react-native/React-Native-React-Audit-App) |
 | 70% | Freelancer.com | UK Vehicle Marketplace MVP Development | USD 1500–1800 (fixo) · 1 propostas | 05/12 06:00 | [Ver projeto](https://www.freelancer.com/projects/web-development/Vehicle-Marketplace-MVP-Development) |
 | 65% | 99Freelas | Desenvolvedor Lua / SQL / CEF para Servidor MTA:SA Exclusivo | Orçamento não informado · 4 propostas | 05/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-lua-sql-cef-para-servidor-mta-sa-exclusivo-803211) |
 | 55% | Workana | Desarrollo de Aplicación de Delivery Integrada con Sistema Bitbar para Pizzaria | USD 500 - 1.000 · 29 propostas | 05/12 03:03 | [Ver projeto](https://www.workana.com/job/desarrollo-de-aplicacion-de-delivery-integrada-con-sistema-bitbar-para-pizzaria) |
-| 60% | 99Freelas | Desarrollo de plataforma digital automatizada con e-commerce, Crm e Ia | Orçamento não informado · 23 propostas | 05/12 02:39 | [Ver projeto](https://www.99freelas.com.br/project/desarrollo-de-plataforma-digital-automatizada-con-e-commerce-crm-e-ia-803201) |
+| 60% | 99Freelas | Desarrollo de plataforma digital automatizada con e-commerce, Crm e Ia | Orçamento não informado · 24 propostas | 05/12 02:39 | [Ver projeto](https://www.99freelas.com.br/project/desarrollo-de-plataforma-digital-automatizada-con-e-commerce-crm-e-ia-803201) |
 | 85% | 99Freelas | Plataforma de imoveis com inteligencia artificial | Orçamento não informado · 30 propostas | 05/12 01:57 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-de-imoveis-com-inteligencia-artificial-803198) |
 | 70% | Workana | Desenvolvimento de Bot para Automação de Cliques em Jogo Virtual Browser | USD 500 - 1.000 · 30 propostas | 05/12 01:18 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-automacao-de-cliques-em-jogo-virtual-browser) |
 | 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 250 - 500 · 30 propostas | 04/12 23:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-15) |
@@ -97,7 +98,6 @@
 | 60% | Freelancer.com | AI Historical Documentary Creation | AUD 50000–100000 (fixo) · 28 propostas | 04/12 01:49 | [Ver projeto](https://www.freelancer.com/projects/ai-video/Historical-Documentary-Creation) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 30 propostas | 04/12 00:48 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-5) |
 | 95% | Freelancer.com | 24/7 Gold Analysis Livestream Automation -- 2 | INR 12500–37500 (fixo) · 30 propostas | 03/12 21:37 | [Ver projeto](https://www.freelancer.com/projects/pine-script/Gold-Analysis-Livestream-Automation) |
-| 55% | 99Freelas | Publicação de app na Google Play | Orçamento não informado · 29 propostas | 03/12 20:12 | [Ver projeto](https://www.99freelas.com.br/project/publicacao-de-app-na-google-play-802909) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
