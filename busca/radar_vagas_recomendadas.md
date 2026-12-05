@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 05/12/2026 às 04:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 05/12/2026 às 04:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 3736 vagas | **Elegíveis (Score >= 60):** 138 vagas
 
 ---
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Workana | Desarrollo de Aplicación de Delivery Integrada con Sistema Bitbar para Pizzaria | USD 500 - 1.000 · 26 propostas | 05/12 03:03 | [Ver projeto](https://www.workana.com/job/desarrollo-de-aplicacion-de-delivery-integrada-con-sistema-bitbar-para-pizzaria) |
+| 55% | Workana | Desarrollo de Aplicación de Delivery Integrada con Sistema Bitbar para Pizzaria | USD 500 - 1.000 · 28 propostas | 05/12 03:03 | [Ver projeto](https://www.workana.com/job/desarrollo-de-aplicacion-de-delivery-integrada-con-sistema-bitbar-para-pizzaria) |
 | 60% | 99Freelas | Desarrollo de plataforma digital automatizada con e-commerce, Crm e Ia | Orçamento não informado · 22 propostas | 05/12 02:39 | [Ver projeto](https://www.99freelas.com.br/project/desarrollo-de-plataforma-digital-automatizada-con-e-commerce-crm-e-ia-803201) |
 | 85% | 99Freelas | Plataforma de imoveis com inteligencia artificial | Orçamento não informado · 30 propostas | 05/12 01:57 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-de-imoveis-com-inteligencia-artificial-803198) |
 | 70% | Workana | Desenvolvimento de Bot para Automação de Cliques em Jogo Virtual Browser | USD 500 - 1.000 · 30 propostas | 05/12 01:18 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-automacao-de-cliques-em-jogo-virtual-browser) |
