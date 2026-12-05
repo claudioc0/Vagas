@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 05/12/2026 às 09:00 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 05/12/2026 às 09:15 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 3777 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
@@ -70,7 +70,7 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 60% | Freelancer.com | React Native + React Audit App with Geo-Fencing (Android, iOS, Web) – Software Houses Only – Working App by 12 December 2026, Fixed Price | USD 750–1500 (fixo) · 15 propostas | 05/12 08:57 | [Ver projeto](https://www.freelancer.com/projects/react-native/React-Native-React-Audit-App) |
 | 70% | Freelancer.com | UK Vehicle Marketplace MVP Development | USD 1500–1800 (fixo) · 1 propostas | 05/12 06:00 | [Ver projeto](https://www.freelancer.com/projects/web-development/Vehicle-Marketplace-MVP-Development) |
-| 65% | 99Freelas | Desenvolvedor Lua / SQL / CEF para Servidor MTA:SA Exclusivo | Orçamento não informado · 4 propostas | 05/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-lua-sql-cef-para-servidor-mta-sa-exclusivo-803211) |
+| 65% | 99Freelas | Desenvolvedor Lua / SQL / CEF para Servidor MTA:SA Exclusivo | Orçamento não informado · 5 propostas | 05/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-lua-sql-cef-para-servidor-mta-sa-exclusivo-803211) |
 | 55% | Workana | Desarrollo de Aplicación de Delivery Integrada con Sistema Bitbar para Pizzaria | USD 500 - 1.000 · 29 propostas | 05/12 03:03 | [Ver projeto](https://www.workana.com/job/desarrollo-de-aplicacion-de-delivery-integrada-con-sistema-bitbar-para-pizzaria) |
 | 60% | 99Freelas | Desarrollo de plataforma digital automatizada con e-commerce, Crm e Ia | Orçamento não informado · 24 propostas | 05/12 02:39 | [Ver projeto](https://www.99freelas.com.br/project/desarrollo-de-plataforma-digital-automatizada-con-e-commerce-crm-e-ia-803201) |
 | 85% | 99Freelas | Plataforma de imoveis com inteligencia artificial | Orçamento não informado · 30 propostas | 05/12 01:57 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-de-imoveis-com-inteligencia-artificial-803198) |
