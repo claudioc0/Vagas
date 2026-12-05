@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 05/12/2026 às 22:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3894 vagas | **Elegíveis (Score >= 60):** 139 vagas
+> **Última Atualização:** 05/12/2026 às 22:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3898 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
 
@@ -68,7 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | Workana | Desenvolvimento de automacao web para consulta de veiculos no site do Detran | USD 250 - 500 · 27 propostas | 05/12 20:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-web-para-consulta-de-veiculos-no-site-do-detran) |
+| 95% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 100 - 250 · 5 propostas | 05/12 22:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-16) |
+| 70% | Workana | Desenvolvimento de automacao web para consulta de veiculos no site do Detran | USD 250 - 500 · 29 propostas | 05/12 20:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-web-para-consulta-de-veiculos-no-site-do-detran) |
 | 55% | Workana | Desenvolvimento de Plataforma Inteligente de Credito com App e Web | USD 500 - 1.000 · 29 propostas | 05/12 20:08 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-inteligente-de-credito-com-app-e-web) |
 | 70% | Workana | Desenvolvimento de Plataforma Web Empresarial com Inteligencia Artificial | USD 100 - 250 · 30 propostas | 05/12 15:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-empresarial-com-inteligencia-artificial) |
 | 80% | 99Freelas | Automação Facebook + WhatsApp com IA | Orçamento não informado · 1 propostas | 05/12 15:23 | [Ver projeto](https://www.99freelas.com.br/project/automacao-facebook-whatsapp-com-ia-803266) |
@@ -97,7 +98,6 @@
 | 60% | Freelancer.com | Polish AI Home-Improvement Blogs | INR 12500–37500 (fixo) · 28 propostas | 04/12 11:22 | [Ver projeto](https://www.freelancer.com/projects/ai-content-editing/Polish-Home-Improvement-Blogs) |
 | 55% | Freelancer.com | TLOxp / Accurint / IDICore User Needed: Weekly Vehicle Owner Lookups | USD 30–250 (fixo) · 30 propostas | 04/12 09:54 | [Ver projeto](https://www.freelancer.com/projects/google-sheets/TLOxp-Accurint-IDICore-User-Needed) |
 | 55% | Freelancer.com | Licensed PI Needed: Vehicle Owner Lookups (TLOxp/Accurint/IDICore) | USD 30–250 (fixo) · 30 propostas | 04/12 09:44 | [Ver projeto](https://www.freelancer.com/projects/research/Licensed-Needed-Vehicle-Owner-Lookups) |
-| 70% | Freelancer.com | High-Volume Social Media Manager | USD 10000–20000 (fixo) · 23 propostas | 04/12 08:42 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/High-Volume-Social-Media-Manager) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
