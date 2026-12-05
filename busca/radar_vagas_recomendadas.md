@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 05/12/2026 às 12:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3808 vagas | **Elegíveis (Score >= 60):** 139 vagas
+> **Última Atualização:** 05/12/2026 às 13:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3809 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | 99Freelas | Configuração de Agente Secretário Familiar por Áudio no WhatsApp (n8n + Sup | Orçamento não informado · 20 propostas | 05/12 12:28 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-de-agente-secretario-familiar-por-audio-no-whatsapp-n8n-sup-803232) |
+| 55% | 99Freelas | Configuração de Agente Secretário Familiar por Áudio no WhatsApp (n8n + Sup | Orçamento não informado · 22 propostas | 05/12 12:28 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-de-agente-secretario-familiar-por-audio-no-whatsapp-n8n-sup-803232) |
 | 60% | Freelancer.com | React Native + React Audit App with Geo-Fencing (Android, iOS, Web) – Software Houses Only – Working App by 12 December 2026, Fixed Price | USD 750–1500 (fixo) · 15 propostas | 05/12 08:57 | [Ver projeto](https://www.freelancer.com/projects/react-native/React-Native-React-Audit-App) |
 | 70% | Freelancer.com | UK Vehicle Marketplace MVP Development | USD 1500–1800 (fixo) · 1 propostas | 05/12 06:00 | [Ver projeto](https://www.freelancer.com/projects/web-development/Vehicle-Marketplace-MVP-Development) |
 | 65% | 99Freelas | Desenvolvedor Lua / SQL / CEF para Servidor MTA:SA Exclusivo | Orçamento não informado · 6 propostas | 05/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-lua-sql-cef-para-servidor-mta-sa-exclusivo-803211) |
