@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 05/12/2026 às 23:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3907 vagas | **Elegíveis (Score >= 60):** 139 vagas
+> **Última Atualização:** 05/12/2026 às 23:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3910 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 90% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 100 - 250 · 16 propostas | 05/12 22:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-16) |
+| 90% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 100 - 250 · 17 propostas | 05/12 22:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-16) |
 | 70% | Workana | Desenvolvimento de automacao web para consulta de veiculos no site do Detran | USD 250 - 500 · 29 propostas | 05/12 20:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-web-para-consulta-de-veiculos-no-site-do-detran) |
 | 55% | Workana | Desenvolvimento de Plataforma Inteligente de Credito com App e Web | USD 500 - 1.000 · 29 propostas | 05/12 20:08 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-inteligente-de-credito-com-app-e-web) |
 | 70% | Workana | Desenvolvimento de Plataforma Web Empresarial com Inteligencia Artificial | USD 100 - 250 · 30 propostas | 05/12 15:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-empresarial-com-inteligencia-artificial) |
@@ -80,7 +80,7 @@
 | 60% | Freelancer.com | React Native + React Audit App with Geo-Fencing (Android, iOS, Web) – Software Houses Only – Working App by 12 December 2026, Fixed Price | USD 750–1500 (fixo) · 15 propostas | 05/12 08:57 | [Ver projeto](https://www.freelancer.com/projects/react-native/React-Native-React-Audit-App) |
 | 70% | Freelancer.com | UK Vehicle Marketplace MVP Development | USD 1500–1800 (fixo) · 1 propostas | 05/12 06:00 | [Ver projeto](https://www.freelancer.com/projects/web-development/Vehicle-Marketplace-MVP-Development) |
 | 65% | 99Freelas | Desenvolvedor Lua / SQL / CEF para Servidor MTA:SA Exclusivo | Orçamento não informado · 6 propostas | 05/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-lua-sql-cef-para-servidor-mta-sa-exclusivo-803211) |
-| 60% | 99Freelas | Desenvolvimento de sistemas exclusivos em Lua, SQL e CEF para MTA:SA | Orçamento não informado · 12 propostas | 05/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistemas-exclusivos-em-lua-sql-e-cef-para-mta-sa-803211) |
+| 60% | 99Freelas | Desenvolvimento de sistemas exclusivos em Lua, SQL e CEF para MTA:SA | Orçamento não informado · 13 propostas | 05/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistemas-exclusivos-em-lua-sql-e-cef-para-mta-sa-803211) |
 | 60% | 99Freelas | Sistema de IA para integrar WhatsApp e contatos imobiliários | Orçamento não informado · 29 propostas | 05/12 03:30 | [Ver projeto](https://www.99freelas.com.br/project/sistema-de-ia-para-integrar-whatsapp-e-contatos-imobiliarios-803207) |
 | 55% | Workana | Desarrollo de Aplicación de Delivery Integrada con Sistema Bitbar para Pizzaria | USD 500 - 1.000 · 29 propostas | 05/12 03:03 | [Ver projeto](https://www.workana.com/job/desarrollo-de-aplicacion-de-delivery-integrada-con-sistema-bitbar-para-pizzaria) |
 | 60% | 99Freelas | Desarrollo de plataforma digital automatizada con e-commerce, Crm e Ia | Orçamento não informado · 30 propostas | 05/12 02:39 | [Ver projeto](https://www.99freelas.com.br/project/desarrollo-de-plataforma-digital-automatizada-con-e-commerce-crm-e-ia-803201) |
