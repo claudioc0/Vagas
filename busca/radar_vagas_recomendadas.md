@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 05/12/2026 às 03:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3728 vagas | **Elegíveis (Score >= 60):** 138 vagas
+> **Última Atualização:** 05/12/2026 às 03:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3729 vagas | **Elegíveis (Score >= 60):** 138 vagas
 
 ---
 
@@ -68,8 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Workana | Desarrollo de Aplicación de Delivery Integrada con Sistema Bitbar para Pizzaria | USD 500 - 1.000 · 17 propostas | 05/12 03:03 | [Ver projeto](https://www.workana.com/job/desarrollo-de-aplicacion-de-delivery-integrada-con-sistema-bitbar-para-pizzaria) |
-| 65% | 99Freelas | Desarrollo de plataforma digital automatizada con e-commerce, Crm e Ia | Orçamento não informado · 20 propostas | 05/12 02:39 | [Ver projeto](https://www.99freelas.com.br/project/desarrollo-de-plataforma-digital-automatizada-con-e-commerce-crm-e-ia-803201) |
+| 60% | Workana | Desarrollo de Aplicación de Delivery Integrada con Sistema Bitbar para Pizzaria | USD 500 - 1.000 · 18 propostas | 05/12 03:03 | [Ver projeto](https://www.workana.com/job/desarrollo-de-aplicacion-de-delivery-integrada-con-sistema-bitbar-para-pizzaria) |
+| 60% | 99Freelas | Desarrollo de plataforma digital automatizada con e-commerce, Crm e Ia | Orçamento não informado · 21 propostas | 05/12 02:39 | [Ver projeto](https://www.99freelas.com.br/project/desarrollo-de-plataforma-digital-automatizada-con-e-commerce-crm-e-ia-803201) |
 | 85% | 99Freelas | Plataforma de imoveis com inteligencia artificial | Orçamento não informado · 30 propostas | 05/12 01:57 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-de-imoveis-com-inteligencia-artificial-803198) |
 | 70% | Workana | Desenvolvimento de Bot para Automação de Cliques em Jogo Virtual Browser | USD 500 - 1.000 · 30 propostas | 05/12 01:18 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-automacao-de-cliques-em-jogo-virtual-browser) |
 | 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 250 - 500 · 30 propostas | 04/12 23:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-15) |
