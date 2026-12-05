@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 05/12/2026 às 01:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3714 vagas | **Elegíveis (Score >= 60):** 138 vagas
+> **Última Atualização:** 05/12/2026 às 01:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3715 vagas | **Elegíveis (Score >= 60):** 138 vagas
 
 ---
 
@@ -68,7 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 250 - 500 · 27 propostas | 04/12 23:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-15) |
+| 70% | Workana | Desenvolvimento de Bot para Automação de Cliques em Jogo Virtual Browser | USD 500 - 1.000 · 29 propostas | 05/12 01:18 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-automacao-de-cliques-em-jogo-virtual-browser) |
+| 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 250 - 500 · 28 propostas | 04/12 23:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-15) |
 | 60% | Workana | Desenvolvimento de Bot de Automacao de Likes para Jogo Mobile no Android | USD 500 - 1.000 · 11 propostas | 04/12 22:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-automacao-de-likes-para-jogo-mobile-no-android) |
 | 100% | Freelancer.com | AI Agent Amazon Listing Automation | USD 30–250 (fixo) · 19 propostas | 04/12 18:29 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Agent-Amazon-Listing-Automation) |
 | 60% | 99Freelas | Subir aplicativo desenvolvido em IA no Hostinger usando Ubuntu | Orçamento não informado · 30 propostas | 04/12 17:40 | [Ver projeto](https://www.99freelas.com.br/project/subir-aplicativo-desenvolvido-em-ia-no-hostinger-usando-ubuntu-803102) |
@@ -97,7 +98,6 @@
 | 65% | Workana | Asistente virtual/atención por Whatsapp e instagram/disponible ya | USD 100 - 250 · 4 propostas | 03/12 17:24 | [Ver projeto](https://www.workana.com/job/asistente-virtual-atencion-por-whatsapp-e-instagram-disponible-ya) |
 | 75% | 99Freelas | Agente de IA Trader mini índice win | Orçamento não informado · 17 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-mini-indice-win-802855) |
 | 70% | 99Freelas | Agente de IA trader para mini índice WIN | Orçamento não informado · 28 propostas | 03/12 16:58 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-trader-para-mini-indice-win-802855) |
-| 55% | Freelancer.com | Robotics Field Commissioning Technician | USD 15–25 (por hora) · 29 propostas | 03/12 16:30 | [Ver projeto](https://www.freelancer.com/projects/robotics/Factory-Robot-Commissioning) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
