@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 05/12/2026 às 15:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3830 vagas | **Elegíveis (Score >= 60):** 139 vagas
+> **Última Atualização:** 05/12/2026 às 16:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3831 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
 
@@ -68,8 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 70% | Workana | Desenvolvimento de Plataforma Web Empresarial com Inteligencia Artificial | USD 100 - 250 · 30 propostas | 05/12 15:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-empresarial-com-inteligencia-artificial) |
 | 80% | 99Freelas | Automação Facebook + WhatsApp com IA | Orçamento não informado · 1 propostas | 05/12 15:23 | [Ver projeto](https://www.99freelas.com.br/project/automacao-facebook-whatsapp-com-ia-803266) |
-| 70% | 99Freelas | Automação de Facebook e WhatsApp com IA | Orçamento não informado · 25 propostas | 05/12 15:23 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-facebook-e-whatsapp-com-ia-803266) |
+| 70% | 99Freelas | Automação de Facebook e WhatsApp com IA | Orçamento não informado · 28 propostas | 05/12 15:23 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-facebook-e-whatsapp-com-ia-803266) |
 | 70% | Workana | Desenvolvimento de Sistema Web Robusto para Gestão de Projetos e Contratos Municipais | Más de USD 3.000 · pagamento verificado · 30 propostas | 05/12 13:44 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-robusto-para-gestao-de-projetos-e-contratos-municipais) |
 | 65% | Freelancer.com | Professional Website Revamp With Automations | USD 30–250 (fixo) · 0 propostas | 05/12 13:30 | [Ver projeto](https://www.freelancer.com/projects/graphic-design/Professional-Website-Revamp-With) |
 | 55% | 99Freelas | Configuração de Agente Secretário Familiar por Áudio no WhatsApp (n8n + Sup | Orçamento não informado · 30 propostas | 05/12 12:28 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-de-agente-secretario-familiar-por-audio-no-whatsapp-n8n-sup-803232) |
@@ -97,7 +98,6 @@
 | 70% | Freelancer.com | High-Volume Social Media Manager | USD 10000–20000 (fixo) · 23 propostas | 04/12 08:42 | [Ver projeto](https://www.freelancer.com/projects/social-media-management/High-Volume-Social-Media-Manager) |
 | 55% | Freelancer.com | 5K Aliyun Powered Manufacturer Business Emails | USD 30–250 (fixo) · 21 propostas | 04/12 08:32 | [Ver projeto](https://www.freelancer.com/projects/data-collection/Aliyun-Powered-Manufacturer-Business) |
 | 95% | Freelancer.com | Hiring: Full-Stack Developer: Python, Node, React-AI SaaS Monthly Basis Local prefer/freelancer Only | INR 20000–35000 (fixo) · 27 propostas | 04/12 08:28 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Hiring-Full-Stack-Developer-Python) |
-| 65% | Freelancer.com | Fix 10 Small Bugs in Mobile App & Admin Panel (1-Day Task) | USD 30–250 (fixo) · 0 propostas | 04/12 07:45 | [Ver projeto](https://www.freelancer.com/projects/android/Fix-Small-Bugs-Mobile-App) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
