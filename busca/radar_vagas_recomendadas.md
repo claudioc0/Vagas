@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 05/12/2026 às 01:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3710 vagas | **Elegíveis (Score >= 60):** 138 vagas
+> **Última Atualização:** 05/12/2026 às 01:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3714 vagas | **Elegíveis (Score >= 60):** 138 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 250 - 500 · 25 propostas | 04/12 23:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-15) |
+| 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 250 - 500 · 27 propostas | 04/12 23:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-15) |
 | 60% | Workana | Desenvolvimento de Bot de Automacao de Likes para Jogo Mobile no Android | USD 500 - 1.000 · 11 propostas | 04/12 22:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-automacao-de-likes-para-jogo-mobile-no-android) |
 | 100% | Freelancer.com | AI Agent Amazon Listing Automation | USD 30–250 (fixo) · 19 propostas | 04/12 18:29 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Agent-Amazon-Listing-Automation) |
 | 60% | 99Freelas | Subir aplicativo desenvolvido em IA no Hostinger usando Ubuntu | Orçamento não informado · 30 propostas | 04/12 17:40 | [Ver projeto](https://www.99freelas.com.br/project/subir-aplicativo-desenvolvido-em-ia-no-hostinger-usando-ubuntu-803102) |
