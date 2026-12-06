@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 06/12/2026 às 11:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3985 vagas | **Elegíveis (Score >= 60):** 139 vagas
+> **Última Atualização:** 06/12/2026 às 11:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3986 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
 
@@ -68,9 +68,10 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 70% | Workana | Finalização e Otimização de Sistema Web e Aplicativo Mobile para Gestão de Contratos | USD 100 - 250 · 9 propostas | 06/12 11:26 | [Ver projeto](https://www.workana.com/job/finalizacao-e-otimizacao-de-sistema-web-e-aplicativo-mobile-para-gestao-de-contratos) |
 | 90% | Workana | Desenvolvimento de Sistema com Inteligencia Artificial para Precificacao em Supermercado | USD 100 - 250 · 17 propostas | 06/12 04:06 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-com-inteligencia-artificial-para-precificacao-em-supermercado) |
 | 70% | Freelancer.com | Preserve Character Fidelity Across ChatGPT Versions | USD 250–750 (fixo) · 22 propostas | 06/12 04:06 | [Ver projeto](https://www.freelancer.com/projects/ai-chatbot-development/Preserve-Character-Fidelity-Across) |
-| 90% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 19 propostas | 06/12 03:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-9) |
+| 90% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 20 propostas | 06/12 03:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-9) |
 | 55% | Workana | Desenvolvimento de site de portfólio profissional e moderno | USD 250 - 500 · 29 propostas | 06/12 03:35 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-site-de-portfolio-profissional-e-moderno) |
 | 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 100 - 250 · 30 propostas | 05/12 22:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-16) |
 | 70% | Workana | Desenvolvimento de automacao web para consulta de veiculos no site do Detran | USD 250 - 500 · 29 propostas | 05/12 20:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-web-para-consulta-de-veiculos-no-site-do-detran) |
@@ -97,7 +98,6 @@
 | 70% | Workana | Desenvolvimento de aplicativo movel para acompanhamento de clientes | USD 250 - 500 · 30 propostas | 04/12 17:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-para-acompanhamento-de-clientes) |
 | 60% | 99Freelas | Desenvolver um editor de imagens com inteligência artificial | Orçamento não informado · 30 propostas | 04/12 17:24 | [Ver projeto](https://www.99freelas.com.br/project/desenvolver-um-editor-de-imagens-com-inteligencia-artificial-803084) |
 | 80% | Freelancer.com | Real-time web scraping and monitoring - python dashboard integrated | EUR 12–18 (por hora) · 24 propostas | 04/12 15:27 | [Ver projeto](https://www.freelancer.com/projects/api-developmet/Real-time-web-scraping-monitoring) |
-| 65% | Freelancer.com | Smartphone AI Retinopathy Screening System | INR 12500–37500 (fixo) · 20 propostas | 04/12 13:25 | [Ver projeto](https://www.freelancer.com/projects/machine-learning/Smartphone-Retinopathy-Screening-System) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
