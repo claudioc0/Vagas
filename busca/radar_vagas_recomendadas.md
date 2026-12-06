@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 06/12/2026 às 06:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 3963 vagas | **Elegíveis (Score >= 60):** 139 vagas
+> **Última Atualização:** 06/12/2026 às 06:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 3966 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
 
@@ -71,7 +71,7 @@
 | 90% | Workana | Desenvolvimento de Sistema com Inteligencia Artificial para Precificacao em Supermercado | USD 100 - 250 · 11 propostas | 06/12 04:06 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-com-inteligencia-artificial-para-precificacao-em-supermercado) |
 | 70% | Freelancer.com | Preserve Character Fidelity Across ChatGPT Versions | USD 250–750 (fixo) · 22 propostas | 06/12 04:06 | [Ver projeto](https://www.freelancer.com/projects/ai-chatbot-development/Preserve-Character-Fidelity-Across) |
 | 90% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 12 propostas | 06/12 03:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-9) |
-| 55% | Workana | Desenvolvimento de site de portfólio profissional e moderno | USD 250 - 500 · 28 propostas | 06/12 03:35 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-site-de-portfolio-profissional-e-moderno) |
+| 55% | Workana | Desenvolvimento de site de portfólio profissional e moderno | USD 250 - 500 · 29 propostas | 06/12 03:35 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-site-de-portfolio-profissional-e-moderno) |
 | 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 100 - 250 · 30 propostas | 05/12 22:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-16) |
 | 70% | Workana | Desenvolvimento de automacao web para consulta de veiculos no site do Detran | USD 250 - 500 · 29 propostas | 05/12 20:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-web-para-consulta-de-veiculos-no-site-do-detran) |
 | 55% | Workana | Desenvolvimento de Plataforma Inteligente de Credito com App e Web | USD 500 - 1.000 · 29 propostas | 05/12 20:08 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-inteligente-de-credito-com-app-e-web) |
