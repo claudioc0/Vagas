@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 06/12/2026 às 21:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4084 vagas | **Elegíveis (Score >= 60):** 139 vagas
+> **Última Atualização:** 06/12/2026 às 21:28 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4085 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | 99Freelas | Agentes de IA para automações em empresas | Orçamento não informado · 11 propostas | 06/12 21:19 | [Ver projeto](https://www.99freelas.com.br/project/agentes-de-ia-para-automacoes-em-empresas-803436) |
 | 75% | Workana | Desenvolvimento de Mvp de assistente financeiro integrado ao Whatsapp com Ia | USD 250 - 500 · 29 propostas | 06/12 19:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-mvp-de-assistente-financeiro-integrado-ao-whatsapp-com-ia) |
 | 95% | Workana | Desenvolvimento de Plataforma Saas de Gestao de Viagens com Ia e Integracoes | USD 250 - 500 · 25 propostas | 06/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-gestao-de-viagens-com-ia-e-integracoes) |
 | 65% | Workana | Desenvolvimento de Aplicativo Saas Omnichannel Mobile Ios e Android | USD 250 - 500 · 30 propostas | 06/12 18:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-saas-omnichannel-mobile-ios-e-android) |
@@ -97,7 +98,6 @@
 | 55% | Workana | Desarrollo de Aplicación de Delivery Integrada con Sistema Bitbar para Pizzaria | USD 500 - 1.000 · 29 propostas | 05/12 03:03 | [Ver projeto](https://www.workana.com/job/desarrollo-de-aplicacion-de-delivery-integrada-con-sistema-bitbar-para-pizzaria) |
 | 60% | 99Freelas | Desarrollo de plataforma digital automatizada con e-commerce, Crm e Ia | Orçamento não informado · 30 propostas | 05/12 02:39 | [Ver projeto](https://www.99freelas.com.br/project/desarrollo-de-plataforma-digital-automatizada-con-e-commerce-crm-e-ia-803201) |
 | 85% | 99Freelas | Plataforma de imoveis com inteligencia artificial | Orçamento não informado · 30 propostas | 05/12 01:57 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-de-imoveis-com-inteligencia-artificial-803198) |
-| 70% | Workana | Desenvolvimento de Bot para Automação de Cliques em Jogo Virtual Browser | USD 500 - 1.000 · 30 propostas | 05/12 01:18 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-automacao-de-cliques-em-jogo-virtual-browser) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
