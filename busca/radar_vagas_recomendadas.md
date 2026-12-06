@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 06/12/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4053 vagas | **Elegíveis (Score >= 60):** 139 vagas
+> **Última Atualização:** 06/12/2026 às 18:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4057 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
 
@@ -68,7 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 85% | Workana | Desenvolvimento de assistente virtual com inteligencia artificial para atendimento | USD 100 - 250 · 10 propostas | 06/12 17:29 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-assistente-virtual-com-inteligencia-artificial-para-atendimento) |
+| 90% | Freelancer.com | GoHighLevel CRM AI for Real Estate | USD 750–1500 (fixo) · 0 propostas | 06/12 18:00 | [Ver projeto](https://www.freelancer.com/projects/go-high-level/GoHighLevel-CRM-for-Real-Estate-40853337) |
+| 80% | Workana | Desenvolvimento de assistente virtual com inteligencia artificial para atendimento | USD 100 - 250 · 14 propostas | 06/12 17:29 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-assistente-virtual-com-inteligencia-artificial-para-atendimento) |
 | 80% | Workana | Desenvolvimento de Plataforma Juridica com Inteligencia Artificial | USD 100 - 250 · 16 propostas | 06/12 14:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-juridica-com-inteligencia-artificial-1) |
 | 60% | Workana | Finalização e Otimização de Sistema Web e Aplicativo Mobile para Gestão de Contratos | USD 100 - 250 · 30 propostas | 06/12 11:26 | [Ver projeto](https://www.workana.com/job/finalizacao-e-otimizacao-de-sistema-web-e-aplicativo-mobile-para-gestao-de-contratos) |
 | 85% | Workana | Desenvolvimento de Sistema com Inteligencia Artificial para Precificacao em Supermercado | USD 100 - 250 · 30 propostas | 06/12 04:06 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-com-inteligencia-artificial-para-precificacao-em-supermercado) |
@@ -97,7 +98,6 @@
 | 60% | Workana | Desenvolvimento de Bot de Automacao de Likes para Jogo Mobile no Android | USD 500 - 1.000 · 19 propostas | 04/12 22:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-automacao-de-likes-para-jogo-mobile-no-android) |
 | 100% | Freelancer.com | AI Agent Amazon Listing Automation | USD 30–250 (fixo) · 19 propostas | 04/12 18:29 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Agent-Amazon-Listing-Automation) |
 | 60% | 99Freelas | Subir aplicativo desenvolvido em IA no Hostinger usando Ubuntu | Orçamento não informado · 30 propostas | 04/12 17:40 | [Ver projeto](https://www.99freelas.com.br/project/subir-aplicativo-desenvolvido-em-ia-no-hostinger-usando-ubuntu-803102) |
-| 70% | Workana | Desenvolvimento de aplicativo movel para acompanhamento de clientes | USD 250 - 500 · 30 propostas | 04/12 17:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-para-acompanhamento-de-clientes) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
