@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 06/12/2026 às 18:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4072 vagas | **Elegíveis (Score >= 60):** 139 vagas
+> **Última Atualização:** 06/12/2026 às 18:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4074 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
 
@@ -68,7 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Workana | Desenvolvimento de Aplicativo Saas Omnichannel Mobile Ios e Android | USD 250 - 500 · 21 propostas | 06/12 18:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-saas-omnichannel-mobile-ios-e-android) |
+| 100% | Workana | Desenvolvimento de Plataforma Saas de Gestao de Viagens com Ia e Integracoes | USD 250 - 500 · 7 propostas | 06/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-gestao-de-viagens-com-ia-e-integracoes) |
+| 65% | Workana | Desenvolvimento de Aplicativo Saas Omnichannel Mobile Ios e Android | USD 250 - 500 · 27 propostas | 06/12 18:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-saas-omnichannel-mobile-ios-e-android) |
 | 90% | Freelancer.com | GoHighLevel CRM AI for Real Estate | USD 750–1500 (fixo) · 0 propostas | 06/12 18:00 | [Ver projeto](https://www.freelancer.com/projects/go-high-level/GoHighLevel-CRM-for-Real-Estate-40853337) |
 | 95% | Workana | Desenvolvimento de Aplicativo de Gestao de Tarefas com Inteligencia Artificial | USD 100 - 250 · 6 propostas | 06/12 17:58 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-gestao-de-tarefas-com-inteligencia-artificial) |
 | 80% | Workana | Desenvolvimento de assistente virtual com inteligencia artificial para atendimento | USD 100 - 250 · 16 propostas | 06/12 17:29 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-assistente-virtual-com-inteligencia-artificial-para-atendimento) |
@@ -97,7 +98,6 @@
 | 85% | 99Freelas | Plataforma de imoveis com inteligencia artificial | Orçamento não informado · 30 propostas | 05/12 01:57 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-de-imoveis-com-inteligencia-artificial-803198) |
 | 70% | Workana | Desenvolvimento de Bot para Automação de Cliques em Jogo Virtual Browser | USD 500 - 1.000 · 30 propostas | 05/12 01:18 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-automacao-de-cliques-em-jogo-virtual-browser) |
 | 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 250 - 500 · 30 propostas | 04/12 23:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-15) |
-| 60% | Workana | Desenvolvimento de Bot de Automacao de Likes para Jogo Mobile no Android | USD 500 - 1.000 · 19 propostas | 04/12 22:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-automacao-de-likes-para-jogo-mobile-no-android) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
