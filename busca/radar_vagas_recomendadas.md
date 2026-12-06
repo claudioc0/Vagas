@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 06/12/2026 às 13:00 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 06/12/2026 às 13:15 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 3995 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
@@ -68,10 +68,10 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Workana | Finalização e Otimização de Sistema Web e Aplicativo Mobile para Gestão de Contratos | USD 100 - 250 · 25 propostas | 06/12 11:26 | [Ver projeto](https://www.workana.com/job/finalizacao-e-otimizacao-de-sistema-web-e-aplicativo-mobile-para-gestao-de-contratos) |
-| 85% | Workana | Desenvolvimento de Sistema com Inteligencia Artificial para Precificacao em Supermercado | USD 100 - 250 · 26 propostas | 06/12 04:06 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-com-inteligencia-artificial-para-precificacao-em-supermercado) |
+| 60% | Workana | Finalização e Otimização de Sistema Web e Aplicativo Mobile para Gestão de Contratos | USD 100 - 250 · 27 propostas | 06/12 11:26 | [Ver projeto](https://www.workana.com/job/finalizacao-e-otimizacao-de-sistema-web-e-aplicativo-mobile-para-gestao-de-contratos) |
+| 85% | Workana | Desenvolvimento de Sistema com Inteligencia Artificial para Precificacao em Supermercado | USD 100 - 250 · 27 propostas | 06/12 04:06 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-com-inteligencia-artificial-para-precificacao-em-supermercado) |
 | 70% | Freelancer.com | Preserve Character Fidelity Across ChatGPT Versions | USD 250–750 (fixo) · 22 propostas | 06/12 04:06 | [Ver projeto](https://www.freelancer.com/projects/ai-chatbot-development/Preserve-Character-Fidelity-Across) |
-| 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 24 propostas | 06/12 03:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-9) |
+| 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 25 propostas | 06/12 03:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-9) |
 | 55% | Workana | Desenvolvimento de site de portfólio profissional e moderno | USD 250 - 500 · 29 propostas | 06/12 03:35 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-site-de-portfolio-profissional-e-moderno) |
 | 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 100 - 250 · 30 propostas | 05/12 22:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-16) |
 | 70% | Workana | Desenvolvimento de automacao web para consulta de veiculos no site do Detran | USD 250 - 500 · 29 propostas | 05/12 20:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-web-para-consulta-de-veiculos-no-site-do-detran) |
