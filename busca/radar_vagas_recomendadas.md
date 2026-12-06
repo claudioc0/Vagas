@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 06/12/2026 às 20:00 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 06/12/2026 às 20:15 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 4081 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
@@ -68,11 +68,11 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 80% | Workana | Desenvolvimento de Mvp de assistente financeiro integrado ao Whatsapp com Ia | USD 250 - 500 · 17 propostas | 06/12 19:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-mvp-de-assistente-financeiro-integrado-ao-whatsapp-com-ia) |
+| 75% | Workana | Desenvolvimento de Mvp de assistente financeiro integrado ao Whatsapp com Ia | USD 250 - 500 · 21 propostas | 06/12 19:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-mvp-de-assistente-financeiro-integrado-ao-whatsapp-com-ia) |
 | 95% | Workana | Desenvolvimento de Plataforma Saas de Gestao de Viagens com Ia e Integracoes | USD 250 - 500 · 22 propostas | 06/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-gestao-de-viagens-com-ia-e-integracoes) |
 | 65% | Workana | Desenvolvimento de Aplicativo Saas Omnichannel Mobile Ios e Android | USD 250 - 500 · 30 propostas | 06/12 18:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-saas-omnichannel-mobile-ios-e-android) |
 | 90% | Freelancer.com | GoHighLevel CRM AI for Real Estate | USD 750–1500 (fixo) · 0 propostas | 06/12 18:00 | [Ver projeto](https://www.freelancer.com/projects/go-high-level/GoHighLevel-CRM-for-Real-Estate-40853337) |
-| 95% | Workana | Desenvolvimento de Aplicativo de Gestao de Tarefas com Inteligencia Artificial | USD 100 - 250 · 9 propostas | 06/12 17:58 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-gestao-de-tarefas-com-inteligencia-artificial) |
+| 95% | Workana | Desenvolvimento de Aplicativo de Gestao de Tarefas com Inteligencia Artificial | USD 100 - 250 · 10 propostas | 06/12 17:58 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-gestao-de-tarefas-com-inteligencia-artificial) |
 | 80% | Workana | Desenvolvimento de assistente virtual com inteligencia artificial para atendimento | USD 100 - 250 · 16 propostas | 06/12 17:29 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-assistente-virtual-com-inteligencia-artificial-para-atendimento) |
 | 80% | Workana | Desenvolvimento de Plataforma Juridica com Inteligencia Artificial | USD 100 - 250 · 16 propostas | 06/12 14:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-juridica-com-inteligencia-artificial-1) |
 | 60% | Workana | Finalização e Otimização de Sistema Web e Aplicativo Mobile para Gestão de Contratos | USD 100 - 250 · 30 propostas | 06/12 11:26 | [Ver projeto](https://www.workana.com/job/finalizacao-e-otimizacao-de-sistema-web-e-aplicativo-mobile-para-gestao-de-contratos) |
