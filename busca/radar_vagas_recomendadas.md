@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 07/12/2026 às 11:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4191 vagas | **Elegíveis (Score >= 60):** 139 vagas
+> **Última Atualização:** 07/12/2026 às 12:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4194 vagas | **Elegíveis (Score >= 60):** 140 vagas
 
 ---
 
@@ -23,6 +23,7 @@
 | **100%** | Yandeh | Desenvolvedor de Software Full Stack Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://yandeh.inhire.app/vagas/1a963223-260a-4242-bbb7-f53dd801d760/desenvolvedor-de-software-full-stack-junior) |
 | **100%** | Vericode | Desenvolvedor(a) Full Stack Júnior – Node.js - React Native | Remoto | `React, TypeScript, Node.js, IA/LLM` | [Candidatar-se](https://vericode.inhire.app/vagas/30547dcf-a40a-4904-8f21-eb4ec63cde34/desenvolvedora-full-stack-junior-nodejs-or-react-native) |
 | **100%** | backend-br | [Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12493) |
+| **95%** | AMcom | Analista de Dados Júnior | Remoto | `Python, SQL` | [Candidatar-se](https://amcom.inhire.app/vagas/ccb95a84-feb5-460b-91ae-7ef4e625d541/pessoa-analista-de-dados-junior) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497869089) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497857676) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497857550) |
@@ -58,7 +59,6 @@
 | **85%** | Fast2Mine | Analista de Testes e Qualidade Júnior | Remoto | `Python` | [Candidatar-se](https://fast2mine.vagas.solides.com.br/vaga/951758?origem=remotar) |
 | **85%** | BIP Brasil | Desenvolvedor Full Stack Júnior | Remoto | `IA/LLM` | [Candidatar-se](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ4NDksInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **80%** | Unimed Guarulhos | ANALISTA DE SISTEMAS JR - SGU | Remoto | `SQL` | [Candidatar-se](https://www.linkedin.com/jobs/view/4495405912) |
-| **80%** | Jump | Desenvolvedor Backend | Remoto | `TypeScript, Node.js` | [Candidatar-se](https://jump.inhire.app/vagas/20afeca3-18bb-4069-b597-f01d045dc3c2/desenvolvedora-backend) |
 
 ---
 
