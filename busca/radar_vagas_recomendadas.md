@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 07/12/2026 às 17:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4293 vagas | **Elegíveis (Score >= 60):** 145 vagas
+> **Última Atualização:** 07/12/2026 às 17:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4298 vagas | **Elegíveis (Score >= 60):** 145 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | Workana | Desenvolvimento de automacao inteligente para atendimento no Instagram | USD 250 - 500 · 23 propostas | 07/12 17:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-para-atendimento-no-instagram) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 500 - 1.000 · 30 propostas | 07/12 10:57 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-11) |
 | 60% | Workana | Desenvolvimento de Projeto de Edição e Aprimoramento de Fotografias com Inteligência Artificial | USD 100 - 250 · 25 propostas | 06/12 23:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-projeto-de-edicao-e-aprimoramento-de-fotografias-com-inteligencia-artificial) |
 | 70% | 99Freelas | Agentes de IA para automações em empresas | Orçamento não informado · 25 propostas | 06/12 21:19 | [Ver projeto](https://www.99freelas.com.br/project/agentes-de-ia-para-automacoes-em-empresas-803436) |
@@ -97,7 +98,6 @@
 | 65% | 99Freelas | Desenvolvedor Lua / SQL / CEF para Servidor MTA:SA Exclusivo | Orçamento não informado · 6 propostas | 05/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-lua-sql-cef-para-servidor-mta-sa-exclusivo-803211) |
 | 60% | 99Freelas | Desenvolvimento de sistemas exclusivos em Lua, SQL e CEF para MTA:SA | Orçamento não informado · 13 propostas | 05/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistemas-exclusivos-em-lua-sql-e-cef-para-mta-sa-803211) |
 | 60% | 99Freelas | Sistema de IA para integrar WhatsApp e contatos imobiliários | Orçamento não informado · 29 propostas | 05/12 03:30 | [Ver projeto](https://www.99freelas.com.br/project/sistema-de-ia-para-integrar-whatsapp-e-contatos-imobiliarios-803207) |
-| 55% | Workana | Desarrollo de Aplicación de Delivery Integrada con Sistema Bitbar para Pizzaria | USD 500 - 1.000 · 29 propostas | 05/12 03:03 | [Ver projeto](https://www.workana.com/job/desarrollo-de-aplicacion-de-delivery-integrada-con-sistema-bitbar-para-pizzaria) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
