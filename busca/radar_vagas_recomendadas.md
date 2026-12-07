@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 07/12/2026 às 01:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4135 vagas | **Elegíveis (Score >= 60):** 139 vagas
+> **Última Atualização:** 07/12/2026 às 02:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4136 vagas | **Elegíveis (Score >= 60):** 139 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Workana | Desenvolvimento de Projeto de Edição e Aprimoramento de Fotografias com Inteligência Artificial | USD 100 - 250 · 21 propostas | 06/12 23:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-projeto-de-edicao-e-aprimoramento-de-fotografias-com-inteligencia-artificial) |
+| 60% | Workana | Desenvolvimento de Projeto de Edição e Aprimoramento de Fotografias com Inteligência Artificial | USD 100 - 250 · 22 propostas | 06/12 23:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-projeto-de-edicao-e-aprimoramento-de-fotografias-com-inteligencia-artificial) |
 | 70% | 99Freelas | Agentes de IA para automações em empresas | Orçamento não informado · 25 propostas | 06/12 21:19 | [Ver projeto](https://www.99freelas.com.br/project/agentes-de-ia-para-automacoes-em-empresas-803436) |
 | 75% | Workana | Desenvolvimento de Mvp de assistente financeiro integrado ao Whatsapp com Ia | USD 250 - 500 · 29 propostas | 06/12 19:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-mvp-de-assistente-financeiro-integrado-ao-whatsapp-com-ia) |
 | 95% | Workana | Desenvolvimento de Plataforma Saas de Gestao de Viagens com Ia e Integracoes | USD 250 - 500 · 29 propostas | 06/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-gestao-de-viagens-com-ia-e-integracoes) |
