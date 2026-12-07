@@ -91,6 +91,8 @@ func NewLinkedInProvider(state StateStore, known map[string]bool) *LinkedInProvi
 			{"júnior tecnologia", "Curitiba, Paraná, Brasil"},
 			{"front end júnior", "Brazil"},
 			{"back end júnior", "Brazil"},
+			{"segurança da informação júnior", "Brazil"},
+			{"cibersegurança júnior", "Brazil"},
 		},
 		pause:     linkedinPause,
 		baseURL:   linkedinSearchURL,

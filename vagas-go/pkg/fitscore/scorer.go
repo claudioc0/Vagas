@@ -21,6 +21,14 @@ var (
 
 	// Casa nomes inteiros (sem \b, que não lida com acentos em Go): evita falsos positivos
 	// como "Presidente Prudente" para "pr" ou "Espírito Santo" para "sp".
+	// Cibersegurança: aceita só vagas de entrada de fato (ver securityRejection)
+	reSecurityTitle = regexp.MustCompile(`(?i)(ciberseguran[cç]a|cyber\s*(security|seguran[cç]a)|(redes|infraestrutura|infra)\s+e\s+seguran[cç]a|seguran[cç]a\s+e\s+(redes|infraestrutura)|seguran[cç]a\s+(da\s+informa[cç][aã]o|cibern[eé]tica|de\s+redes?|ofensiva|defensiva|digital|de\s+ti|de\s+endpoints?)|information\s+security|security\s+(analyst|engineer|operations|specialist)|\bsoc\b|blue\s+team|\bappsec\b|\binfosec\b|\bsiem\b)`)
+	reSecurityEntry = regexp.MustCompile(`(?i)(\bn1\b|n[ií]vel\s+(1|i)\b)`)
+	reSecurityAbove = regexp.MustCompile(`(?i)(\bn[23]\b|n[ií]vel\s+(2|3|ii|iii)\b)`)
+	// Exigências que não cabem numa vaga de entrada (certificações avançadas, áreas ofensivas/forenses)
+	reSecurityAdvanced = regexp.MustCompile(`(?i)(\b(cissp|cism|cisa|crisc|ccsp|oscp|osce|oswe|osep|gpen|gcih|gcfa|giac|ccie)\b|engenharia\s+reversa|reverse\s+engineering|an[aá]lise\s+de\s+malware|malware\s+analysis|forense|forensics|red\s+team|threat\s+hunting|desenvolvimento\s+de\s+exploits?|experi[eê]ncia\s+(comprovada|s[oó]lida|vasta|ampla))`)
+	reSecurityShortYears = regexp.MustCompile(`(?i)(at[eé]|[01]\s*(a|-|à))\s*2\s*anos`)
+
 	reCuritibaRegion = regexp.MustCompile(`(?i)(^|[^\p{L}])(curitiba|pinhais|s[aã]o\s+jos[eé]\s+dos\s+pinhais|colombo|arauc[aá]ria|fazenda\s+rio\s+grande|campo\s+largo|almirante\s+tamandar[eé]|paran[aá]|pr)($|[^\p{L}])`)
 
 	techKeywords = []struct {
@@ -87,6 +95,36 @@ func tierBRejection(job *domain.Job, title, desc, loc string) string {
 	return ""
 }
 
+// Conhecimentos de base pedidos numa vaga de segurança de entrada
+var securityKeywords = []struct {
+	Pattern *regexp.Regexp
+	Points  int
+	Tag     string
+}{
+	{regexp.MustCompile(`(?i)\blinux\b`), 5, "Linux"},
+	{regexp.MustCompile(`(?i)(tcp/ip|protocolos?\s+de\s+rede|\bredes\b|networking|firewall)`), 5, "Redes"},
+	{regexp.MustCompile(`(?i)(endpoint|\bedr\b|\bxdr\b|antiv[ií]rus)`), 5, "Endpoint"},
+}
+
+// securityRejection devolve o motivo para descartar uma vaga de segurança, ou "" se ela é de entrada.
+func securityRejection(title, desc string, isJr bool) string {
+	if reSecurityAbove.MatchString(title) {
+		return "Segurança: nível acima de N1"
+	}
+	if !isJr && !reSecurityEntry.MatchString(title) {
+		return "Segurança: vaga sem nível Júnior/Trainee/N1 declarado"
+	}
+	if m := reSecurityAdvanced.FindString(desc); m != "" {
+		return "Segurança: exige conhecimento avançado (" + m + ")"
+	}
+	for _, m := range reYears.FindAllStringSubmatch(desc, -1) {
+		if n, err := strconv.Atoi(m[1]); err == nil && n >= 2 && n <= 30 && !(n == 2 && reSecurityShortYears.MatchString(desc)) {
+			return "Segurança: exige " + m[1] + "+ anos de experiência"
+		}
+	}
+	return ""
+}
+
 // Evaluate calcula o FitScore (0 a 100) e a justificativa para uma vaga
 func Evaluate(job *domain.Job) (int, string, []string) {
 	if job.Seniority == domain.SeniorityFreelance {
@@ -118,13 +156,23 @@ func Evaluate(job *domain.Job) (int, string, []string) {
 		return 0, "Vaga afirmativa ou exclusiva para grupos específicos", nil
 	}
 
-	// 5. Bloqueio de áreas não-core dev
-	if reNonCoreTech.MatchString(title) {
+	// 5. Cibersegurança tem regras próprias: "redes" ou "infraestrutura" no título são esperados,
+	// mas a vaga precisa ser de entrada de fato
+	isSec := reSecurityTitle.MatchString(title)
+	if isSec {
+		if reason := securityRejection(title, desc, isJr); reason != "" {
+			return 0, reason, nil
+		}
+		isJr, tierB = true, false
+	}
+
+	// 6. Bloqueio de áreas não-core dev
+	if !isSec && reNonCoreTech.MatchString(title) {
 		return 0, "Área não-core dev/tech (operações/suporte/elétrico/administrativo)", nil
 	}
 
-	// 6. Confirmação de ser Core Tech
-	if !reCoreTech.MatchString(title) {
+	// 7. Confirmação de ser Core Tech
+	if !isSec && !reCoreTech.MatchString(title) {
 		return 0, "Título não corresponde a Core Tech/Software/Dados", nil
 	}
 
@@ -154,6 +202,16 @@ func Evaluate(job *domain.Job) (int, string, []string) {
 		if kw.Pattern.MatchString(fullText) {
 			score += kw.Points
 			tags = append(tags, kw.Tag)
+		}
+	}
+
+	if isSec {
+		tags = append(tags, "Cibersegurança")
+		for _, kw := range securityKeywords {
+			if kw.Pattern.MatchString(fullText) {
+				score += kw.Points
+				tags = append(tags, kw.Tag)
+			}
 		}
 	}
 

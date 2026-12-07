@@ -53,6 +53,7 @@ func NewCathoProvider() *CathoProvider {
 			"qa-junior",
 			"devops-junior",
 			"trainee-ti",
+			"analista-de-seguranca-da-informacao-junior",
 		},
 		cities: []string{"", "curitiba-pr"},
 	}

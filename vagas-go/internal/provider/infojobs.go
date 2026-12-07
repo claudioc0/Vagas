@@ -48,6 +48,7 @@ func NewInfoJobsProvider() *InfoJobsProvider {
 			"desenvolvedor-junior", "programador-junior", "analista-de-sistemas-junior",
 			"analista-desenvolvedor-junior", "engenheiro-de-software-junior", "full-stack-junior",
 			"front-end-junior", "back-end-junior", "analista-de-dados-junior", "trainee-ti",
+			"analista-de-seguranca-da-informacao-junior",
 		},
 	}
 }

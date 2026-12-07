@@ -78,6 +78,8 @@ func NewGupyProvider() *GupyProvider {
 			"qa junior",
 			"devops junior",
 			"seguranca da informacao junior",
+			"analista soc junior",
+			"ciberseguranca junior",
 			"desenvolvedor mobile junior",
 			"desenvolvedor javascript junior",
 			"desenvolvedor react junior",

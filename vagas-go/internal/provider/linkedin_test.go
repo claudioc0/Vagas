@@ -230,10 +230,11 @@ func TestLinkedInRecovers(t *testing.T) {
 func TestLinkedInBatchRotation(t *testing.T) {
 	p := NewLinkedInProvider(nil, nil)
 	seen := map[string]bool{}
-	for slot := 0; slot < 4; slot++ {
+	cycles := (len(p.queries) + linkedinPerRun - 1) / linkedinPerRun
+	for slot := 0; slot < cycles; slot++ {
 		p.now = func() time.Time { return time.Unix(int64(slot)*900, 0) }
 		batch := p.currentBatch()
-		if len(batch) != linkedinPerRun {
+		if len(batch) == 0 || len(batch) > linkedinPerRun {
 			t.Fatalf("lote %d com %d consultas", slot, len(batch))
 		}
 		for _, q := range batch {

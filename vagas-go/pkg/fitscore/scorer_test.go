@@ -65,6 +65,18 @@ func TestEvaluate(t *testing.T) {
 		mustBeZero    bool
 	}{
 		{"Junior Data Scientist remoto", domain.Job{Title: "Junior Data Scientist", Company: "X", Location: "Brasil", Modality: domain.ModalityRemote}, 0, false},
+		{"SOC N1 remoto", domain.Job{Title: "Analista de SOC N1", Company: "X", Location: "Brasil", Modality: domain.ModalityRemote, Description: "Conhecimento em Linux, TCP/IP e antivírus"}, 0, false},
+		{"Seguranca de redes Jr", domain.Job{Title: "Analista de Segurança de Redes Júnior", Company: "X", Location: "Brasil", Modality: domain.ModalityRemote, Description: "Firewall e protocolos de rede"}, 0, false},
+		{"Seguranca 1 a 2 anos ok", domain.Job{Title: "Analista de Cibersegurança Jr", Company: "X", Location: "Brasil", Modality: domain.ModalityRemote, Description: "De 1 a 2 anos de experiência em TI"}, 0, false},
+		{"Seguranca sem nivel fora", domain.Job{Title: "Analista de Segurança da Informação", Company: "X", Location: "Brasil", Modality: domain.ModalityRemote, Description: "Sem experiência"}, 0, true},
+		{"Infra e seguranca Jr", domain.Job{Title: "Analista de Infraestrutura e Segurança Júnior", Company: "X", Location: "Brasil", Modality: domain.ModalityRemote}, 0, false},
+		{"Cyber seguranca Jr", domain.Job{Title: "Analista Júnior de Cyber Segurança", Company: "X", Location: "Brasil", Modality: domain.ModalityRemote}, 0, false},
+		{"Seguranca patrimonial fora", domain.Job{Title: "Auxiliar de Segurança Patrimonial Júnior", Company: "X", Location: "Brasil", Modality: domain.ModalityRemote}, 0, true},
+		{"SOC N2 fora", domain.Job{Title: "Analista SOC N2", Company: "X", Location: "Brasil", Modality: domain.ModalityRemote}, 0, true},
+		{"Seguranca Jr com OSCP fora", domain.Job{Title: "Analista de Segurança da Informação Júnior", Company: "X", Location: "Brasil", Modality: domain.ModalityRemote, Description: "Desejável OSCP"}, 0, true},
+		{"Seguranca Jr com 3 anos fora", domain.Job{Title: "Cybersecurity Analyst Junior", Company: "X", Location: "Brasil", Modality: domain.ModalityRemote, Description: "3 years of experience"}, 0, true},
+		{"Seguranca Jr hibrida SP fora", domain.Job{Title: "Analista de SOC Júnior", Company: "X", Location: "São Paulo, São Paulo", Modality: domain.ModalityHybrid}, 0, true},
+		{"Seguranca do trabalho fora", domain.Job{Title: "Técnico de Segurança do Trabalho Júnior", Company: "X", Location: "Brasil", Modality: domain.ModalityRemote}, 0, true},
 		{"Analista de Sistemas Junior remoto", domain.Job{Title: "Analista de Sistemas Junior", Company: "X", Location: "Brasil", Modality: domain.ModalityRemote}, 0, false},
 		{"Trainee TI remoto", domain.Job{Title: "Trainee | Tecnologia da Informação (TI)", Company: "X", Modality: domain.ModalityRemote}, 0, false},
 		{"Advogado Junior continua fora", domain.Job{Title: "Advogado(a) Junior - Direito Digital", Company: "X", Modality: domain.ModalityRemote}, 0, true},

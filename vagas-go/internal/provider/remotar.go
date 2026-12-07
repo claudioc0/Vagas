@@ -53,6 +53,8 @@ func NewRemotarProvider() *RemotarProvider {
 			"seguranca da informacao junior",
 			"desenvolvedor mobile junior",
 			"javascript junior",
+			"ciberseguranca junior",
+			"soc junior",
 			"react junior",
 			"node junior",
 			"java junior",
