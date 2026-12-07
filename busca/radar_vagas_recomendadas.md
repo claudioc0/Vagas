@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 07/12/2026 às 17:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4298 vagas | **Elegíveis (Score >= 60):** 145 vagas
+> **Última Atualização:** 07/12/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4302 vagas | **Elegíveis (Score >= 60):** 145 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Workana | Desenvolvimento de automacao inteligente para atendimento no Instagram | USD 250 - 500 · 23 propostas | 07/12 17:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-para-atendimento-no-instagram) |
+| 65% | Workana | Desenvolvimento de automacao inteligente para atendimento no Instagram | USD 250 - 500 · 24 propostas | 07/12 17:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-para-atendimento-no-instagram) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 500 - 1.000 · 30 propostas | 07/12 10:57 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-11) |
 | 60% | Workana | Desenvolvimento de Projeto de Edição e Aprimoramento de Fotografias com Inteligência Artificial | USD 100 - 250 · 25 propostas | 06/12 23:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-projeto-de-edicao-e-aprimoramento-de-fotografias-com-inteligencia-artificial) |
 | 70% | 99Freelas | Agentes de IA para automações em empresas | Orçamento não informado · 25 propostas | 06/12 21:19 | [Ver projeto](https://www.99freelas.com.br/project/agentes-de-ia-para-automacoes-em-empresas-803436) |
