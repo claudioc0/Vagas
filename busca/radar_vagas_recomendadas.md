@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 08/12/2026 às 15:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4574 vagas | **Elegíveis (Score >= 60):** 149 vagas
+> **Última Atualização:** 08/12/2026 às 15:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4575 vagas | **Elegíveis (Score >= 60):** 149 vagas
 
 ---
 
@@ -91,8 +91,6 @@
 | 70% | Workana | Desenvolvimento de automacao web para consulta de veiculos no site do Detran | USD 250 - 500 · 29 propostas | 05/12 20:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-web-para-consulta-de-veiculos-no-site-do-detran) |
 | 55% | Workana | Desenvolvimento de Plataforma Inteligente de Credito com App e Web | USD 500 - 1.000 · 29 propostas | 05/12 20:08 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-inteligente-de-credito-com-app-e-web) |
 | 70% | Workana | Desenvolvimento de Plataforma Web Empresarial com Inteligencia Artificial | USD 100 - 250 · 30 propostas | 05/12 15:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-empresarial-com-inteligencia-artificial) |
-| 80% | 99Freelas | Automação Facebook + WhatsApp com IA | Orçamento não informado · 1 propostas | 05/12 15:23 | [Ver projeto](https://www.99freelas.com.br/project/automacao-facebook-whatsapp-com-ia-803266) |
-| 70% | 99Freelas | Automação de Facebook e WhatsApp com IA | Orçamento não informado · 28 propostas | 05/12 15:23 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-facebook-e-whatsapp-com-ia-803266) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
