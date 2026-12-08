@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 08/12/2026 às 13:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4555 vagas | **Elegíveis (Score >= 60):** 148 vagas
+> **Última Atualização:** 08/12/2026 às 13:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4557 vagas | **Elegíveis (Score >= 60):** 148 vagas
 
 ---
 
@@ -92,7 +92,6 @@
 | 70% | Workana | Desenvolvimento de Plataforma Web Empresarial com Inteligencia Artificial | USD 100 - 250 · 30 propostas | 05/12 15:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-empresarial-com-inteligencia-artificial) |
 | 80% | 99Freelas | Automação Facebook + WhatsApp com IA | Orçamento não informado · 1 propostas | 05/12 15:23 | [Ver projeto](https://www.99freelas.com.br/project/automacao-facebook-whatsapp-com-ia-803266) |
 | 70% | 99Freelas | Automação de Facebook e WhatsApp com IA | Orçamento não informado · 28 propostas | 05/12 15:23 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-facebook-e-whatsapp-com-ia-803266) |
-| 70% | Workana | Desenvolvimento de Sistema Web Robusto para Gestão de Projetos e Contratos Municipais | Más de USD 3.000 · pagamento verificado · 30 propostas | 05/12 13:44 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-robusto-para-gestao-de-projetos-e-contratos-municipais) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
