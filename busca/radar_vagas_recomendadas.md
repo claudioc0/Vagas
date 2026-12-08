@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 08/12/2026 às 20:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4661 vagas | **Elegíveis (Score >= 60):** 153 vagas
+> **Última Atualização:** 08/12/2026 às 20:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4665 vagas | **Elegíveis (Score >= 60):** 153 vagas
 
 ---
 
@@ -90,7 +90,6 @@
 | 55% | Workana | Desenvolvimento de site de portfólio profissional e moderno | USD 250 - 500 · 29 propostas | 06/12 03:35 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-site-de-portfolio-profissional-e-moderno) |
 | 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 100 - 250 · 30 propostas | 05/12 22:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-16) |
 | 70% | Workana | Desenvolvimento de automacao web para consulta de veiculos no site do Detran | USD 250 - 500 · 29 propostas | 05/12 20:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-web-para-consulta-de-veiculos-no-site-do-detran) |
-| 55% | Workana | Desenvolvimento de Plataforma Inteligente de Credito com App e Web | USD 500 - 1.000 · 29 propostas | 05/12 20:08 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-inteligente-de-credito-com-app-e-web) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
