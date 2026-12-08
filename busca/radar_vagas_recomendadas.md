@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 08/12/2026 às 19:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4651 vagas | **Elegíveis (Score >= 60):** 152 vagas
+> **Última Atualização:** 08/12/2026 às 19:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4653 vagas | **Elegíveis (Score >= 60):** 153 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | Workana | Desenvolvedor Full-Stack para Software de Prontuário Eletrônico e Gravação de Teleconsultas | USD 100 - 250 · 16 propostas | 08/12 19:09 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-para-software-de-prontuario-eletronico-e-gravacao-de-teleconsultas) |
+| 65% | Workana | Desenvolvedor Full-Stack para Software de Prontuário Eletrônico e Gravação de Teleconsultas | USD 100 - 250 · 27 propostas | 08/12 19:09 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-para-software-de-prontuario-eletronico-e-gravacao-de-teleconsultas) |
 | 65% | 99Freelas | Robô RPA Integra+ integrado diretamento ao banco de dados | Orçamento não informado · 7 propostas | 08/12 14:11 | [Ver projeto](https://www.99freelas.com.br/project/robo-rpa-integra-integrado-diretamento-ao-banco-de-dados-803822) |
 | 70% | Workana | Desenvolvedor Full Stack para Evolução de Crm de Veículos Pesados | USD 1.000 - 3.000 · 24 propostas | 08/12 10:52 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-para-evolucao-de-crm-de-veiculos-pesados) |
 | 55% | Workana | Finalização, otimização e publicação de aplicativo multiplataforma. | USD 500 - 1.000 · 28 propostas | 07/12 23:38 | [Ver projeto](https://www.workana.com/job/finalizacao-otimizacao-e-publicacao-de-aplicativo-multiplataforma) |
