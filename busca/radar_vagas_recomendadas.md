@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 08/12/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4424 vagas | **Elegíveis (Score >= 60):** 147 vagas
+> **Última Atualização:** 08/12/2026 às 00:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4432 vagas | **Elegíveis (Score >= 60):** 147 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Workana | Finalização, otimização e publicação de aplicativo multiplataforma. | USD 500 - 1.000 · 22 propostas | 07/12 23:38 | [Ver projeto](https://www.workana.com/job/finalizacao-otimizacao-e-publicacao-de-aplicativo-multiplataforma) |
+| 55% | Workana | Finalização, otimização e publicação de aplicativo multiplataforma. | USD 500 - 1.000 · 28 propostas | 07/12 23:38 | [Ver projeto](https://www.workana.com/job/finalizacao-otimizacao-e-publicacao-de-aplicativo-multiplataforma) |
 | 65% | Workana | Desenvolvimento de automacao inteligente para atendimento no Instagram | USD 250 - 500 · 24 propostas | 07/12 17:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-para-atendimento-no-instagram) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 500 - 1.000 · 30 propostas | 07/12 10:57 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-11) |
 | 60% | Workana | Desenvolvimento de Projeto de Edição e Aprimoramento de Fotografias com Inteligência Artificial | USD 100 - 250 · 25 propostas | 06/12 23:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-projeto-de-edicao-e-aprimoramento-de-fotografias-com-inteligencia-artificial) |
