@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 08/12/2026 às 22:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4692 vagas | **Elegíveis (Score >= 60):** 153 vagas
+> **Última Atualização:** 08/12/2026 às 22:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4694 vagas | **Elegíveis (Score >= 60):** 153 vagas
 
 ---
 
@@ -88,7 +88,6 @@
 | 70% | Freelancer.com | Preserve Character Fidelity Across ChatGPT Versions | USD 250–750 (fixo) · 22 propostas | 06/12 04:06 | [Ver projeto](https://www.freelancer.com/projects/ai-chatbot-development/Preserve-Character-Fidelity-Across) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 30 propostas | 06/12 03:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-9) |
 | 55% | Workana | Desenvolvimento de site de portfólio profissional e moderno | USD 250 - 500 · 29 propostas | 06/12 03:35 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-site-de-portfolio-profissional-e-moderno) |
-| 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 100 - 250 · 30 propostas | 05/12 22:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-16) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
