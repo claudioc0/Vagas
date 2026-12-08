@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 08/12/2026 às 08:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4499 vagas | **Elegíveis (Score >= 60):** 147 vagas
+> **Última Atualização:** 08/12/2026 às 09:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4502 vagas | **Elegíveis (Score >= 60):** 147 vagas
 
 ---
 
@@ -94,7 +94,6 @@
 | 70% | Workana | Desenvolvimento de Sistema Web Robusto para Gestão de Projetos e Contratos Municipais | Más de USD 3.000 · pagamento verificado · 30 propostas | 05/12 13:44 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-robusto-para-gestao-de-projetos-e-contratos-municipais) |
 | 65% | Freelancer.com | Professional Website Revamp With Automations | USD 30–250 (fixo) · 0 propostas | 05/12 13:30 | [Ver projeto](https://www.freelancer.com/projects/graphic-design/Professional-Website-Revamp-With) |
 | 55% | 99Freelas | Configuração de Agente Secretário Familiar por Áudio no WhatsApp (n8n + Sup | Orçamento não informado · 30 propostas | 05/12 12:28 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-de-agente-secretario-familiar-por-audio-no-whatsapp-n8n-sup-803232) |
-| 60% | Freelancer.com | React Native + React Audit App with Geo-Fencing (Android, iOS, Web) – Software Houses Only – Working App by 12 December 2026, Fixed Price | USD 750–1500 (fixo) · 15 propostas | 05/12 08:57 | [Ver projeto](https://www.freelancer.com/projects/react-native/React-Native-React-Audit-App) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
