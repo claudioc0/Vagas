@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 18:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4960 vagas | **Elegíveis (Score >= 60):** 160 vagas
+> **Última Atualização:** 09/12/2026 às 18:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4965 vagas | **Elegíveis (Score >= 60):** 160 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento | USD 100 - 250 · 20 propostas | 09/12 18:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-2) |
 | 75% | 99Freelas | Automatização da criação de conteúdo com IA | Orçamento não informado · 18 propostas | 09/12 17:18 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-da-criacao-de-conteudo-com-ia-804148) |
 | 60% | 99Freelas | Desenvolvimento de sistema de assistência inteligente com IA e voz | Orçamento não informado · 28 propostas | 09/12 13:05 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-de-assistencia-inteligente-com-ia-e-voz-804072) |
 | 75% | 99Freelas | Automação diária de dados comerciais com IA e dashboard | Orçamento não informado · 16 propostas | 09/12 12:10 | [Ver projeto](https://www.99freelas.com.br/project/automacao-diaria-de-dados-comerciais-com-ia-e-dashboard-804049) |
