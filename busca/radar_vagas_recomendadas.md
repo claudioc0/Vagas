@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 18:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4952 vagas | **Elegíveis (Score >= 60):** 160 vagas
+> **Última Atualização:** 09/12/2026 às 18:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4960 vagas | **Elegíveis (Score >= 60):** 160 vagas
 
 ---
 
@@ -83,7 +83,6 @@
 | 70% | 99Freelas | Agentes de IA para automações em empresas | Orçamento não informado · 25 propostas | 06/12 21:19 | [Ver projeto](https://www.99freelas.com.br/project/agentes-de-ia-para-automacoes-em-empresas-803436) |
 | 75% | Workana | Desenvolvimento de Mvp de assistente financeiro integrado ao Whatsapp com Ia | USD 250 - 500 · 29 propostas | 06/12 19:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-mvp-de-assistente-financeiro-integrado-ao-whatsapp-com-ia) |
 | 95% | Workana | Desenvolvimento de Plataforma Saas de Gestao de Viagens com Ia e Integracoes | USD 250 - 500 · 29 propostas | 06/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-gestao-de-viagens-com-ia-e-integracoes) |
-| 65% | Workana | Desenvolvimento de Aplicativo Saas Omnichannel Mobile Ios e Android | USD 250 - 500 · 30 propostas | 06/12 18:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-saas-omnichannel-mobile-ios-e-android) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
