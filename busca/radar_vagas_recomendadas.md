@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 18:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4975 vagas | **Elegíveis (Score >= 60):** 160 vagas
+> **Última Atualização:** 09/12/2026 às 19:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4980 vagas | **Elegíveis (Score >= 60):** 162 vagas
 
 ---
 
@@ -9,6 +9,8 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | datascience-br | [Recife - Híbrido] AI Engineer Jr. · Python & AI Agents na hsnlabs | Remoto | `Python, SQL, Docker, IA/LLM, Git` | [Candidatar-se](https://github.com/datascience-br/vagas/issues/213) |
+| **100%** | backend-br | [Recife - Híbrido] AI Engineer Jr. · Python & AI Agents na hsnlabs | Híbrido | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12507) |
 | **100%** | Datum TI | Pessoa Analista de Dados Júnior | Remoto | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://datum.jobs.recrut.ai/job/1LD8BQ?utm_source=remotar) |
 | **100%** | Bask Health | Junior Full Stack Engineer, Merchant Tools | Remoto | `React, TypeScript, Node.js, SQL` | [Candidatar-se](https://jobs.workable.com/view/mGmacJXiMtsPeF3XE7aWNZ/remote-junior-full-stack-engineer%2C-merchant-tools-in-brazil-at-bask-health?utm_source=remotar) |
 | **100%** | Bask Health | Junior Full Stack Engineer | Remoto | `React, TypeScript, Node.js, SQL` | [Candidatar-se](https://jobs.workable.com/view/uchApyf7RwQ4wx8dXeHhcN/remote-junior-full-stack-engineer-in-brazil-at-bask-health?utm_source=remotar) |
@@ -57,8 +59,6 @@
 | **85%** | BIP Brasil | Pessoa Desenvolvedora de IA/RPA  - Junior | Remoto | `IA/LLM` | [Candidatar-se](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ3ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 | **85%** | Leega Consultoria | Analista Programador Júnior (.NET e Python) | Remoto | `Python` | [Candidatar-se](https://leega.gupy.io/job/eyJqb2JJZCI6MTI5MDUxMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 | **85%** | Canals | Junior Software Engineer | Remoto | `IA/LLM` | [Candidatar-se](https://jobs.ashbyhq.com/canals/f5be2674-0d4b-406d-bc29-be5e657b8ac5?utm_source=remotar) |
-| **85%** | BIP Brasil | Pessoa Desenvolvedora de IA/RPA - Júnior | Remoto | `IA/LLM` | [Candidatar-se](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ3ODAsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
-| **85%** | Dataside | Engenheiro de Dados Azure Júnior - Remoto | Remoto | `SQL, Git` | [Candidatar-se](https://dataside.inhire.app/vagas/56dc86fa-bb79-4fd0-9786-23e852f191b0/engenheiro-de-dados-azure-junior-remoto) |
 
 ---
 
