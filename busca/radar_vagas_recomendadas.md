@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 23:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5042 vagas | **Elegíveis (Score >= 60):** 164 vagas
+> **Última Atualização:** 09/12/2026 às 23:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5045 vagas | **Elegíveis (Score >= 60):** 165 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | 99Freelas | Automação de atendimento e agendamento via WhatsApp para clínicas | Orçamento não informado · 19 propostas | 09/12 23:14 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-atendimento-e-agendamento-via-whatsapp-para-clinicas-804251) |
 | 85% | Workana | Desenvolvimento de assistente virtual com inteligencia artificial para atendimento no Whatsapp | USD 100 - 250 · 29 propostas | 09/12 20:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-assistente-virtual-com-inteligencia-artificial-para-atendimento-no-whatsapp) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 29 propostas | 09/12 19:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-12) |
 | 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento | USD 100 - 250 · 25 propostas | 09/12 18:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-2) |
@@ -82,7 +83,6 @@
 | 55% | Workana | Finalização, otimização e publicação de aplicativo multiplataforma. | USD 500 - 1.000 · 28 propostas | 07/12 23:38 | [Ver projeto](https://www.workana.com/job/finalizacao-otimizacao-e-publicacao-de-aplicativo-multiplataforma) |
 | 65% | Workana | Desenvolvimento de automacao inteligente para atendimento no Instagram | USD 250 - 500 · 24 propostas | 07/12 17:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-para-atendimento-no-instagram) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 500 - 1.000 · 30 propostas | 07/12 10:57 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-11) |
-| 60% | Workana | Desenvolvimento de Projeto de Edição e Aprimoramento de Fotografias com Inteligência Artificial | USD 100 - 250 · 25 propostas | 06/12 23:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-projeto-de-edicao-e-aprimoramento-de-fotografias-com-inteligencia-artificial) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
