@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 13:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4857 vagas | **Elegíveis (Score >= 60):** 155 vagas
+> **Última Atualização:** 09/12/2026 às 13:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4864 vagas | **Elegíveis (Score >= 60):** 155 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | 99Freelas | Desenvolvimento de sistema de assistência inteligente com IA e voz | Orçamento não informado · 28 propostas | 09/12 13:05 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-de-assistencia-inteligente-com-ia-e-voz-804072) |
 | 75% | 99Freelas | Automação diária de dados comerciais com IA e dashboard | Orçamento não informado · 16 propostas | 09/12 12:10 | [Ver projeto](https://www.99freelas.com.br/project/automacao-diaria-de-dados-comerciais-com-ia-e-dashboard-804049) |
 | 70% | Workana | Desenvolvimento de Atendente com Inteligencia Artificial para Whatsapp em Clinica Odontologica | USD 100 - 250 · 23 propostas | 09/12 12:03 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-atendente-com-inteligencia-artificial-para-whatsapp-em-clinica-odontologica) |
 | 70% | Freelancer.com | Autonomous Drone World Model Development | USD 250–750 (fixo) · 29 propostas | 09/12 04:18 | [Ver projeto](https://www.freelancer.com/projects/autonomous-ai/Autonomous-Drone-World-Model-Development) |
