@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 11:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4821 vagas | **Elegíveis (Score >= 60):** 155 vagas
+> **Última Atualização:** 09/12/2026 às 11:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4825 vagas | **Elegíveis (Score >= 60):** 155 vagas
 
 ---
 
@@ -84,7 +84,6 @@
 | 90% | Workana | Desenvolvimento de Aplicativo de Gestao de Tarefas com Inteligencia Artificial | USD 100 - 250 · 16 propostas | 06/12 17:58 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-gestao-de-tarefas-com-inteligencia-artificial) |
 | 80% | Workana | Desenvolvimento de assistente virtual com inteligencia artificial para atendimento | USD 100 - 250 · 16 propostas | 06/12 17:29 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-assistente-virtual-com-inteligencia-artificial-para-atendimento) |
 | 80% | Workana | Desenvolvimento de Plataforma Juridica com Inteligencia Artificial | USD 100 - 250 · 16 propostas | 06/12 14:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-juridica-com-inteligencia-artificial-1) |
-| 60% | Workana | Finalização e Otimização de Sistema Web e Aplicativo Mobile para Gestão de Contratos | USD 100 - 250 · 30 propostas | 06/12 11:26 | [Ver projeto](https://www.workana.com/job/finalizacao-e-otimizacao-de-sistema-web-e-aplicativo-mobile-para-gestao-de-contratos) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
