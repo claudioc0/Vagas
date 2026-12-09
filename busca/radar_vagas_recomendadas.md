@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 14:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4887 vagas | **Elegíveis (Score >= 60):** 155 vagas
+> **Última Atualização:** 09/12/2026 às 15:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4888 vagas | **Elegíveis (Score >= 60):** 155 vagas
 
 ---
 
@@ -86,7 +86,6 @@
 | 90% | Freelancer.com | GoHighLevel CRM AI for Real Estate | USD 750–1500 (fixo) · 0 propostas | 06/12 18:00 | [Ver projeto](https://www.freelancer.com/projects/go-high-level/GoHighLevel-CRM-for-Real-Estate-40853337) |
 | 90% | Workana | Desenvolvimento de Aplicativo de Gestao de Tarefas com Inteligencia Artificial | USD 100 - 250 · 16 propostas | 06/12 17:58 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-gestao-de-tarefas-com-inteligencia-artificial) |
 | 80% | Workana | Desenvolvimento de assistente virtual com inteligencia artificial para atendimento | USD 100 - 250 · 16 propostas | 06/12 17:29 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-assistente-virtual-com-inteligencia-artificial-para-atendimento) |
-| 80% | Workana | Desenvolvimento de Plataforma Juridica com Inteligencia Artificial | USD 100 - 250 · 16 propostas | 06/12 14:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-juridica-com-inteligencia-artificial-1) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
