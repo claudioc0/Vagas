@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 18:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4965 vagas | **Elegíveis (Score >= 60):** 160 vagas
+> **Última Atualização:** 09/12/2026 às 18:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4975 vagas | **Elegíveis (Score >= 60):** 160 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 75% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento | USD 100 - 250 · 20 propostas | 09/12 18:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-2) |
+| 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento | USD 100 - 250 · 25 propostas | 09/12 18:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-2) |
 | 75% | 99Freelas | Automatização da criação de conteúdo com IA | Orçamento não informado · 18 propostas | 09/12 17:18 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-da-criacao-de-conteudo-com-ia-804148) |
 | 60% | 99Freelas | Desenvolvimento de sistema de assistência inteligente com IA e voz | Orçamento não informado · 28 propostas | 09/12 13:05 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-de-assistencia-inteligente-com-ia-e-voz-804072) |
 | 75% | 99Freelas | Automação diária de dados comerciais com IA e dashboard | Orçamento não informado · 16 propostas | 09/12 12:10 | [Ver projeto](https://www.99freelas.com.br/project/automacao-diaria-de-dados-comerciais-com-ia-e-dashboard-804049) |
@@ -83,7 +83,6 @@
 | 60% | Workana | Desenvolvimento de Projeto de Edição e Aprimoramento de Fotografias com Inteligência Artificial | USD 100 - 250 · 25 propostas | 06/12 23:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-projeto-de-edicao-e-aprimoramento-de-fotografias-com-inteligencia-artificial) |
 | 70% | 99Freelas | Agentes de IA para automações em empresas | Orçamento não informado · 25 propostas | 06/12 21:19 | [Ver projeto](https://www.99freelas.com.br/project/agentes-de-ia-para-automacoes-em-empresas-803436) |
 | 75% | Workana | Desenvolvimento de Mvp de assistente financeiro integrado ao Whatsapp com Ia | USD 250 - 500 · 29 propostas | 06/12 19:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-mvp-de-assistente-financeiro-integrado-ao-whatsapp-com-ia) |
-| 95% | Workana | Desenvolvimento de Plataforma Saas de Gestao de Viagens com Ia e Integracoes | USD 250 - 500 · 29 propostas | 06/12 18:37 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-gestao-de-viagens-com-ia-e-integracoes) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
