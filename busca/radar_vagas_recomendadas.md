@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 20:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5013 vagas | **Elegíveis (Score >= 60):** 164 vagas
+> **Última Atualização:** 09/12/2026 às 20:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5020 vagas | **Elegíveis (Score >= 60):** 164 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 90% | Workana | Desenvolvimento de assistente virtual com inteligencia artificial para atendimento no Whatsapp | USD 100 - 250 · 13 propostas | 09/12 20:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-assistente-virtual-com-inteligencia-artificial-para-atendimento-no-whatsapp) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 29 propostas | 09/12 19:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-12) |
 | 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento | USD 100 - 250 · 25 propostas | 09/12 18:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-2) |
 | 75% | 99Freelas | Automatização da criação de conteúdo com IA | Orçamento não informado · 18 propostas | 09/12 17:18 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-da-criacao-de-conteudo-com-ia-804148) |
