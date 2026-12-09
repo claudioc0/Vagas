@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 17:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4935 vagas | **Elegíveis (Score >= 60):** 157 vagas
+> **Última Atualização:** 09/12/2026 às 17:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4943 vagas | **Elegíveis (Score >= 60):** 159 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | Bask Health | Junior Full Stack Engineer, Merchant Tools | Remoto | `React, TypeScript, Node.js, SQL` | [Candidatar-se](https://jobs.workable.com/view/mGmacJXiMtsPeF3XE7aWNZ/remote-junior-full-stack-engineer%2C-merchant-tools-in-brazil-at-bask-health?utm_source=remotar) |
 | **100%** | Bask Health | Junior Full Stack Engineer | Remoto | `React, TypeScript, Node.js, SQL` | [Candidatar-se](https://jobs.workable.com/view/uchApyf7RwQ4wx8dXeHhcN/remote-junior-full-stack-engineer-in-brazil-at-bask-health?utm_source=remotar) |
 | **100%** | Sigma Software Group | Junior Data Engineer | Remoto | `Python, SQL, IA/LLM` | [Candidatar-se](https://jobs.smartrecruiters.com/SigmaSoftware2/744000164575110-junior-data-engineer?utm_source=remotar) |
 | **100%** | SoftExpert | Engenheiro(a) de Software Júnior | Remoto | `Python, Node.js, SQL, IA/LLM` | [Candidatar-se](https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI5NjY5OTYsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
@@ -58,7 +59,6 @@
 | **85%** | BIP Brasil | Pessoa Desenvolvedora de IA/RPA - Júnior | Remoto | `IA/LLM` | [Candidatar-se](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ3ODAsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **85%** | Dataside | Engenheiro de Dados Azure Júnior - Remoto | Remoto | `SQL, Git` | [Candidatar-se](https://dataside.inhire.app/vagas/56dc86fa-bb79-4fd0-9786-23e852f191b0/engenheiro-de-dados-azure-junior-remoto) |
 | **85%** | Quality Digital | Pessoa Desenvolvedora Júnior Golang | Remoto | `Go` | [Candidatar-se](https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4Njk0MjcsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
-| **85%** | It4us | Pentester Júnior | Remoto | `IA/LLM` | [Candidatar-se](https://it4us-trial.inhire.app/vagas/6ecb6110-0973-4591-b950-88e5ffb58ac1/pentester-junior) |
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | 99Freelas | Automatização da criação de conteúdo com IA | Orçamento não informado · 18 propostas | 09/12 17:18 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-da-criacao-de-conteudo-com-ia-804148) |
 | 60% | 99Freelas | Desenvolvimento de sistema de assistência inteligente com IA e voz | Orçamento não informado · 28 propostas | 09/12 13:05 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-de-assistencia-inteligente-com-ia-e-voz-804072) |
 | 75% | 99Freelas | Automação diária de dados comerciais com IA e dashboard | Orçamento não informado · 16 propostas | 09/12 12:10 | [Ver projeto](https://www.99freelas.com.br/project/automacao-diaria-de-dados-comerciais-com-ia-e-dashboard-804049) |
 | 70% | Workana | Desenvolvimento de Atendente com Inteligencia Artificial para Whatsapp em Clinica Odontologica | USD 100 - 250 · 23 propostas | 09/12 12:03 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-atendente-com-inteligencia-artificial-para-whatsapp-em-clinica-odontologica) |
@@ -85,7 +86,6 @@
 | 65% | Workana | Desenvolvimento de Aplicativo Saas Omnichannel Mobile Ios e Android | USD 250 - 500 · 30 propostas | 06/12 18:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-saas-omnichannel-mobile-ios-e-android) |
 | 90% | Freelancer.com | GoHighLevel CRM AI for Real Estate | USD 750–1500 (fixo) · 0 propostas | 06/12 18:00 | [Ver projeto](https://www.freelancer.com/projects/go-high-level/GoHighLevel-CRM-for-Real-Estate-40853337) |
 | 90% | Workana | Desenvolvimento de Aplicativo de Gestao de Tarefas com Inteligencia Artificial | USD 100 - 250 · 16 propostas | 06/12 17:58 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-gestao-de-tarefas-com-inteligencia-artificial) |
-| 80% | Workana | Desenvolvimento de assistente virtual com inteligencia artificial para atendimento | USD 100 - 250 · 16 propostas | 06/12 17:29 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-assistente-virtual-com-inteligencia-artificial-para-atendimento) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
