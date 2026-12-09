@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 08:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4801 vagas | **Elegíveis (Score >= 60):** 153 vagas
+> **Última Atualização:** 09/12/2026 às 08:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4806 vagas | **Elegíveis (Score >= 60):** 155 vagas
 
 ---
 
@@ -23,6 +23,7 @@
 | **100%** | Yandeh | Desenvolvedor de Software Full Stack Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://yandeh.inhire.app/vagas/1a963223-260a-4242-bbb7-f53dd801d760/desenvolvedor-de-software-full-stack-junior) |
 | **100%** | Vericode | Desenvolvedor(a) Full Stack Júnior – Node.js - React Native | Remoto | `React, TypeScript, Node.js, IA/LLM` | [Candidatar-se](https://vericode.inhire.app/vagas/30547dcf-a40a-4904-8f21-eb4ec63cde34/desenvolvedora-full-stack-junior-nodejs-or-react-native) |
 | **100%** | backend-br | [Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12493) |
+| **95%** | THS Tecnologia | CIENTISTA DE DADOS JÚNIOR - 100% HOME OFFICE | Remoto | `Python, SQL` | [Candidatar-se](https://www.linkedin.com/jobs/view/4500229925) |
 | **95%** | AMcom | Analista de Dados Júnior | Remoto | `Python, SQL` | [Candidatar-se](https://amcom.inhire.app/vagas/ccb95a84-feb5-460b-91ae-7ef4e625d541/pessoa-analista-de-dados-junior) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497869089) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497857676) |
@@ -33,6 +34,7 @@
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497854829) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497865080) |
 | **95%** | Oportunidades | ANALISTA DE DADOS JUNIOR | Remoto | `Python, SQL` | [Candidatar-se](https://bancorbras.gupy.io/job/eyJqb2JJZCI6MTI4NDgzOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
+| **90%** | Digisystem | Desenvolvedor Backend Junior | Indefinido | `Node.js, SQL, Docker, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4500202423) |
 | **90%** | Capgemini | Data Scientist (Customer & Agent Solutions) | Remoto | `Python, SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4487808956/?) |
 | **90%** | TOTVS Curitiba | Desenvolvedor Junior | Presencial | `SQL, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4496136245) |
 | **90%** | StarShip Aceleradora | Desenvolvedor - Analista Sistemas IA Claude Code | Remoto | `Python, IA/LLM` | [Candidatar-se](https://gabyreisrh.abler.com.br/vagas/desenvolvedor-analista-sistemas-ia-claude-code-855417?utm_source=remotar) |
@@ -57,8 +59,6 @@
 | **85%** | Quality Digital | Pessoa Desenvolvedora Júnior Golang | Remoto | `Go` | [Candidatar-se](https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4Njk0MjcsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **85%** | It4us | Pentester Júnior | Remoto | `IA/LLM` | [Candidatar-se](https://it4us-trial.inhire.app/vagas/6ecb6110-0973-4591-b950-88e5ffb58ac1/pentester-junior) |
 | **85%** | KPMG | Analista de IA Junior - Aplicada ao Mercado Financeiro | Remoto | `IA/LLM` | [Candidatar-se](https://kpmg.inhire.app/vagas/e63d02d2-3044-4b1a-976b-eb8a097329b8/analista-de-ia-junior-aplicada-ao-mercado-financeiro) |
-| **85%** | Fast2Mine | Analista de Testes e Qualidade Júnior | Remoto | `Python` | [Candidatar-se](https://fast2mine.vagas.solides.com.br/vaga/951758?origem=remotar) |
-| **85%** | BIP Brasil | Desenvolvedor Full Stack Júnior | Remoto | `IA/LLM` | [Candidatar-se](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ4NDksInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 
 ---
 
