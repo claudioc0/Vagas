@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4929 vagas | **Elegíveis (Score >= 60):** 155 vagas
+> **Última Atualização:** 09/12/2026 às 17:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4935 vagas | **Elegíveis (Score >= 60):** 157 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | Bask Health | Junior Full Stack Engineer | Remoto | `React, TypeScript, Node.js, SQL` | [Candidatar-se](https://jobs.workable.com/view/uchApyf7RwQ4wx8dXeHhcN/remote-junior-full-stack-engineer-in-brazil-at-bask-health?utm_source=remotar) |
 | **100%** | Sigma Software Group | Junior Data Engineer | Remoto | `Python, SQL, IA/LLM` | [Candidatar-se](https://jobs.smartrecruiters.com/SigmaSoftware2/744000164575110-junior-data-engineer?utm_source=remotar) |
 | **100%** | SoftExpert | Engenheiro(a) de Software Júnior | Remoto | `Python, Node.js, SQL, IA/LLM` | [Candidatar-se](https://softexpert.gupy.io/job/eyJqb2JJZCI6MTI5NjY5OTYsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **100%** | Geekhunter | Desenvolvedor Java/Kotlin Júnior | Remoto | `SQL, Docker, IA/LLM, Git` | [Candidatar-se](https://www.geekhunter.com/pt/ntt-data/jobs/desenvolvedor-java-kotlin-junior-1?utm_source=remotar) |
@@ -58,7 +59,6 @@
 | **85%** | Dataside | Engenheiro de Dados Azure Júnior - Remoto | Remoto | `SQL, Git` | [Candidatar-se](https://dataside.inhire.app/vagas/56dc86fa-bb79-4fd0-9786-23e852f191b0/engenheiro-de-dados-azure-junior-remoto) |
 | **85%** | Quality Digital | Pessoa Desenvolvedora Júnior Golang | Remoto | `Go` | [Candidatar-se](https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4Njk0MjcsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **85%** | It4us | Pentester Júnior | Remoto | `IA/LLM` | [Candidatar-se](https://it4us-trial.inhire.app/vagas/6ecb6110-0973-4591-b950-88e5ffb58ac1/pentester-junior) |
-| **85%** | KPMG | Analista de IA Junior - Aplicada ao Mercado Financeiro | Remoto | `IA/LLM` | [Candidatar-se](https://kpmg.inhire.app/vagas/e63d02d2-3044-4b1a-976b-eb8a097329b8/analista-de-ia-junior-aplicada-ao-mercado-financeiro) |
 
 ---
 
