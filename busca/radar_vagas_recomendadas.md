@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 17:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 4943 vagas | **Elegíveis (Score >= 60):** 159 vagas
+> **Última Atualização:** 09/12/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 4951 vagas | **Elegíveis (Score >= 60):** 160 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | Datum TI | Pessoa Analista de Dados Júnior | Remoto | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://datum.jobs.recrut.ai/job/1LD8BQ?utm_source=remotar) |
 | **100%** | Bask Health | Junior Full Stack Engineer, Merchant Tools | Remoto | `React, TypeScript, Node.js, SQL` | [Candidatar-se](https://jobs.workable.com/view/mGmacJXiMtsPeF3XE7aWNZ/remote-junior-full-stack-engineer%2C-merchant-tools-in-brazil-at-bask-health?utm_source=remotar) |
 | **100%** | Bask Health | Junior Full Stack Engineer | Remoto | `React, TypeScript, Node.js, SQL` | [Candidatar-se](https://jobs.workable.com/view/uchApyf7RwQ4wx8dXeHhcN/remote-junior-full-stack-engineer-in-brazil-at-bask-health?utm_source=remotar) |
 | **100%** | Sigma Software Group | Junior Data Engineer | Remoto | `Python, SQL, IA/LLM` | [Candidatar-se](https://jobs.smartrecruiters.com/SigmaSoftware2/744000164575110-junior-data-engineer?utm_source=remotar) |
@@ -58,7 +59,6 @@
 | **85%** | Canals | Junior Software Engineer | Remoto | `IA/LLM` | [Candidatar-se](https://jobs.ashbyhq.com/canals/f5be2674-0d4b-406d-bc29-be5e657b8ac5?utm_source=remotar) |
 | **85%** | BIP Brasil | Pessoa Desenvolvedora de IA/RPA - Júnior | Remoto | `IA/LLM` | [Candidatar-se](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ3ODAsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **85%** | Dataside | Engenheiro de Dados Azure Júnior - Remoto | Remoto | `SQL, Git` | [Candidatar-se](https://dataside.inhire.app/vagas/56dc86fa-bb79-4fd0-9786-23e852f191b0/engenheiro-de-dados-azure-junior-remoto) |
-| **85%** | Quality Digital | Pessoa Desenvolvedora Júnior Golang | Remoto | `Go` | [Candidatar-se](https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4Njk0MjcsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 
 ---
 
