@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 10/12/2026 às 18:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5329 vagas | **Elegíveis (Score >= 60):** 166 vagas
+> **Última Atualização:** 10/12/2026 às 18:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5334 vagas | **Elegíveis (Score >= 60):** 166 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 70% | 99Freelas | Automação de WhatsApp com IA (texto e áudio), Google Agenda e Planilhas | Orçamento não informado · 25 propostas | 10/12 18:37 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-whatsapp-com-ia-texto-e-audio-google-agenda-e-planilhas-804438) |
 | 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento no Whatsapp | USD 250 - 500 · 29 propostas | 10/12 16:51 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-no-whatsapp-13) |
 | 65% | 99Freelas | Integração com eSocial e download automático de XMLs | Orçamento não informado · 28 propostas | 10/12 13:10 | [Ver projeto](https://www.99freelas.com.br/project/integracao-com-esocial-e-download-automatico-de-xmls-804354) |
 | 70% | 99Freelas | Script em Python para jogar automaticamente um jogo idle na web | Orçamento não informado · 4 propostas | 10/12 12:19 | [Ver projeto](https://www.99freelas.com.br/project/script-em-python-para-jogar-automaticamente-um-jogo-idle-na-web-804343) |
