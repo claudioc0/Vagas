@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 10/12/2026 às 01:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5074 vagas | **Elegíveis (Score >= 60):** 165 vagas
+> **Última Atualização:** 10/12/2026 às 02:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5077 vagas | **Elegíveis (Score >= 60):** 166 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | Lojas Quero-Quero S.A. | Engenheiro(a) de Dados Junior | Remoto | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4500490569) |
 | **100%** | datascience-br | [Recife - Híbrido] AI Engineer Jr. · Python & AI Agents na hsnlabs | Remoto | `Python, SQL, Docker, IA/LLM, Git` | [Candidatar-se](https://github.com/datascience-br/vagas/issues/213) |
 | **100%** | backend-br | [Recife - Híbrido] AI Engineer Jr. · Python & AI Agents na hsnlabs | Híbrido | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12507) |
 | **100%** | Datum TI | Pessoa Analista de Dados Júnior | Remoto | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://datum.jobs.recrut.ai/job/1LD8BQ?utm_source=remotar) |
@@ -58,7 +59,6 @@
 | **85%** | Grupo SysMap | Engenheiro de Dados JR | Remoto | `IA/LLM` | [Candidatar-se](https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5MTY0ODksInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **85%** | BIP Brasil | Pessoa Desenvolvedora de IA/RPA  - Junior | Remoto | `IA/LLM` | [Candidatar-se](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ3ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 | **85%** | Leega Consultoria | Analista Programador Júnior (.NET e Python) | Remoto | `Python` | [Candidatar-se](https://leega.gupy.io/job/eyJqb2JJZCI6MTI5MDUxMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
-| **85%** | Canals | Junior Software Engineer | Remoto | `IA/LLM` | [Candidatar-se](https://jobs.ashbyhq.com/canals/f5be2674-0d4b-406d-bc29-be5e657b8ac5?utm_source=remotar) |
 
 ---
 
