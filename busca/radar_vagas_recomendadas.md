@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 10/12/2026 às 20:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5351 vagas | **Elegíveis (Score >= 60):** 166 vagas
+> **Última Atualização:** 10/12/2026 às 20:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5368 vagas | **Elegíveis (Score >= 60):** 168 vagas
 
 ---
 
@@ -29,6 +29,7 @@
 | **100%** | Yandeh | Desenvolvedor de Software Full Stack Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://yandeh.inhire.app/vagas/1a963223-260a-4242-bbb7-f53dd801d760/desenvolvedor-de-software-full-stack-junior) |
 | **100%** | Vericode | Desenvolvedor(a) Full Stack Júnior – Node.js - React Native | Remoto | `React, TypeScript, Node.js, IA/LLM` | [Candidatar-se](https://vericode.inhire.app/vagas/30547dcf-a40a-4904-8f21-eb4ec63cde34/desenvolvedora-full-stack-junior-nodejs-or-react-native) |
 | **100%** | backend-br | [Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12493) |
+| **95%** | Nava Tech for Business | Desenvolvedor Fullstack Java/Angular - Junior | Remoto | `TypeScript, SQL, Git` | [Candidatar-se](https://www.geekhunter.com.br/nava-technology-for-business-1/jobs/desenvolvedor-fullstack-java-angular---junior-1) |
 | **95%** | THS Tecnologia | CIENTISTA DE DADOS JÚNIOR - 100% HOME OFFICE | Remoto | `Python, SQL` | [Candidatar-se](https://www.linkedin.com/jobs/view/4500229925) |
 | **95%** | AMcom | Analista de Dados Júnior | Remoto | `Python, SQL` | [Candidatar-se](https://amcom.inhire.app/vagas/ccb95a84-feb5-460b-91ae-7ef4e625d541/pessoa-analista-de-dados-junior) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497869089) |
@@ -44,6 +45,7 @@
 | **90%** | Capgemini | Data Scientist (Customer & Agent Solutions) | Remoto | `Python, SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4487808956/?) |
 | **90%** | TOTVS Curitiba | Desenvolvedor Junior | Presencial | `SQL, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4496136245) |
 | **90%** | StarShip Aceleradora | Desenvolvedor - Analista Sistemas IA Claude Code | Remoto | `Python, IA/LLM` | [Candidatar-se](https://gabyreisrh.abler.com.br/vagas/desenvolvedor-analista-sistemas-ia-claude-code-855417?utm_source=remotar) |
+| **85%** | dtLabs | Desenvolvedor Backend Python Júnior – APIs e Sistemas Embarcados | Remoto | `Python` | [Candidatar-se](https://dtlabs.inhire.app/vagas/3672b807-c4f8-49dd-99df-08fd4e667091/desenvolvedora-backend-python-junior-apis-e-sistemas-embarcados) |
 | **85%** | AMcom | Pessoa Analista de Dados Júnior | Indefinido | `Python, SQL` | [Candidatar-se](https://www.linkedin.com/jobs/view/4498456118) |
 | **85%** | Quality Digital | Pessoa Desenvolvedora Jr Golang | Remoto | `Go` | [Candidatar-se](https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4Njk0MjcsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **85%** | ABC Fitness | Desenvolvedor Backend Jr | Remoto | `SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4480746305) |
@@ -57,8 +59,6 @@
 | **85%** | Dock | Software Engineer Junior | Remoto | `Go` | [Candidatar-se](https://dock.inhire.app/vagas/22b71f01-87d2-42fa-bef9-385d0a399665/software-engineer-junior) |
 | **85%** | AZ Tecnologia em Gestão | Desenvolvedor(a) Fullstack Júnior | Remoto | `IA/LLM` | [Candidatar-se](https://aztecnologia.vagas.solides.com.br/vaga/957052?origem=remotar) |
 | **85%** | Grupo SysMap | Engenheiro de Dados JR | Remoto | `IA/LLM` | [Candidatar-se](https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5MTY0ODksInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
-| **85%** | BIP Brasil | Pessoa Desenvolvedora de IA/RPA  - Junior | Remoto | `IA/LLM` | [Candidatar-se](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDQ3ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
-| **85%** | Leega Consultoria | Analista Programador Júnior (.NET e Python) | Remoto | `Python` | [Candidatar-se](https://leega.gupy.io/job/eyJqb2JJZCI6MTI5MDUxMjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 
 ---
 
