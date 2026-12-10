@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 10/12/2026 às 10:45 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 10/12/2026 às 11:00 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 5125 vagas | **Elegíveis (Score >= 60):** 166 vagas
 
 ---
@@ -84,7 +84,6 @@
 | 70% | Workana | Desenvolvedor Full Stack para Evolução de Crm de Veículos Pesados | USD 1.000 - 3.000 · 24 propostas | 08/12 10:52 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-para-evolucao-de-crm-de-veiculos-pesados) |
 | 55% | Workana | Finalização, otimização e publicação de aplicativo multiplataforma. | USD 500 - 1.000 · 28 propostas | 07/12 23:38 | [Ver projeto](https://www.workana.com/job/finalizacao-otimizacao-e-publicacao-de-aplicativo-multiplataforma) |
 | 65% | Workana | Desenvolvimento de automacao inteligente para atendimento no Instagram | USD 250 - 500 · 24 propostas | 07/12 17:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-para-atendimento-no-instagram) |
-| 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 500 - 1.000 · 30 propostas | 07/12 10:57 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-11) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
