@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 09/12/2026 às 23:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5048 vagas | **Elegíveis (Score >= 60):** 165 vagas
+> **Última Atualização:** 10/12/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5049 vagas | **Elegíveis (Score >= 60):** 165 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | 99Freelas | Automação de atendimento e agendamento via WhatsApp para clínicas | Orçamento não informado · 19 propostas | 09/12 23:14 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-atendimento-e-agendamento-via-whatsapp-para-clinicas-804251) |
+| 55% | 99Freelas | Automação de atendimento e agendamento via WhatsApp para clínicas | Orçamento não informado · 23 propostas | 09/12 23:14 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-atendimento-e-agendamento-via-whatsapp-para-clinicas-804251) |
 | 85% | Workana | Desenvolvimento de assistente virtual com inteligencia artificial para atendimento no Whatsapp | USD 100 - 250 · 29 propostas | 09/12 20:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-assistente-virtual-com-inteligencia-artificial-para-atendimento-no-whatsapp) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 29 propostas | 09/12 19:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-12) |
 | 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento | USD 100 - 250 · 25 propostas | 09/12 18:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-2) |
