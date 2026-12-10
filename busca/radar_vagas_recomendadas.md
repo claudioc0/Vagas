@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 10/12/2026 às 09:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5121 vagas | **Elegíveis (Score >= 60):** 166 vagas
+> **Última Atualização:** 10/12/2026 às 09:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5122 vagas | **Elegíveis (Score >= 60):** 166 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | 99Freelas | Automação da oficina, ultilizando claude e n8 | Orçamento não informado · 25 propostas | 10/12 05:10 | [Ver projeto](https://www.99freelas.com.br/project/automacao-da-oficina-ultilizando-claude-e-n8-804299) |
+| 70% | 99Freelas | Automação da oficina, ultilizando claude e n8 | Orçamento não informado · 27 propostas | 10/12 05:10 | [Ver projeto](https://www.99freelas.com.br/project/automacao-da-oficina-ultilizando-claude-e-n8-804299) |
 | 55% | Workana | Desenvolvimento de fluxos de atendimento automatizado e integracao | USD 100 - 250 · 28 propostas | 10/12 02:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-fluxos-de-atendimento-automatizado-e-integracao) |
 | 55% | 99Freelas | Automação de atendimento e agendamento via WhatsApp para clínicas | Orçamento não informado · 23 propostas | 09/12 23:14 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-atendimento-e-agendamento-via-whatsapp-para-clinicas-804251) |
 | 85% | Workana | Desenvolvimento de assistente virtual com inteligencia artificial para atendimento no Whatsapp | USD 100 - 250 · 29 propostas | 09/12 20:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-assistente-virtual-com-inteligencia-artificial-para-atendimento-no-whatsapp) |
