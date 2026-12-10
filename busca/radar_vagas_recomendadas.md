@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 10/12/2026 às 13:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5165 vagas | **Elegíveis (Score >= 60):** 166 vagas
+> **Última Atualização:** 10/12/2026 às 13:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5174 vagas | **Elegíveis (Score >= 60):** 166 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | 99Freelas | Integração com eSocial e download automático de XMLs | Orçamento não informado · 13 propostas | 10/12 13:10 | [Ver projeto](https://www.99freelas.com.br/project/integracao-com-esocial-e-download-automatico-de-xmls-804354) |
+| 65% | 99Freelas | Integração com eSocial e download automático de XMLs | Orçamento não informado · 28 propostas | 10/12 13:10 | [Ver projeto](https://www.99freelas.com.br/project/integracao-com-esocial-e-download-automatico-de-xmls-804354) |
 | 70% | 99Freelas | Script em Python para jogar automaticamente um jogo idle na web | Orçamento não informado · 4 propostas | 10/12 12:19 | [Ver projeto](https://www.99freelas.com.br/project/script-em-python-para-jogar-automaticamente-um-jogo-idle-na-web-804343) |
 | 60% | Workana | Desenvolvimento de Portal de Empregos Online com Assistente de Ia | USD 100 - 250 · 25 propostas | 10/12 11:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-portal-de-empregos-online-com-assistente-de-ia) |
 | 70% | 99Freelas | Automação da oficina, ultilizando claude e n8 | Orçamento não informado · 27 propostas | 10/12 05:10 | [Ver projeto](https://www.99freelas.com.br/project/automacao-da-oficina-ultilizando-claude-e-n8-804299) |
