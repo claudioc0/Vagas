@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 10/12/2026 às 12:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5141 vagas | **Elegíveis (Score >= 60):** 166 vagas
+> **Última Atualização:** 10/12/2026 às 12:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5146 vagas | **Elegíveis (Score >= 60):** 166 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 70% | 99Freelas | Script em Python para jogar automaticamente um jogo idle na web | Orçamento não informado · 4 propostas | 10/12 12:19 | [Ver projeto](https://www.99freelas.com.br/project/script-em-python-para-jogar-automaticamente-um-jogo-idle-na-web-804343) |
 | 60% | Workana | Desenvolvimento de Portal de Empregos Online com Assistente de Ia | USD 100 - 250 · 25 propostas | 10/12 11:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-portal-de-empregos-online-com-assistente-de-ia) |
 | 70% | 99Freelas | Automação da oficina, ultilizando claude e n8 | Orçamento não informado · 27 propostas | 10/12 05:10 | [Ver projeto](https://www.99freelas.com.br/project/automacao-da-oficina-ultilizando-claude-e-n8-804299) |
 | 55% | Workana | Desenvolvimento de fluxos de atendimento automatizado e integracao | USD 100 - 250 · 28 propostas | 10/12 02:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-fluxos-de-atendimento-automatizado-e-integracao) |
