@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 10/12/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5273 vagas | **Elegíveis (Score >= 60):** 166 vagas
+> **Última Atualização:** 10/12/2026 às 17:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5283 vagas | **Elegíveis (Score >= 60):** 166 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento no Whatsapp | USD 250 - 500 · 23 propostas | 10/12 16:51 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-no-whatsapp-13) |
+| 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento no Whatsapp | USD 250 - 500 · 26 propostas | 10/12 16:51 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-no-whatsapp-13) |
 | 65% | 99Freelas | Integração com eSocial e download automático de XMLs | Orçamento não informado · 28 propostas | 10/12 13:10 | [Ver projeto](https://www.99freelas.com.br/project/integracao-com-esocial-e-download-automatico-de-xmls-804354) |
 | 70% | 99Freelas | Script em Python para jogar automaticamente um jogo idle na web | Orçamento não informado · 4 propostas | 10/12 12:19 | [Ver projeto](https://www.99freelas.com.br/project/script-em-python-para-jogar-automaticamente-um-jogo-idle-na-web-804343) |
 | 60% | Workana | Desenvolvimento de Portal de Empregos Online com Assistente de Ia | USD 100 - 250 · 25 propostas | 10/12 11:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-portal-de-empregos-online-com-assistente-de-ia) |
@@ -87,7 +87,6 @@
 | 65% | 99Freelas | Robô RPA Integra+ integrado diretamento ao banco de dados | Orçamento não informado · 7 propostas | 08/12 14:11 | [Ver projeto](https://www.99freelas.com.br/project/robo-rpa-integra-integrado-diretamento-ao-banco-de-dados-803822) |
 | 70% | Workana | Desenvolvedor Full Stack para Evolução de Crm de Veículos Pesados | USD 1.000 - 3.000 · 24 propostas | 08/12 10:52 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-para-evolucao-de-crm-de-veiculos-pesados) |
 | 55% | Workana | Finalização, otimização e publicação de aplicativo multiplataforma. | USD 500 - 1.000 · 28 propostas | 07/12 23:38 | [Ver projeto](https://www.workana.com/job/finalizacao-otimizacao-e-publicacao-de-aplicativo-multiplataforma) |
-| 65% | Workana | Desenvolvimento de automacao inteligente para atendimento no Instagram | USD 250 - 500 · 24 propostas | 07/12 17:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-para-atendimento-no-instagram) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
