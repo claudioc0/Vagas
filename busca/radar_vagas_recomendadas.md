@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 11/12/2026 às 17:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5588 vagas | **Elegíveis (Score >= 60):** 169 vagas
+> **Última Atualização:** 11/12/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5595 vagas | **Elegíveis (Score >= 60):** 170 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | Workana | Plataforma Saas para Gestão de Viagens | USD 500 - 1.000 · pagamento verificado · 30 propostas | 11/12 17:34 | [Ver projeto](https://www.workana.com/job/plataforma-saas-para-gestao-de-viagens) |
 | 60% | Workana | Desenvolvimento de Plataforma Saas de Gestão de Viagens Corporativas | USD 250 - 500 · 19 propostas | 11/12 15:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-gestao-de-viagens-corporativas) |
 | 65% | 99Freelas | AUTOMAÇÃO DE BOT NO TELEGRAM | Orçamento não informado · 0 propostas | 11/12 14:53 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-bot-no-telegram-804615) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 26 propostas | 11/12 13:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-13) |
