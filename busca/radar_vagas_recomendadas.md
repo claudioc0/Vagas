@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 11/12/2026 às 14:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5547 vagas | **Elegíveis (Score >= 60):** 169 vagas
+> **Última Atualização:** 11/12/2026 às 15:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5551 vagas | **Elegíveis (Score >= 60):** 169 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | 99Freelas | AUTOMAÇÃO DE BOT NO TELEGRAM | Orçamento não informado · 0 propostas | 11/12 14:53 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-bot-no-telegram-804615) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 26 propostas | 11/12 13:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-13) |
 | 60% | Freelancer.com | Build Solana Token Launchpad Platform | USD 30–250 (fixo) · 20 propostas | 11/12 13:29 | [Ver projeto](https://www.freelancer.com/projects/solana/Build-Solana-Token-Launchpad-Platform) |
 | 70% | 99Freelas | Automação WhatsApp com IA (n8n) para Cotação de Autopeças | Orçamento não informado · 29 propostas | 11/12 13:06 | [Ver projeto](https://www.99freelas.com.br/project/automacao-whatsapp-com-ia-n8n-para-cotacao-de-autopecas-804595) |
