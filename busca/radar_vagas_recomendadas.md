@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 11/12/2026 às 11:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5499 vagas | **Elegíveis (Score >= 60):** 169 vagas
+> **Última Atualização:** 11/12/2026 às 11:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5502 vagas | **Elegíveis (Score >= 60):** 169 vagas
 
 ---
 
@@ -68,9 +68,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 75% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento no Facebook | USD 100 - 250 · 11 propostas | 11/12 05:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-no-facebook) |
+| 75% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento no Facebook | USD 100 - 250 · 13 propostas | 11/12 05:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-no-facebook) |
 | 70% | 99Freelas | Desenvolvimento e treinamento de agente de IA integrado ao Kommo CRM | Orçamento não informado · 30 propostas | 11/12 03:58 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-e-treinamento-de-agente-de-ia-integrado-ao-kommo-crm-804543) |
-| 65% | Workana | Desenvolvimento de plataforma de ensino de ingles com professores de inteligencia artificial | USD 100 - 250 · 13 propostas | 11/12 03:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-ensino-de-ingles-com-professores-de-inteligencia-artificial) |
+| 65% | Workana | Desenvolvimento de plataforma de ensino de ingles com professores de inteligencia artificial | USD 100 - 250 · 15 propostas | 11/12 03:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-ensino-de-ingles-com-professores-de-inteligencia-artificial) |
 | 80% | Freelancer.com | Build Mobile and Web Job App in iraq | USD 5000–10000 (fixo) · 0 propostas | 10/12 22:15 | [Ver projeto](https://www.freelancer.com/projects/mobile-app-development/Build-Mobile-Web-Job-App) |
 | 70% | 99Freelas | Automação de WhatsApp com IA (texto e áudio), Google Agenda e Planilhas | Orçamento não informado · 25 propostas | 10/12 18:37 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-whatsapp-com-ia-texto-e-audio-google-agenda-e-planilhas-804438) |
 | 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento no Whatsapp | USD 250 - 500 · 29 propostas | 10/12 16:51 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-no-whatsapp-13) |
