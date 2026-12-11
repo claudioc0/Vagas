@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 11/12/2026 às 21:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5667 vagas | **Elegíveis (Score >= 60):** 171 vagas
+> **Última Atualização:** 11/12/2026 às 21:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5669 vagas | **Elegíveis (Score >= 60):** 171 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 55% | 99Freelas | Desenvolvimento de plataforma EAD completa | Orçamento não informado · 25 propostas | 11/12 21:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-plataforma-ead-completa-804706) |
 | 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 100 - 250 · 21 propostas | 11/12 20:47 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-19) |
 | 65% | Workana | Plataforma Saas para Gestão de Viagens | USD 500 - 1.000 · pagamento verificado · 30 propostas | 11/12 17:34 | [Ver projeto](https://www.workana.com/job/plataforma-saas-para-gestao-de-viagens) |
 | 60% | Workana | Desenvolvimento de Plataforma Saas de Gestão de Viagens Corporativas | USD 250 - 500 · 19 propostas | 11/12 15:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-gestao-de-viagens-corporativas) |
@@ -97,7 +98,6 @@
 | 60% | 99Freelas | Desenvolvimento de sistema de assistência inteligente com IA e voz | Orçamento não informado · 28 propostas | 09/12 13:05 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-de-assistencia-inteligente-com-ia-e-voz-804072) |
 | 75% | 99Freelas | Automação diária de dados comerciais com IA e dashboard | Orçamento não informado · 16 propostas | 09/12 12:10 | [Ver projeto](https://www.99freelas.com.br/project/automacao-diaria-de-dados-comerciais-com-ia-e-dashboard-804049) |
 | 70% | Workana | Desenvolvimento de Atendente com Inteligencia Artificial para Whatsapp em Clinica Odontologica | USD 100 - 250 · 23 propostas | 09/12 12:03 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-atendente-com-inteligencia-artificial-para-whatsapp-em-clinica-odontologica) |
-| 70% | Freelancer.com | Autonomous Drone World Model Development | USD 250–750 (fixo) · 29 propostas | 09/12 04:18 | [Ver projeto](https://www.freelancer.com/projects/autonomous-ai/Autonomous-Drone-World-Model-Development) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
