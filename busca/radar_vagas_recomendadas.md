@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 11/12/2026 às 04:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5441 vagas | **Elegíveis (Score >= 60):** 168 vagas
+> **Última Atualização:** 11/12/2026 às 04:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5442 vagas | **Elegíveis (Score >= 60):** 168 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | 99Freelas | Desenvolvimento e treinamento de agente de IA integrado ao Kommo CRM | Orçamento não informado · 18 propostas | 11/12 03:58 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-e-treinamento-de-agente-de-ia-integrado-ao-kommo-crm-804543) |
 | 70% | Workana | Desenvolvimento de plataforma de ensino de ingles com professores de inteligencia artificial | USD 100 - 250 · 10 propostas | 11/12 03:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-ensino-de-ingles-com-professores-de-inteligencia-artificial) |
 | 80% | Freelancer.com | Build Mobile and Web Job App in iraq | USD 5000–10000 (fixo) · 0 propostas | 10/12 22:15 | [Ver projeto](https://www.freelancer.com/projects/mobile-app-development/Build-Mobile-Web-Job-App) |
 | 70% | 99Freelas | Automação de WhatsApp com IA (texto e áudio), Google Agenda e Planilhas | Orçamento não informado · 25 propostas | 10/12 18:37 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-whatsapp-com-ia-texto-e-audio-google-agenda-e-planilhas-804438) |
