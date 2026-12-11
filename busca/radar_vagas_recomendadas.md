@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 11/12/2026 às 13:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5521 vagas | **Elegíveis (Score >= 60):** 169 vagas
+> **Última Atualização:** 11/12/2026 às 13:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5526 vagas | **Elegíveis (Score >= 60):** 169 vagas
 
 ---
 
@@ -68,10 +68,11 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 70% | 99Freelas | Automação WhatsApp com IA (n8n) para Cotação de Autopeças | Orçamento não informado · 29 propostas | 11/12 13:06 | [Ver projeto](https://www.99freelas.com.br/project/automacao-whatsapp-com-ia-n8n-para-cotacao-de-autopecas-804595) |
 | 75% | 99Freelas | Site comparador de preços de materiais odontológicos | Orçamento não informado · 27 propostas | 11/12 11:48 | [Ver projeto](https://www.99freelas.com.br/project/site-comparador-de-precos-de-materiais-odontologicos-804575) |
 | 65% | Workana | Desenvolvimento de automação de mensagens para atendimento no Whatsapp | USD 250 - 500 · 26 propostas | 11/12 11:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-mensagens-para-atendimento-no-whatsapp) |
 | 70% | 99Freelas | Ativar a chave da API do Gemini em backend Node/Express (server.ts) | Orçamento não informado · 24 propostas | 11/12 11:28 | [Ver projeto](https://www.99freelas.com.br/project/ativar-a-chave-da-api-do-gemini-em-backend-node-express-server-ts-804571) |
-| 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento no Facebook | USD 100 - 250 · 22 propostas | 11/12 05:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-no-facebook) |
+| 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento no Facebook | USD 100 - 250 · 29 propostas | 11/12 05:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-no-facebook) |
 | 70% | 99Freelas | Desenvolvimento e treinamento de agente de IA integrado ao Kommo CRM | Orçamento não informado · 30 propostas | 11/12 03:58 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-e-treinamento-de-agente-de-ia-integrado-ao-kommo-crm-804543) |
 | 60% | Workana | Desenvolvimento de plataforma de ensino de ingles com professores de inteligencia artificial | USD 100 - 250 · 22 propostas | 11/12 03:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-ensino-de-ingles-com-professores-de-inteligencia-artificial) |
 | 80% | Freelancer.com | Build Mobile and Web Job App in iraq | USD 5000–10000 (fixo) · 0 propostas | 10/12 22:15 | [Ver projeto](https://www.freelancer.com/projects/mobile-app-development/Build-Mobile-Web-Job-App) |
