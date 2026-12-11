@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 11/12/2026 às 19:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5626 vagas | **Elegíveis (Score >= 60):** 170 vagas
+> **Última Atualização:** 11/12/2026 às 19:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5631 vagas | **Elegíveis (Score >= 60):** 170 vagas
 
 ---
 
@@ -97,7 +97,6 @@
 | 75% | 99Freelas | Automação diária de dados comerciais com IA e dashboard | Orçamento não informado · 16 propostas | 09/12 12:10 | [Ver projeto](https://www.99freelas.com.br/project/automacao-diaria-de-dados-comerciais-com-ia-e-dashboard-804049) |
 | 70% | Workana | Desenvolvimento de Atendente com Inteligencia Artificial para Whatsapp em Clinica Odontologica | USD 100 - 250 · 23 propostas | 09/12 12:03 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-atendente-com-inteligencia-artificial-para-whatsapp-em-clinica-odontologica) |
 | 70% | Freelancer.com | Autonomous Drone World Model Development | USD 250–750 (fixo) · 29 propostas | 09/12 04:18 | [Ver projeto](https://www.freelancer.com/projects/autonomous-ai/Autonomous-Drone-World-Model-Development) |
-| 65% | Workana | Desenvolvedor Full-Stack para Software de Prontuário Eletrônico e Gravação de Teleconsultas | USD 100 - 250 · 27 propostas | 08/12 19:09 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-para-software-de-prontuario-eletronico-e-gravacao-de-teleconsultas) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
