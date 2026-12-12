@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 12/12/2026 às 05:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5734 vagas | **Elegíveis (Score >= 60):** 171 vagas
+> **Última Atualização:** 12/12/2026 às 05:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5737 vagas | **Elegíveis (Score >= 60):** 171 vagas
 
 ---
 
@@ -68,7 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 80% | Workana | Desenvolvimento de Plataforma Iot com Esp32 e Bluetooth Ble | USD 250 - 500 · 6 propostas | 12/12 02:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-iot-com-esp32-e-bluetooth-ble) |
+| 60% | Freelancer.com | Multilingual AI Writing Tools Integration | USD 250–750 (fixo) · 21 propostas | 12/12 05:42 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Multilingual-Writing-Tools-Integration) |
+| 80% | Workana | Desenvolvimento de Plataforma Iot com Esp32 e Bluetooth Ble | USD 250 - 500 · 7 propostas | 12/12 02:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-iot-com-esp32-e-bluetooth-ble) |
 | 60% | 99Freelas | Robô de automação de sinais | Orçamento não informado · 14 propostas | 12/12 01:34 | [Ver projeto](https://www.99freelas.com.br/project/robo-de-automacao-de-sinais-804736) |
 | 65% | 99Freelas | Automacao predial com Home Assistant | Orçamento não informado · 4 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
 | 55% | 99Freelas | Automação predial com Home Assistant | Orçamento não informado · 23 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
@@ -97,7 +98,6 @@
 | 55% | 99Freelas | Automação de atendimento e agendamento via WhatsApp para clínicas | Orçamento não informado · 23 propostas | 09/12 23:14 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-atendimento-e-agendamento-via-whatsapp-para-clinicas-804251) |
 | 85% | Workana | Desenvolvimento de assistente virtual com inteligencia artificial para atendimento no Whatsapp | USD 100 - 250 · 29 propostas | 09/12 20:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-assistente-virtual-com-inteligencia-artificial-para-atendimento-no-whatsapp) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 29 propostas | 09/12 19:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-12) |
-| 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento | USD 100 - 250 · 25 propostas | 09/12 18:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-2) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
