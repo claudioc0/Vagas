@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 12/12/2026 às 02:55 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5718 vagas | **Elegíveis (Score >= 60):** 171 vagas
+> **Última Atualização:** 12/12/2026 às 03:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5721 vagas | **Elegíveis (Score >= 60):** 171 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 80% | Workana | Desenvolvimento de Plataforma Iot com Esp32 e Bluetooth Ble | USD 250 - 500 · 2 propostas | 12/12 02:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-iot-com-esp32-e-bluetooth-ble) |
 | 60% | 99Freelas | Robô de automação de sinais | Orçamento não informado · 14 propostas | 12/12 01:34 | [Ver projeto](https://www.99freelas.com.br/project/robo-de-automacao-de-sinais-804736) |
 | 65% | 99Freelas | Automacao predial com Home Assistant | Orçamento não informado · 4 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
 | 60% | 99Freelas | Automação predial com Home Assistant | Orçamento não informado · 19 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
@@ -97,7 +98,6 @@
 | 85% | Workana | Desenvolvimento de assistente virtual com inteligencia artificial para atendimento no Whatsapp | USD 100 - 250 · 29 propostas | 09/12 20:38 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-assistente-virtual-com-inteligencia-artificial-para-atendimento-no-whatsapp) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 29 propostas | 09/12 19:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-12) |
 | 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento | USD 100 - 250 · 25 propostas | 09/12 18:21 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-2) |
-| 75% | 99Freelas | Automatização da criação de conteúdo com IA | Orçamento não informado · 18 propostas | 09/12 17:18 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-da-criacao-de-conteudo-com-ia-804148) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
