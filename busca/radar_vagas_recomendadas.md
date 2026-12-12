@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 12/12/2026 às 22:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5863 vagas | **Elegíveis (Score >= 60):** 176 vagas
+> **Última Atualização:** 12/12/2026 às 22:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5865 vagas | **Elegíveis (Score >= 60):** 176 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 90% | Workana | Desenvolvimento de Bot com Inteligência Artificial para Atendimento no Whatsapp | USD 100 - 250 · 11 propostas | 12/12 22:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-atendimento-no-whatsapp-1) |
 | 100% | Workana | Desenvolvimento de Plataforma Saas de Inteligência Artificial para Intervenção Clínica | Más de USD 3.000 · 28 propostas | 12/12 20:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-inteligencia-artificial-para-intervencao-clinica) |
 | 80% | Workana | Erp/Mes industrial completo em Python/Fastapi + React, especificação pronta e aceite por testes | Más de USD 3.000 · 28 propostas | 12/12 20:29 | [Ver projeto](https://www.workana.com/job/erp-mes-industrial-completo-em-python-fastapi-react-especificacao-pronta-e-aceite-por-testes) |
 | 60% | 99Freelas | Desenvolvimento de sistema multiagente de IA para produção de conteúdo | Orçamento não informado · 30 propostas | 12/12 14:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-multiagente-de-ia-para-producao-de-conteudo-804789) |
@@ -97,7 +98,6 @@
 | 65% | 99Freelas | Integração com eSocial e download automático de XMLs | Orçamento não informado · 28 propostas | 10/12 13:10 | [Ver projeto](https://www.99freelas.com.br/project/integracao-com-esocial-e-download-automatico-de-xmls-804354) |
 | 70% | 99Freelas | Script em Python para jogar automaticamente um jogo idle na web | Orçamento não informado · 4 propostas | 10/12 12:19 | [Ver projeto](https://www.99freelas.com.br/project/script-em-python-para-jogar-automaticamente-um-jogo-idle-na-web-804343) |
 | 60% | Workana | Desenvolvimento de Portal de Empregos Online com Assistente de Ia | USD 100 - 250 · 25 propostas | 10/12 11:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-portal-de-empregos-online-com-assistente-de-ia) |
-| 70% | 99Freelas | Automação da oficina, ultilizando claude e n8 | Orçamento não informado · 27 propostas | 10/12 05:10 | [Ver projeto](https://www.99freelas.com.br/project/automacao-da-oficina-ultilizando-claude-e-n8-804299) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
