@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 12/12/2026 às 21:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5850 vagas | **Elegíveis (Score >= 60):** 176 vagas
+> **Última Atualização:** 12/12/2026 às 21:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5853 vagas | **Elegíveis (Score >= 60):** 176 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 100% | Workana | Desenvolvimento de Plataforma Saas de Inteligência Artificial para Intervenção Clínica | Más de USD 3.000 · 21 propostas | 12/12 20:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-inteligencia-artificial-para-intervencao-clinica) |
+| 100% | Workana | Desenvolvimento de Plataforma Saas de Inteligência Artificial para Intervenção Clínica | Más de USD 3.000 · 28 propostas | 12/12 20:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-inteligencia-artificial-para-intervencao-clinica) |
 | 80% | Workana | Erp/Mes industrial completo em Python/Fastapi + React, especificação pronta e aceite por testes | Más de USD 3.000 · 28 propostas | 12/12 20:29 | [Ver projeto](https://www.workana.com/job/erp-mes-industrial-completo-em-python-fastapi-react-especificacao-pronta-e-aceite-por-testes) |
 | 60% | 99Freelas | Desenvolvimento de sistema multiagente de IA para produção de conteúdo | Orçamento não informado · 30 propostas | 12/12 14:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-multiagente-de-ia-para-producao-de-conteudo-804789) |
 | 55% | 99Freelas | Desenvolvimento de sistema de captação e automação de audiência digital | Orçamento não informado · 29 propostas | 12/12 08:08 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-de-captacao-e-automacao-de-audiencia-digital-804768) |
