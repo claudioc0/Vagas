@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 12/12/2026 às 20:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5844 vagas | **Elegíveis (Score >= 60):** 175 vagas
+> **Última Atualização:** 12/12/2026 às 20:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5846 vagas | **Elegíveis (Score >= 60):** 175 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 85% | Workana | Erp/Mes industrial completo em Python/Fastapi + React, especificação pronta e aceite por testes | Más de USD 3.000 · 19 propostas | 12/12 20:29 | [Ver projeto](https://www.workana.com/job/erp-mes-industrial-completo-em-python-fastapi-react-especificacao-pronta-e-aceite-por-testes) |
 | 60% | 99Freelas | Desenvolvimento de sistema multiagente de IA para produção de conteúdo | Orçamento não informado · 30 propostas | 12/12 14:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-multiagente-de-ia-para-producao-de-conteudo-804789) |
 | 55% | 99Freelas | Desenvolvimento de sistema de captação e automação de audiência digital | Orçamento não informado · 29 propostas | 12/12 08:08 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-de-captacao-e-automacao-de-audiencia-digital-804768) |
 | 60% | Freelancer.com | Multilingual AI Writing Tools Integration | USD 250–750 (fixo) · 21 propostas | 12/12 05:42 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Multilingual-Writing-Tools-Integration) |
@@ -97,7 +98,6 @@
 | 60% | Workana | Desenvolvimento de Portal de Empregos Online com Assistente de Ia | USD 100 - 250 · 25 propostas | 10/12 11:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-portal-de-empregos-online-com-assistente-de-ia) |
 | 70% | 99Freelas | Automação da oficina, ultilizando claude e n8 | Orçamento não informado · 27 propostas | 10/12 05:10 | [Ver projeto](https://www.99freelas.com.br/project/automacao-da-oficina-ultilizando-claude-e-n8-804299) |
 | 55% | Workana | Desenvolvimento de fluxos de atendimento automatizado e integracao | USD 100 - 250 · 28 propostas | 10/12 02:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-fluxos-de-atendimento-automatizado-e-integracao) |
-| 55% | 99Freelas | Automação de atendimento e agendamento via WhatsApp para clínicas | Orçamento não informado · 23 propostas | 09/12 23:14 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-atendimento-e-agendamento-via-whatsapp-para-clinicas-804251) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
