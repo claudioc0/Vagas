@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 12/12/2026 às 09:15 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 12/12/2026 às 09:30 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 5768 vagas | **Elegíveis (Score >= 60):** 171 vagas
 
 ---
@@ -72,7 +72,7 @@
 | 80% | Workana | Desenvolvimento de Plataforma Iot com Esp32 e Bluetooth Ble | USD 250 - 500 · 7 propostas | 12/12 02:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-iot-com-esp32-e-bluetooth-ble) |
 | 60% | 99Freelas | Robô de automação de sinais | Orçamento não informado · 14 propostas | 12/12 01:34 | [Ver projeto](https://www.99freelas.com.br/project/robo-de-automacao-de-sinais-804736) |
 | 65% | 99Freelas | Automacao predial com Home Assistant | Orçamento não informado · 4 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
-| 55% | 99Freelas | Automação predial com Home Assistant | Orçamento não informado · 23 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
+| 55% | 99Freelas | Automação predial com Home Assistant | Orçamento não informado · 24 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
 | 55% | 99Freelas | Desenvolvimento de plataforma EAD completa | Orçamento não informado · 25 propostas | 11/12 21:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-plataforma-ead-completa-804706) |
 | 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 100 - 250 · 28 propostas | 11/12 20:47 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-19) |
 | 65% | Workana | Plataforma Saas para Gestão de Viagens | USD 500 - 1.000 · pagamento verificado · 30 propostas | 11/12 17:34 | [Ver projeto](https://www.workana.com/job/plataforma-saas-para-gestao-de-viagens) |
