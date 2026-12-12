@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 12/12/2026 às 19:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5833 vagas | **Elegíveis (Score >= 60):** 174 vagas
+> **Última Atualização:** 12/12/2026 às 19:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5841 vagas | **Elegíveis (Score >= 60):** 175 vagas
 
 ---
 
@@ -29,6 +29,7 @@
 | **100%** | Yandeh | Desenvolvedor de Software Full Stack Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://yandeh.inhire.app/vagas/1a963223-260a-4242-bbb7-f53dd801d760/desenvolvedor-de-software-full-stack-junior) |
 | **100%** | Vericode | Desenvolvedor(a) Full Stack Júnior – Node.js - React Native | Remoto | `React, TypeScript, Node.js, IA/LLM` | [Candidatar-se](https://vericode.inhire.app/vagas/30547dcf-a40a-4904-8f21-eb4ec63cde34/desenvolvedora-full-stack-junior-nodejs-or-react-native) |
 | **100%** | backend-br | [Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12493) |
+| **95%** | FullStack | Junior Forward Deployed AI Engineer - Application Engineering - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493231085) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Application Engineering - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493215932) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Application Engineering - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493222532) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Application Engineering - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493234219) |
@@ -58,7 +59,6 @@
 | **85%** | Avex AI | Cientista de Dados Júnior - Data & AI | Remoto | `IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4495195463) |
 | **85%** | QuantumBlack, AI by McKinsey | Junior Data Engineer - QuantumBlack Studio | Remoto | `IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497044049) |
 | **85%** | It4us | Pentester Júnior (madrugada) | Remoto | `IA/LLM` | [Candidatar-se](https://it4us-trial.inhire.app/vagas/c1335b73-4e99-4f23-a198-04f5540b4648/pentester-junior-madrugada) |
-| **85%** | MadeinWeb | Pessoa Desenvolvedora (.NET CORE + ORACLE) - BackEnd ou FullStack | Remoto | `SQL, IA/LLM` | [Candidatar-se](https://madeinweb.inhire.app/vagas/bfec5617-0166-4835-b0c0-160d20b3ea9e/pessoa-desenvolvedora-net-core-oracle-or-backend-ou-fullstack) |
 
 ---
 
