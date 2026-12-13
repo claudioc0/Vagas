@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 13/12/2026 às 11:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5946 vagas | **Elegíveis (Score >= 60):** 180 vagas
+> **Última Atualização:** 13/12/2026 às 11:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5947 vagas | **Elegíveis (Score >= 60):** 180 vagas
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Freelancer.com | Telegram Channel Automation Management System | USD 30–250 (fixo) · 21 propostas | 13/12 11:27 | [Ver projeto](https://www.freelancer.com/projects/telegram-api/Telegram-Channel-Automation-Management) |
+| 55% | Freelancer.com | Telegram Channel Automation Management System | USD 30–250 (fixo) · 28 propostas | 13/12 11:27 | [Ver projeto](https://www.freelancer.com/projects/telegram-api/Telegram-Channel-Automation-Management) |
 | 70% | 99Freelas | Automação de cotação de autopeças via WhatsApp com IA e n8n | Orçamento não informado · 25 propostas | 13/12 11:18 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-cotacao-de-autopecas-via-whatsapp-com-ia-e-n8n-804863) |
 | 70% | Freelancer.com | Automotive Marketplace App Development | USD 10000–20000 (fixo) · 3 propostas | 13/12 10:30 | [Ver projeto](https://www.freelancer.com/projects/ios/Automotive-Marketplace-App-Development) |
 | 55% | Freelancer.com | Email Infrastructure & Backend Engineer - KumoMTA, WildDuck, Proxmox, Ansible & APIs | USD 3000–5000 (fixo) · 29 propostas | 13/12 06:05 | [Ver projeto](https://www.freelancer.com/projects/backend-development/Email-Infrastructure-Backend-Engineer) |
