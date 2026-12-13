@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 13/12/2026 às 21:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6021 vagas | **Elegíveis (Score >= 60):** 184 vagas
+> **Última Atualização:** 13/12/2026 às 22:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6023 vagas | **Elegíveis (Score >= 60):** 184 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | Freelancer.com | Secure n8n VPS Deployment | USD 30–250 (fixo) · 10 propostas | 13/12 21:59 | [Ver projeto](https://www.freelancer.com/projects/docker/Secure-VPS-Deployment) |
 | 60% | 99Freelas | Criação de site WordPress para empresa de inteligência artificial | Orçamento não informado · 26 propostas | 13/12 19:44 | [Ver projeto](https://www.99freelas.com.br/project/criacao-de-site-wordpress-para-empresa-de-inteligencia-artificial-804983) |
 | 60% | Freelancer.com | Co-Founder for AI Development Agency | USD 15–25 (por hora) · 21 propostas | 13/12 14:43 | [Ver projeto](https://www.freelancer.com/projects/ai-development/Founder-for-Development-Agency) |
 | 55% | Freelancer.com | Telegram Channel Automation Management System | USD 30–250 (fixo) · 28 propostas | 13/12 11:27 | [Ver projeto](https://www.freelancer.com/projects/telegram-api/Telegram-Channel-Automation-Management) |
@@ -97,7 +98,6 @@
 | 70% | 99Freelas | Ativar a chave da API do Gemini em backend Node/Express (server.ts) | Orçamento não informado · 24 propostas | 11/12 11:28 | [Ver projeto](https://www.99freelas.com.br/project/ativar-a-chave-da-api-do-gemini-em-backend-node-express-server-ts-804571) |
 | 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento no Facebook | USD 100 - 250 · 29 propostas | 11/12 05:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-no-facebook) |
 | 70% | 99Freelas | Desenvolvimento e treinamento de agente de IA integrado ao Kommo CRM | Orçamento não informado · 30 propostas | 11/12 03:58 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-e-treinamento-de-agente-de-ia-integrado-ao-kommo-crm-804543) |
-| 60% | Workana | Desenvolvimento de plataforma de ensino de ingles com professores de inteligencia artificial | USD 100 - 250 · 22 propostas | 11/12 03:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-ensino-de-ingles-com-professores-de-inteligencia-artificial) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
