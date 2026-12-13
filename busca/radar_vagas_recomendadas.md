@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 13/12/2026 às 15:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5980 vagas | **Elegíveis (Score >= 60):** 183 vagas
+> **Última Atualização:** 13/12/2026 às 15:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5981 vagas | **Elegíveis (Score >= 60):** 184 vagas
 
 ---
 
@@ -57,8 +57,8 @@
 | **90%** | Capgemini | Data Scientist (Customer & Agent Solutions) | Remoto | `Python, SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4487808956/?) |
 | **90%** | TOTVS Curitiba | Desenvolvedor Junior | Presencial | `SQL, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4496136245) |
 | **90%** | StarShip Aceleradora | Desenvolvedor - Analista Sistemas IA Claude Code | Remoto | `Python, IA/LLM` | [Candidatar-se](https://gabyreisrh.abler.com.br/vagas/desenvolvedor-analista-sistemas-ia-claude-code-855417?utm_source=remotar) |
+| **85%** | Rise Data Labs | Entry-Level Remote Job - Generative AI Content Reviewer | Remoto | `IA/LLM` | [Candidatar-se](https://experts.risedatalabs.com/jobs/entry-level-remote-job-generative-ai-content-reviewer-2glts?utm_source=remotar) |
 | **85%** | dtLabs | Desenvolvedor Backend Python Júnior – APIs e Sistemas Embarcados | Remoto | `Python` | [Candidatar-se](https://dtlabs.inhire.app/vagas/3672b807-c4f8-49dd-99df-08fd4e667091/desenvolvedora-backend-python-junior-apis-e-sistemas-embarcados) |
-| **85%** | AMcom | Pessoa Analista de Dados Júnior | Indefinido | `Python, SQL` | [Candidatar-se](https://www.linkedin.com/jobs/view/4498456118) |
 
 ---
 
@@ -68,7 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Freelancer.com | Co-Founder for AI Development Agency | USD 15–25 (por hora) · 14 propostas | 13/12 14:43 | [Ver projeto](https://www.freelancer.com/projects/ai-development/Founder-for-Development-Agency) |
+| 65% | Freelancer.com | Co-Founder for AI Development Agency | USD 15–25 (por hora) · 15 propostas | 13/12 14:43 | [Ver projeto](https://www.freelancer.com/projects/ai-development/Founder-for-Development-Agency) |
 | 55% | Freelancer.com | Telegram Channel Automation Management System | USD 30–250 (fixo) · 28 propostas | 13/12 11:27 | [Ver projeto](https://www.freelancer.com/projects/telegram-api/Telegram-Channel-Automation-Management) |
 | 70% | 99Freelas | Automação de cotação de autopeças via WhatsApp com IA e n8n | Orçamento não informado · 25 propostas | 13/12 11:18 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-cotacao-de-autopecas-via-whatsapp-com-ia-e-n8n-804863) |
 | 70% | Freelancer.com | Automotive Marketplace App Development | USD 10000–20000 (fixo) · 3 propostas | 13/12 10:30 | [Ver projeto](https://www.freelancer.com/projects/ios/Automotive-Marketplace-App-Development) |
