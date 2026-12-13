@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 13/12/2026 às 09:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5918 vagas | **Elegíveis (Score >= 60):** 177 vagas
+> **Última Atualização:** 13/12/2026 às 09:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5924 vagas | **Elegíveis (Score >= 60):** 180 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | Crewlia | Junior Machine Learning Engineer (Remote) | Remoto | `Python, React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4501723627) |
 | **100%** | Lojas Quero-Quero S.A. | Engenheiro(a) de Dados Junior | Remoto | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4500490569) |
 | **100%** | datascience-br | [Recife - Híbrido] AI Engineer Jr. · Python & AI Agents na hsnlabs | Remoto | `Python, SQL, Docker, IA/LLM, Git` | [Candidatar-se](https://github.com/datascience-br/vagas/issues/213) |
 | **100%** | backend-br | [Recife - Híbrido] AI Engineer Jr. · Python & AI Agents na hsnlabs | Híbrido | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12507) |
@@ -29,6 +30,8 @@
 | **100%** | Yandeh | Desenvolvedor de Software Full Stack Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://yandeh.inhire.app/vagas/1a963223-260a-4242-bbb7-f53dd801d760/desenvolvedor-de-software-full-stack-junior) |
 | **100%** | Vericode | Desenvolvedor(a) Full Stack Júnior – Node.js - React Native | Remoto | `React, TypeScript, Node.js, IA/LLM` | [Candidatar-se](https://vericode.inhire.app/vagas/30547dcf-a40a-4904-8f21-eb4ec63cde34/desenvolvedora-full-stack-junior-nodejs-or-react-native) |
 | **100%** | backend-br | [Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12493) |
+| **95%** | FullStack | Junior Forward Deployed AI Engineer - AI/ML & Data Track - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493217970) |
+| **95%** | FullStack | Junior Forward Deployed AI Engineer - AI/ML & Data Track - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493229176) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Application Engineering - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493240053) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - AI/ML & Data Track - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493231089) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Application Engineering - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493231085) |
@@ -56,9 +59,6 @@
 | **85%** | Quality Digital | Pessoa Desenvolvedora Jr Golang | Remoto | `Go` | [Candidatar-se](https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4Njk0MjcsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **85%** | ABC Fitness | Desenvolvedor Backend Jr | Remoto | `SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4480746305) |
 | **85%** | STRIDER | Software Engineer Python + Java + Node.js (USD-based pay) | Remoto | `Python, Node.js` | [Candidatar-se](https://programathor.com.br/jobs/33950-software-engineer-python-java-node-js-usd-based-pay) |
-| **85%** | Velvet | Desenvolvedor(a) Júnior · Sustentação | Remoto | `SQL, Git` | [Candidatar-se](https://programathor.com.br/jobs/33925-desenvolvedor-a-junior-sustentacao) |
-| **85%** | Serasa Experian | Desenvolvedor(a) Backend Golang Júnior ( Novo Portal do Parceiro) | Remoto | `Go` | [Candidatar-se](https://www.linkedin.com/jobs/view/4482039093) |
-| **85%** | Avex AI | Cientista de Dados Júnior - Data & AI | Remoto | `IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4495195463) |
 
 ---
 
