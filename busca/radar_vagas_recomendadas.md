@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 13/12/2026 às 23:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6031 vagas | **Elegíveis (Score >= 60):** 184 vagas
+> **Última Atualização:** 13/12/2026 às 23:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6033 vagas | **Elegíveis (Score >= 60):** 184 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 80% | Freelancer.com | CRM + AI Automation Build for Realtor/Mortgage Broker and E-commerce Brand | USD 50 (por hora) · 28 propostas | 13/12 23:27 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/CRM-Automation-Build-for-Realtor) |
 | 55% | Workana | Desenvolvimento da tela inicial para plataforma de aluguel de chácaras | USD 100 - 250 · 23 propostas | 13/12 22:33 | [Ver projeto](https://www.workana.com/job/desenvolvimento-da-tela-inicial-para-plataforma-de-aluguel-de-chacaras) |
 | 65% | Freelancer.com | Secure n8n VPS Deployment | USD 30–250 (fixo) · 10 propostas | 13/12 21:59 | [Ver projeto](https://www.freelancer.com/projects/docker/Secure-VPS-Deployment) |
 | 60% | 99Freelas | Criação de site WordPress para empresa de inteligência artificial | Orçamento não informado · 26 propostas | 13/12 19:44 | [Ver projeto](https://www.99freelas.com.br/project/criacao-de-site-wordpress-para-empresa-de-inteligencia-artificial-804983) |
@@ -97,7 +98,6 @@
 | 75% | 99Freelas | Site comparador de preços de materiais odontológicos | Orçamento não informado · 27 propostas | 11/12 11:48 | [Ver projeto](https://www.99freelas.com.br/project/site-comparador-de-precos-de-materiais-odontologicos-804575) |
 | 65% | Workana | Desenvolvimento de automação de mensagens para atendimento no Whatsapp | USD 250 - 500 · 26 propostas | 11/12 11:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-mensagens-para-atendimento-no-whatsapp) |
 | 70% | 99Freelas | Ativar a chave da API do Gemini em backend Node/Express (server.ts) | Orçamento não informado · 24 propostas | 11/12 11:28 | [Ver projeto](https://www.99freelas.com.br/project/ativar-a-chave-da-api-do-gemini-em-backend-node-express-server-ts-804571) |
-| 70% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento no Facebook | USD 100 - 250 · 29 propostas | 11/12 05:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-no-facebook) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
