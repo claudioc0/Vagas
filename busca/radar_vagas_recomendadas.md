@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 13/12/2026 às 06:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5908 vagas | **Elegíveis (Score >= 60):** 177 vagas
+> **Última Atualização:** 13/12/2026 às 06:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5910 vagas | **Elegíveis (Score >= 60):** 177 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 55% | Freelancer.com | Email Infrastructure & Backend Engineer - KumoMTA, WildDuck, Proxmox, Ansible & APIs | USD 3000–5000 (fixo) · 24 propostas | 13/12 06:05 | [Ver projeto](https://www.freelancer.com/projects/backend-development/Email-Infrastructure-Backend-Engineer) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligência Artificial para Atendimento no Whatsapp | USD 100 - 250 · 30 propostas | 12/12 22:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-atendimento-no-whatsapp-1) |
 | 100% | Workana | Desenvolvimento de Plataforma Saas de Inteligência Artificial para Intervenção Clínica | Más de USD 3.000 · 28 propostas | 12/12 20:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-inteligencia-artificial-para-intervencao-clinica) |
 | 80% | Workana | Erp/Mes industrial completo em Python/Fastapi + React, especificação pronta e aceite por testes | Más de USD 3.000 · 28 propostas | 12/12 20:29 | [Ver projeto](https://www.workana.com/job/erp-mes-industrial-completo-em-python-fastapi-react-especificacao-pronta-e-aceite-por-testes) |
@@ -97,7 +98,6 @@
 | 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento no Whatsapp | USD 250 - 500 · 29 propostas | 10/12 16:51 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-no-whatsapp-13) |
 | 65% | 99Freelas | Integração com eSocial e download automático de XMLs | Orçamento não informado · 28 propostas | 10/12 13:10 | [Ver projeto](https://www.99freelas.com.br/project/integracao-com-esocial-e-download-automatico-de-xmls-804354) |
 | 70% | 99Freelas | Script em Python para jogar automaticamente um jogo idle na web | Orçamento não informado · 4 propostas | 10/12 12:19 | [Ver projeto](https://www.99freelas.com.br/project/script-em-python-para-jogar-automaticamente-um-jogo-idle-na-web-804343) |
-| 60% | Workana | Desenvolvimento de Portal de Empregos Online com Assistente de Ia | USD 100 - 250 · 25 propostas | 10/12 11:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-portal-de-empregos-online-com-assistente-de-ia) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
