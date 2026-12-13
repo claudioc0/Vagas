@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 13/12/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5878 vagas | **Elegíveis (Score >= 60):** 176 vagas
+> **Última Atualização:** 13/12/2026 às 00:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5880 vagas | **Elegíveis (Score >= 60):** 176 vagas
 
 ---
 
@@ -68,14 +68,14 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 85% | Workana | Desenvolvimento de Bot com Inteligência Artificial para Atendimento no Whatsapp | USD 100 - 250 · 26 propostas | 12/12 22:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-atendimento-no-whatsapp-1) |
+| 85% | Workana | Desenvolvimento de Bot com Inteligência Artificial para Atendimento no Whatsapp | USD 100 - 250 · 27 propostas | 12/12 22:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-atendimento-no-whatsapp-1) |
 | 100% | Workana | Desenvolvimento de Plataforma Saas de Inteligência Artificial para Intervenção Clínica | Más de USD 3.000 · 28 propostas | 12/12 20:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-inteligencia-artificial-para-intervencao-clinica) |
 | 80% | Workana | Erp/Mes industrial completo em Python/Fastapi + React, especificação pronta e aceite por testes | Más de USD 3.000 · 28 propostas | 12/12 20:29 | [Ver projeto](https://www.workana.com/job/erp-mes-industrial-completo-em-python-fastapi-react-especificacao-pronta-e-aceite-por-testes) |
 | 60% | 99Freelas | Desenvolvimento de sistema multiagente de IA para produção de conteúdo | Orçamento não informado · 30 propostas | 12/12 14:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-multiagente-de-ia-para-producao-de-conteudo-804789) |
 | 55% | 99Freelas | Desenvolvimento de sistema de captação e automação de audiência digital | Orçamento não informado · 29 propostas | 12/12 08:08 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-de-captacao-e-automacao-de-audiencia-digital-804768) |
 | 60% | Freelancer.com | Multilingual AI Writing Tools Integration | USD 250–750 (fixo) · 21 propostas | 12/12 05:42 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Multilingual-Writing-Tools-Integration) |
 | 70% | Workana | Desenvolvimento de Plataforma Iot com Esp32 e Bluetooth Ble | USD 250 - 500 · 30 propostas | 12/12 02:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-iot-com-esp32-e-bluetooth-ble) |
-| 60% | 99Freelas | Robô de automação de sinais | Orçamento não informado · 20 propostas | 12/12 01:34 | [Ver projeto](https://www.99freelas.com.br/project/robo-de-automacao-de-sinais-804736) |
+| 55% | 99Freelas | Robô de automação de sinais | Orçamento não informado · 21 propostas | 12/12 01:34 | [Ver projeto](https://www.99freelas.com.br/project/robo-de-automacao-de-sinais-804736) |
 | 65% | 99Freelas | Automacao predial com Home Assistant | Orçamento não informado · 4 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
 | 55% | 99Freelas | Automação predial com Home Assistant | Orçamento não informado · 30 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
 | 55% | 99Freelas | Desenvolvimento de plataforma EAD completa | Orçamento não informado · 25 propostas | 11/12 21:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-plataforma-ead-completa-804706) |
