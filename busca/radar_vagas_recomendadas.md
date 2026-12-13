@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 13/12/2026 às 10:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5931 vagas | **Elegíveis (Score >= 60):** 180 vagas
+> **Última Atualização:** 13/12/2026 às 10:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5933 vagas | **Elegíveis (Score >= 60):** 180 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 70% | Freelancer.com | Automotive Marketplace App Development | USD 10000–20000 (fixo) · 3 propostas | 13/12 10:30 | [Ver projeto](https://www.freelancer.com/projects/ios/Automotive-Marketplace-App-Development) |
 | 55% | Freelancer.com | Email Infrastructure & Backend Engineer - KumoMTA, WildDuck, Proxmox, Ansible & APIs | USD 3000–5000 (fixo) · 29 propostas | 13/12 06:05 | [Ver projeto](https://www.freelancer.com/projects/backend-development/Email-Infrastructure-Backend-Engineer) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligência Artificial para Atendimento no Whatsapp | USD 100 - 250 · 30 propostas | 12/12 22:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-atendimento-no-whatsapp-1) |
 | 100% | Workana | Desenvolvimento de Plataforma Saas de Inteligência Artificial para Intervenção Clínica | Más de USD 3.000 · 28 propostas | 12/12 20:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-inteligencia-artificial-para-intervencao-clinica) |
@@ -97,7 +98,6 @@
 | 70% | 99Freelas | Automação de WhatsApp com IA (texto e áudio), Google Agenda e Planilhas | Orçamento não informado · 25 propostas | 10/12 18:37 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-whatsapp-com-ia-texto-e-audio-google-agenda-e-planilhas-804438) |
 | 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para atendimento no Whatsapp | USD 250 - 500 · 29 propostas | 10/12 16:51 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-atendimento-no-whatsapp-13) |
 | 65% | 99Freelas | Integração com eSocial e download automático de XMLs | Orçamento não informado · 28 propostas | 10/12 13:10 | [Ver projeto](https://www.99freelas.com.br/project/integracao-com-esocial-e-download-automatico-de-xmls-804354) |
-| 70% | 99Freelas | Script em Python para jogar automaticamente um jogo idle na web | Orçamento não informado · 4 propostas | 10/12 12:19 | [Ver projeto](https://www.99freelas.com.br/project/script-em-python-para-jogar-automaticamente-um-jogo-idle-na-web-804343) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
