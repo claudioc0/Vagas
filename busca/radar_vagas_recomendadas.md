@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 13/12/2026 às 14:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 5965 vagas | **Elegíveis (Score >= 60):** 181 vagas
+> **Última Atualização:** 13/12/2026 às 14:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 5975 vagas | **Elegíveis (Score >= 60):** 183 vagas
 
 ---
 
@@ -30,6 +30,8 @@
 | **100%** | Yandeh | Desenvolvedor de Software Full Stack Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://yandeh.inhire.app/vagas/1a963223-260a-4242-bbb7-f53dd801d760/desenvolvedor-de-software-full-stack-junior) |
 | **100%** | Vericode | Desenvolvedor(a) Full Stack Júnior – Node.js - React Native | Remoto | `React, TypeScript, Node.js, IA/LLM` | [Candidatar-se](https://vericode.inhire.app/vagas/30547dcf-a40a-4904-8f21-eb4ec63cde34/desenvolvedora-full-stack-junior-nodejs-or-react-native) |
 | **100%** | backend-br | [Remoto] Desenvolvedor(a) Back-end Júnior - Python / AI Coding & Agentic AI - MKdigital | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://github.com/backend-br/vagas/issues/12493) |
+| **95%** | FullStack | Junior Forward Deployed AI Engineer - AI/ML & Data Track - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493229168) |
+| **95%** | FullStack | Junior Forward Deployed AI Engineer - AI/ML & Data Track - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493233084) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Application Engineering - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493233076) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - AI/ML & Data Track - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493217970) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - AI/ML & Data Track - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493229176) |
@@ -57,8 +59,6 @@
 | **90%** | StarShip Aceleradora | Desenvolvedor - Analista Sistemas IA Claude Code | Remoto | `Python, IA/LLM` | [Candidatar-se](https://gabyreisrh.abler.com.br/vagas/desenvolvedor-analista-sistemas-ia-claude-code-855417?utm_source=remotar) |
 | **85%** | dtLabs | Desenvolvedor Backend Python Júnior – APIs e Sistemas Embarcados | Remoto | `Python` | [Candidatar-se](https://dtlabs.inhire.app/vagas/3672b807-c4f8-49dd-99df-08fd4e667091/desenvolvedora-backend-python-junior-apis-e-sistemas-embarcados) |
 | **85%** | AMcom | Pessoa Analista de Dados Júnior | Indefinido | `Python, SQL` | [Candidatar-se](https://www.linkedin.com/jobs/view/4498456118) |
-| **85%** | Quality Digital | Pessoa Desenvolvedora Jr Golang | Remoto | `Go` | [Candidatar-se](https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4Njk0MjcsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
-| **85%** | ABC Fitness | Desenvolvedor Backend Jr | Remoto | `SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4480746305) |
 
 ---
 
