@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 14/12/2026 às 15:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6190 vagas | **Elegíveis (Score >= 60):** 185 vagas
+> **Última Atualização:** 14/12/2026 às 16:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6192 vagas | **Elegíveis (Score >= 60):** 185 vagas
 
 ---
 
@@ -96,7 +96,6 @@
 | 55% | 99Freelas | Desenvolvimento de plataforma EAD completa | Orçamento não informado · 25 propostas | 11/12 21:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-plataforma-ead-completa-804706) |
 | 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 100 - 250 · 28 propostas | 11/12 20:47 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-19) |
 | 65% | Workana | Plataforma Saas para Gestão de Viagens | USD 500 - 1.000 · pagamento verificado · 30 propostas | 11/12 17:34 | [Ver projeto](https://www.workana.com/job/plataforma-saas-para-gestao-de-viagens) |
-| 60% | Workana | Desenvolvimento de Plataforma Saas de Gestão de Viagens Corporativas | USD 250 - 500 · 19 propostas | 11/12 15:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-gestao-de-viagens-corporativas) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
