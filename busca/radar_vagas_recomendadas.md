@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 14/12/2026 às 20:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6337 vagas | **Elegíveis (Score >= 60):** 186 vagas
+> **Última Atualização:** 14/12/2026 às 21:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6352 vagas | **Elegíveis (Score >= 60):** 186 vagas
 
 ---
 
@@ -62,6 +62,16 @@
 
 ---
 
+## 🔍 Para Revisar (nível não declarado)
+
+> Vagas de tecnologia sem "júnior" no anúncio, mas com sinais de nível de entrada e sem indícios de senioridade. Não geram alerta no Telegram.
+
+| Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
+| :--- | :--- | :---: | :--- | :---: |
+| Bask Health | Software Engineer, Early Career | Remoto | `React, TypeScript, Node.js, SQL` | [Ver vaga](https://jobs.workable.com/view/c3bbvmAnSV9Zxs4nEv9bx1/remote-software-engineer%2C-early-career-in-brazil-at-bask-health?utm_source=remotar) |
+
+---
+
 ## 💼 Projetos Freelance
 
 > Orçamento e número de propostas são os da última coleta em que o projeto passou nos filtros.
@@ -97,7 +107,6 @@
 | 65% | 99Freelas | Automacao predial com Home Assistant | Orçamento não informado · 4 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
 | 55% | 99Freelas | Automação predial com Home Assistant | Orçamento não informado · 30 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
 | 55% | 99Freelas | Desenvolvimento de plataforma EAD completa | Orçamento não informado · 25 propostas | 11/12 21:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-plataforma-ead-completa-804706) |
-| 85% | Workana | Desenvolvimento de chatbot com inteligencia artificial para Whatsapp | USD 100 - 250 · 28 propostas | 11/12 20:47 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-com-inteligencia-artificial-para-whatsapp-19) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
