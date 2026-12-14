@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 14/12/2026 às 08:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6100 vagas | **Elegíveis (Score >= 60):** 184 vagas
+> **Última Atualização:** 14/12/2026 às 08:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6101 vagas | **Elegíveis (Score >= 60):** 185 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | Automyx | Desenvolvedor Júnior | Remoto | `Python, TypeScript, SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4499930604) |
 | **100%** | Crewlia | Junior Machine Learning Engineer (Remote) | Remoto | `Python, React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4501723627) |
 | **100%** | Lojas Quero-Quero S.A. | Engenheiro(a) de Dados Junior | Remoto | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4500490569) |
 | **100%** | datascience-br | [Recife - Híbrido] AI Engineer Jr. · Python & AI Agents na hsnlabs | Remoto | `Python, SQL, Docker, IA/LLM, Git` | [Candidatar-se](https://github.com/datascience-br/vagas/issues/213) |
@@ -58,7 +59,6 @@
 | **90%** | TOTVS Curitiba | Desenvolvedor Junior | Presencial | `SQL, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4496136245) |
 | **90%** | StarShip Aceleradora | Desenvolvedor - Analista Sistemas IA Claude Code | Remoto | `Python, IA/LLM` | [Candidatar-se](https://gabyreisrh.abler.com.br/vagas/desenvolvedor-analista-sistemas-ia-claude-code-855417?utm_source=remotar) |
 | **85%** | Rise Data Labs | Entry-Level Remote Job - Generative AI Content Reviewer | Remoto | `IA/LLM` | [Candidatar-se](https://experts.risedatalabs.com/jobs/entry-level-remote-job-generative-ai-content-reviewer-2glts?utm_source=remotar) |
-| **85%** | dtLabs | Desenvolvedor Backend Python Júnior – APIs e Sistemas Embarcados | Remoto | `Python` | [Candidatar-se](https://dtlabs.inhire.app/vagas/3672b807-c4f8-49dd-99df-08fd4e667091/desenvolvedora-backend-python-junior-apis-e-sistemas-embarcados) |
 
 ---
 
