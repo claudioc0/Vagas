@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 13/12/2026 às 23:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6034 vagas | **Elegíveis (Score >= 60):** 184 vagas
+> **Última Atualização:** 14/12/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6041 vagas | **Elegíveis (Score >= 60):** 184 vagas
 
 ---
 
@@ -68,6 +68,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | Freelancer.com | Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds | USD 25–50 (por hora) · 17 propostas | 13/12 23:59 | [Ver projeto](https://www.freelancer.com/projects/git/Lovable-Claude-WordPress-Expert-Build) |
+| 55% | Freelancer.com | Email & CRM Specialist (Klaviyo + Salesforce) | USD 25–50 (por hora) · 28 propostas | 13/12 23:56 | [Ver projeto](https://www.freelancer.com/projects/klaviyo/Email-CRM-Specialist-Klaviyo-Salesforce) |
 | 80% | Freelancer.com | CRM + AI Automation Build for Realtor/Mortgage Broker and E-commerce Brand | USD 50 (por hora) · 28 propostas | 13/12 23:27 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/CRM-Automation-Build-for-Realtor) |
 | 55% | Workana | Desenvolvimento da tela inicial para plataforma de aluguel de chácaras | USD 100 - 250 · 23 propostas | 13/12 22:33 | [Ver projeto](https://www.workana.com/job/desenvolvimento-da-tela-inicial-para-plataforma-de-aluguel-de-chacaras) |
 | 65% | Freelancer.com | Secure n8n VPS Deployment | USD 30–250 (fixo) · 10 propostas | 13/12 21:59 | [Ver projeto](https://www.freelancer.com/projects/docker/Secure-VPS-Deployment) |
@@ -96,8 +98,6 @@
 | 60% | Freelancer.com | Build Solana Token Launchpad Platform | USD 30–250 (fixo) · 20 propostas | 11/12 13:29 | [Ver projeto](https://www.freelancer.com/projects/solana/Build-Solana-Token-Launchpad-Platform) |
 | 70% | 99Freelas | Automação WhatsApp com IA (n8n) para Cotação de Autopeças | Orçamento não informado · 29 propostas | 11/12 13:06 | [Ver projeto](https://www.99freelas.com.br/project/automacao-whatsapp-com-ia-n8n-para-cotacao-de-autopecas-804595) |
 | 75% | 99Freelas | Site comparador de preços de materiais odontológicos | Orçamento não informado · 27 propostas | 11/12 11:48 | [Ver projeto](https://www.99freelas.com.br/project/site-comparador-de-precos-de-materiais-odontologicos-804575) |
-| 65% | Workana | Desenvolvimento de automação de mensagens para atendimento no Whatsapp | USD 250 - 500 · 26 propostas | 11/12 11:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-mensagens-para-atendimento-no-whatsapp) |
-| 70% | 99Freelas | Ativar a chave da API do Gemini em backend Node/Express (server.ts) | Orçamento não informado · 24 propostas | 11/12 11:28 | [Ver projeto](https://www.99freelas.com.br/project/ativar-a-chave-da-api-do-gemini-em-backend-node-express-server-ts-804571) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
