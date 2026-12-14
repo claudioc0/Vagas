@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 14/12/2026 às 11:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6115 vagas | **Elegíveis (Score >= 60):** 185 vagas
+> **Última Atualização:** 14/12/2026 às 11:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6121 vagas | **Elegíveis (Score >= 60):** 185 vagas
 
 ---
 
@@ -70,7 +70,7 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 95% | Freelancer.com | AI Developer for Automation Projects | USD 750–1500 (fixo) · 0 propostas | 14/12 03:00 | [Ver projeto](https://www.freelancer.com/projects/ai-development/Developer-for-Automation-Projects) |
 | 80% | 99Freelas | Finalizar conexão de agente de IA no n8n + Kapso (WhatsApp Coexistência) | Orçamento não informado · 27 propostas | 14/12 02:37 | [Ver projeto](https://www.99freelas.com.br/project/finalizar-conexao-de-agente-de-ia-no-n8n-kapso-whatsapp-coexistencia-805029) |
-| 80% | Workana | Desenvolvimento de Sistema de Automacao Inteligente para Atendimento no Whatsapp | USD 100 - 250 · 28 propostas | 14/12 01:00 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-automacao-inteligente-para-atendimento-no-whatsapp) |
+| 80% | Workana | Desenvolvimento de Sistema de Automacao Inteligente para Atendimento no Whatsapp | USD 100 - 250 · 29 propostas | 14/12 01:00 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-automacao-inteligente-para-atendimento-no-whatsapp) |
 | 65% | Freelancer.com | Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds | USD 25–50 (por hora) · 17 propostas | 13/12 23:59 | [Ver projeto](https://www.freelancer.com/projects/git/Lovable-Claude-WordPress-Expert-Build) |
 | 55% | Freelancer.com | Email & CRM Specialist (Klaviyo + Salesforce) | USD 25–50 (por hora) · 28 propostas | 13/12 23:56 | [Ver projeto](https://www.freelancer.com/projects/klaviyo/Email-CRM-Specialist-Klaviyo-Salesforce) |
 | 80% | Freelancer.com | CRM + AI Automation Build for Realtor/Mortgage Broker and E-commerce Brand | USD 50 (por hora) · 28 propostas | 13/12 23:27 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/CRM-Automation-Build-for-Realtor) |
