@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 14/12/2026 às 22:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6363 vagas | **Elegíveis (Score >= 60):** 186 vagas
+> **Última Atualização:** 14/12/2026 às 22:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6370 vagas | **Elegíveis (Score >= 60):** 188 vagas
 
 ---
 
@@ -9,6 +9,8 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | BairesDev | Desenvolvedor React Junior - Trabalho Remoto | Remoto | `React, TypeScript, Node.js, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4501232269) |
+| **100%** | BairesDev | Junior Frontend Developer - Remote Work | Remoto | `React, TypeScript, Node.js, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4501216997) |
 | **100%** | Automyx | Desenvolvedor Júnior | Remoto | `Python, TypeScript, SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4499930604) |
 | **100%** | Crewlia | Junior Machine Learning Engineer (Remote) | Remoto | `Python, React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4501723627) |
 | **100%** | Lojas Quero-Quero S.A. | Engenheiro(a) de Dados Junior | Remoto | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4500490569) |
@@ -57,8 +59,6 @@
 | **90%** | Digisystem | Desenvolvedor Backend Junior | Indefinido | `Node.js, SQL, Docker, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4500202423) |
 | **90%** | Capgemini | Data Scientist (Customer & Agent Solutions) | Remoto | `Python, SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4487808956/?) |
 | **90%** | TOTVS Curitiba | Desenvolvedor Junior | Presencial | `SQL, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4496136245) |
-| **90%** | StarShip Aceleradora | Desenvolvedor - Analista Sistemas IA Claude Code | Remoto | `Python, IA/LLM` | [Candidatar-se](https://gabyreisrh.abler.com.br/vagas/desenvolvedor-analista-sistemas-ia-claude-code-855417?utm_source=remotar) |
-| **85%** | Rise Data Labs | Entry-Level Remote Job - Generative AI Content Reviewer | Remoto | `IA/LLM` | [Candidatar-se](https://experts.risedatalabs.com/jobs/entry-level-remote-job-generative-ai-content-reviewer-2glts?utm_source=remotar) |
 
 ---
 
