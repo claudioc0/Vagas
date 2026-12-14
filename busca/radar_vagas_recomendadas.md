@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 14/12/2026 às 11:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6110 vagas | **Elegíveis (Score >= 60):** 185 vagas
+> **Última Atualização:** 14/12/2026 às 11:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6115 vagas | **Elegíveis (Score >= 60):** 185 vagas
 
 ---
 
@@ -69,14 +69,15 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 95% | Freelancer.com | AI Developer for Automation Projects | USD 750–1500 (fixo) · 0 propostas | 14/12 03:00 | [Ver projeto](https://www.freelancer.com/projects/ai-development/Developer-for-Automation-Projects) |
-| 80% | Workana | Desenvolvimento de Sistema de Automacao Inteligente para Atendimento no Whatsapp | USD 100 - 250 · 27 propostas | 14/12 01:00 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-automacao-inteligente-para-atendimento-no-whatsapp) |
+| 80% | 99Freelas | Finalizar conexão de agente de IA no n8n + Kapso (WhatsApp Coexistência) | Orçamento não informado · 27 propostas | 14/12 02:37 | [Ver projeto](https://www.99freelas.com.br/project/finalizar-conexao-de-agente-de-ia-no-n8n-kapso-whatsapp-coexistencia-805029) |
+| 80% | Workana | Desenvolvimento de Sistema de Automacao Inteligente para Atendimento no Whatsapp | USD 100 - 250 · 28 propostas | 14/12 01:00 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-automacao-inteligente-para-atendimento-no-whatsapp) |
 | 65% | Freelancer.com | Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds | USD 25–50 (por hora) · 17 propostas | 13/12 23:59 | [Ver projeto](https://www.freelancer.com/projects/git/Lovable-Claude-WordPress-Expert-Build) |
 | 55% | Freelancer.com | Email & CRM Specialist (Klaviyo + Salesforce) | USD 25–50 (por hora) · 28 propostas | 13/12 23:56 | [Ver projeto](https://www.freelancer.com/projects/klaviyo/Email-CRM-Specialist-Klaviyo-Salesforce) |
 | 80% | Freelancer.com | CRM + AI Automation Build for Realtor/Mortgage Broker and E-commerce Brand | USD 50 (por hora) · 28 propostas | 13/12 23:27 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/CRM-Automation-Build-for-Realtor) |
 | 55% | Workana | Desenvolvimento da tela inicial para plataforma de aluguel de chácaras | USD 100 - 250 · 23 propostas | 13/12 22:33 | [Ver projeto](https://www.workana.com/job/desenvolvimento-da-tela-inicial-para-plataforma-de-aluguel-de-chacaras) |
 | 65% | Freelancer.com | Secure n8n VPS Deployment | USD 30–250 (fixo) · 10 propostas | 13/12 21:59 | [Ver projeto](https://www.freelancer.com/projects/docker/Secure-VPS-Deployment) |
 | 60% | 99Freelas | Criação de site WordPress para empresa de inteligência artificial | Orçamento não informado · 26 propostas | 13/12 19:44 | [Ver projeto](https://www.99freelas.com.br/project/criacao-de-site-wordpress-para-empresa-de-inteligencia-artificial-804983) |
-| 60% | Freelancer.com | Co-Founder for AI Development Agency | USD 15–25 (por hora) · 26 propostas | 13/12 14:43 | [Ver projeto](https://www.freelancer.com/projects/ai-development/Founder-for-Development-Agency) |
+| 60% | Freelancer.com | Co-Founder for AI Development Agency | USD 15–25 (por hora) · 27 propostas | 13/12 14:43 | [Ver projeto](https://www.freelancer.com/projects/ai-development/Founder-for-Development-Agency) |
 | 55% | Freelancer.com | Telegram Channel Automation Management System | USD 30–250 (fixo) · 28 propostas | 13/12 11:27 | [Ver projeto](https://www.freelancer.com/projects/telegram-api/Telegram-Channel-Automation-Management) |
 | 70% | 99Freelas | Automação de cotação de autopeças via WhatsApp com IA e n8n | Orçamento não informado · 25 propostas | 13/12 11:18 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-cotacao-de-autopecas-via-whatsapp-com-ia-e-n8n-804863) |
 | 70% | Freelancer.com | Automotive Marketplace App Development | USD 10000–20000 (fixo) · 3 propostas | 13/12 10:30 | [Ver projeto](https://www.freelancer.com/projects/ios/Automotive-Marketplace-App-Development) |
@@ -97,7 +98,6 @@
 | 60% | Workana | Desenvolvimento de Plataforma Saas de Gestão de Viagens Corporativas | USD 250 - 500 · 19 propostas | 11/12 15:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-gestao-de-viagens-corporativas) |
 | 65% | 99Freelas | AUTOMAÇÃO DE BOT NO TELEGRAM | Orçamento não informado · 0 propostas | 11/12 14:53 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-bot-no-telegram-804615) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 26 propostas | 11/12 13:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-13) |
-| 60% | Freelancer.com | Build Solana Token Launchpad Platform | USD 30–250 (fixo) · 20 propostas | 11/12 13:29 | [Ver projeto](https://www.freelancer.com/projects/solana/Build-Solana-Token-Launchpad-Platform) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
