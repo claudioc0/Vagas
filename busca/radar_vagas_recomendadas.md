@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 14/12/2026 às 18:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6297 vagas | **Elegíveis (Score >= 60):** 186 vagas
+> **Última Atualização:** 14/12/2026 às 19:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6301 vagas | **Elegíveis (Score >= 60):** 186 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | 99Freelas | Atualização do sistema de atendimento automático com IA | Orçamento não informado · 26 propostas | 14/12 18:46 | [Ver projeto](https://www.99freelas.com.br/project/atualizacao-do-sistema-de-atendimento-automatico-com-ia-805195) |
 | 60% | 99Freelas | Especialista em n8n + WhatsApp Cloud API (Meta) para sessão pontual de 1h | Orçamento não informado · 12 propostas | 14/12 16:49 | [Ver projeto](https://www.99freelas.com.br/project/especialista-em-n8n-whatsapp-cloud-api-meta-para-sessao-pontual-de-1h-805150) |
 | 55% | 99Freelas | Migração da conexão do n8n para WhatsApp Cloud API da Meta em sessão de 1h | Orçamento não informado · 26 propostas | 14/12 16:49 | [Ver projeto](https://www.99freelas.com.br/project/migracao-da-conexao-do-n8n-para-whatsapp-cloud-api-da-meta-em-sessao-de-1h-805150) |
 | 70% | Workana | Desenvolvimento de sistema para automacao de mensagens no Whatsapp e Tiktok | USD 250 - 500 · 30 propostas | 14/12 12:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-para-automacao-de-mensagens-no-whatsapp-e-tiktok) |
