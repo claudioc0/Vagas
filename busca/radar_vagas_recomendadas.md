@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 14/12/2026 às 03:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 14/12/2026 às 03:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 6077 vagas | **Elegíveis (Score >= 60):** 184 vagas
 
 ---
@@ -69,7 +69,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 95% | Freelancer.com | AI Developer for Automation Projects | USD 750–1500 (fixo) · 0 propostas | 14/12 03:00 | [Ver projeto](https://www.freelancer.com/projects/ai-development/Developer-for-Automation-Projects) |
-| 85% | Workana | Desenvolvimento de Sistema de Automacao Inteligente para Atendimento no Whatsapp | USD 100 - 250 · 15 propostas | 14/12 01:00 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-automacao-inteligente-para-atendimento-no-whatsapp) |
+| 85% | Workana | Desenvolvimento de Sistema de Automacao Inteligente para Atendimento no Whatsapp | USD 100 - 250 · 16 propostas | 14/12 01:00 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-automacao-inteligente-para-atendimento-no-whatsapp) |
 | 65% | Freelancer.com | Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds | USD 25–50 (por hora) · 17 propostas | 13/12 23:59 | [Ver projeto](https://www.freelancer.com/projects/git/Lovable-Claude-WordPress-Expert-Build) |
 | 55% | Freelancer.com | Email & CRM Specialist (Klaviyo + Salesforce) | USD 25–50 (por hora) · 28 propostas | 13/12 23:56 | [Ver projeto](https://www.freelancer.com/projects/klaviyo/Email-CRM-Specialist-Klaviyo-Salesforce) |
 | 80% | Freelancer.com | CRM + AI Automation Build for Realtor/Mortgage Broker and E-commerce Brand | USD 50 (por hora) · 28 propostas | 13/12 23:27 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/CRM-Automation-Build-for-Realtor) |
