@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 14/12/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6041 vagas | **Elegíveis (Score >= 60):** 184 vagas
+> **Última Atualização:** 14/12/2026 às 00:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6043 vagas | **Elegíveis (Score >= 60):** 184 vagas
 
 ---
 
@@ -74,7 +74,7 @@
 | 55% | Workana | Desenvolvimento da tela inicial para plataforma de aluguel de chácaras | USD 100 - 250 · 23 propostas | 13/12 22:33 | [Ver projeto](https://www.workana.com/job/desenvolvimento-da-tela-inicial-para-plataforma-de-aluguel-de-chacaras) |
 | 65% | Freelancer.com | Secure n8n VPS Deployment | USD 30–250 (fixo) · 10 propostas | 13/12 21:59 | [Ver projeto](https://www.freelancer.com/projects/docker/Secure-VPS-Deployment) |
 | 60% | 99Freelas | Criação de site WordPress para empresa de inteligência artificial | Orçamento não informado · 26 propostas | 13/12 19:44 | [Ver projeto](https://www.99freelas.com.br/project/criacao-de-site-wordpress-para-empresa-de-inteligencia-artificial-804983) |
-| 60% | Freelancer.com | Co-Founder for AI Development Agency | USD 15–25 (por hora) · 21 propostas | 13/12 14:43 | [Ver projeto](https://www.freelancer.com/projects/ai-development/Founder-for-Development-Agency) |
+| 60% | Freelancer.com | Co-Founder for AI Development Agency | USD 15–25 (por hora) · 22 propostas | 13/12 14:43 | [Ver projeto](https://www.freelancer.com/projects/ai-development/Founder-for-Development-Agency) |
 | 55% | Freelancer.com | Telegram Channel Automation Management System | USD 30–250 (fixo) · 28 propostas | 13/12 11:27 | [Ver projeto](https://www.freelancer.com/projects/telegram-api/Telegram-Channel-Automation-Management) |
 | 70% | 99Freelas | Automação de cotação de autopeças via WhatsApp com IA e n8n | Orçamento não informado · 25 propostas | 13/12 11:18 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-cotacao-de-autopecas-via-whatsapp-com-ia-e-n8n-804863) |
 | 70% | Freelancer.com | Automotive Marketplace App Development | USD 10000–20000 (fixo) · 3 propostas | 13/12 10:30 | [Ver projeto](https://www.freelancer.com/projects/ios/Automotive-Marketplace-App-Development) |
