@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 14/12/2026 às 01:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6058 vagas | **Elegíveis (Score >= 60):** 184 vagas
+> **Última Atualização:** 14/12/2026 às 02:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6059 vagas | **Elegíveis (Score >= 60):** 184 vagas
 
 ---
 
@@ -68,6 +68,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 90% | Workana | Desenvolvimento de Sistema de Automacao Inteligente para Atendimento no Whatsapp | USD 100 - 250 · 6 propostas | 14/12 01:00 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-automacao-inteligente-para-atendimento-no-whatsapp) |
 | 65% | Freelancer.com | Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds | USD 25–50 (por hora) · 17 propostas | 13/12 23:59 | [Ver projeto](https://www.freelancer.com/projects/git/Lovable-Claude-WordPress-Expert-Build) |
 | 55% | Freelancer.com | Email & CRM Specialist (Klaviyo + Salesforce) | USD 25–50 (por hora) · 28 propostas | 13/12 23:56 | [Ver projeto](https://www.freelancer.com/projects/klaviyo/Email-CRM-Specialist-Klaviyo-Salesforce) |
 | 80% | Freelancer.com | CRM + AI Automation Build for Realtor/Mortgage Broker and E-commerce Brand | USD 50 (por hora) · 28 propostas | 13/12 23:27 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/CRM-Automation-Build-for-Realtor) |
@@ -97,7 +98,6 @@
 | 85% | Workana | Desenvolvimento de Bot com Inteligencia Artificial para Whatsapp | USD 100 - 250 · 26 propostas | 11/12 13:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-whatsapp-13) |
 | 60% | Freelancer.com | Build Solana Token Launchpad Platform | USD 30–250 (fixo) · 20 propostas | 11/12 13:29 | [Ver projeto](https://www.freelancer.com/projects/solana/Build-Solana-Token-Launchpad-Platform) |
 | 70% | 99Freelas | Automação WhatsApp com IA (n8n) para Cotação de Autopeças | Orçamento não informado · 29 propostas | 11/12 13:06 | [Ver projeto](https://www.99freelas.com.br/project/automacao-whatsapp-com-ia-n8n-para-cotacao-de-autopecas-804595) |
-| 75% | 99Freelas | Site comparador de preços de materiais odontológicos | Orçamento não informado · 27 propostas | 11/12 11:48 | [Ver projeto](https://www.99freelas.com.br/project/site-comparador-de-precos-de-materiais-odontologicos-804575) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
