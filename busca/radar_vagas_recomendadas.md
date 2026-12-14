@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 14/12/2026 às 21:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6359 vagas | **Elegíveis (Score >= 60):** 186 vagas
+> **Última Atualização:** 14/12/2026 às 21:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6361 vagas | **Elegíveis (Score >= 60):** 186 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 55% | Freelancer.com | Weintek HMI developer (EasyBuilder Pro, cMT X): finish existing project + MQTT telemetry | AUD 250–750 (fixo) · 29 propostas | 14/12 21:33 | [Ver projeto](https://www.freelancer.com/projects/mqtt/Weintek-HMI-developer-EasyBuilder-Pro) |
 | 60% | 99Freelas | Atualização do sistema de atendimento automático com IA | Orçamento não informado · 26 propostas | 14/12 18:46 | [Ver projeto](https://www.99freelas.com.br/project/atualizacao-do-sistema-de-atendimento-automatico-com-ia-805195) |
 | 60% | 99Freelas | Especialista em n8n + WhatsApp Cloud API (Meta) para sessão pontual de 1h | Orçamento não informado · 12 propostas | 14/12 16:49 | [Ver projeto](https://www.99freelas.com.br/project/especialista-em-n8n-whatsapp-cloud-api-meta-para-sessao-pontual-de-1h-805150) |
 | 55% | 99Freelas | Migração da conexão do n8n para WhatsApp Cloud API da Meta em sessão de 1h | Orçamento não informado · 26 propostas | 14/12 16:49 | [Ver projeto](https://www.99freelas.com.br/project/migracao-da-conexao-do-n8n-para-whatsapp-cloud-api-da-meta-em-sessao-de-1h-805150) |
@@ -106,7 +107,6 @@
 | 55% | 99Freelas | Robô de automação de sinais | Orçamento não informado · 22 propostas | 12/12 01:34 | [Ver projeto](https://www.99freelas.com.br/project/robo-de-automacao-de-sinais-804736) |
 | 65% | 99Freelas | Automacao predial com Home Assistant | Orçamento não informado · 4 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
 | 55% | 99Freelas | Automação predial com Home Assistant | Orçamento não informado · 30 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
-| 55% | 99Freelas | Desenvolvimento de plataforma EAD completa | Orçamento não informado · 25 propostas | 11/12 21:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-plataforma-ead-completa-804706) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
