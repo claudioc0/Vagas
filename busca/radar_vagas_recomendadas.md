@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 15/12/2026 às 14:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6534 vagas | **Elegíveis (Score >= 60):** 191 vagas
+> **Última Atualização:** 15/12/2026 às 14:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6545 vagas | **Elegíveis (Score >= 60):** 191 vagas
 
 ---
 
@@ -104,7 +104,6 @@
 | 85% | Workana | Desenvolvimento de Bot com Inteligência Artificial para Atendimento no Whatsapp | USD 100 - 250 · 30 propostas | 12/12 22:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-atendimento-no-whatsapp-1) |
 | 100% | Workana | Desenvolvimento de Plataforma Saas de Inteligência Artificial para Intervenção Clínica | Más de USD 3.000 · 28 propostas | 12/12 20:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-inteligencia-artificial-para-intervencao-clinica) |
 | 80% | Workana | Erp/Mes industrial completo em Python/Fastapi + React, especificação pronta e aceite por testes | Más de USD 3.000 · 28 propostas | 12/12 20:29 | [Ver projeto](https://www.workana.com/job/erp-mes-industrial-completo-em-python-fastapi-react-especificacao-pronta-e-aceite-por-testes) |
-| 60% | 99Freelas | Desenvolvimento de sistema multiagente de IA para produção de conteúdo | Orçamento não informado · 30 propostas | 12/12 14:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-multiagente-de-ia-para-producao-de-conteudo-804789) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
