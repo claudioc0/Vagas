@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 15/12/2026 às 11:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6482 vagas | **Elegíveis (Score >= 60):** 190 vagas
+> **Última Atualização:** 15/12/2026 às 11:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6487 vagas | **Elegíveis (Score >= 60):** 190 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | 99Freelas | Automação de impressão de etiquetas (2 vias) com Odoo e n8n | Orçamento não informado · 19 propostas | 15/12 11:07 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-impressao-de-etiquetas-2-vias-com-odoo-e-n8n-805314) |
 | 65% | Freelancer.com | Food System Integration and BOM Analysis | AUD 50–400 (fixo) · 7 propostas | 15/12 08:14 | [Ver projeto](https://www.freelancer.com/projects/mechanical-design/Food-System-Integration-BOM-Analysis) |
 | 55% | Workana | Criacao de Chatbot Automatizado no Whatsapp para Atendimento e Agendamentos | USD 100 - 250 · 26 propostas | 15/12 01:50 | [Ver projeto](https://www.workana.com/job/criacao-de-chatbot-automatizado-no-whatsapp-para-atendimento-e-agendamentos) |
 | 55% | Freelancer.com | Weintek HMI developer (EasyBuilder Pro, cMT X): finish existing project + MQTT telemetry | AUD 250–750 (fixo) · 29 propostas | 14/12 21:33 | [Ver projeto](https://www.freelancer.com/projects/mqtt/Weintek-HMI-developer-EasyBuilder-Pro) |
