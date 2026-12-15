@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 15/12/2026 às 01:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6418 vagas | **Elegíveis (Score >= 60):** 190 vagas
+> **Última Atualização:** 15/12/2026 às 02:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6420 vagas | **Elegíveis (Score >= 60):** 190 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 55% | Workana | Criacao de Chatbot Automatizado no Whatsapp para Atendimento e Agendamentos | USD 100 - 250 · 26 propostas | 15/12 01:50 | [Ver projeto](https://www.workana.com/job/criacao-de-chatbot-automatizado-no-whatsapp-para-atendimento-e-agendamentos) |
 | 55% | Freelancer.com | Weintek HMI developer (EasyBuilder Pro, cMT X): finish existing project + MQTT telemetry | AUD 250–750 (fixo) · 29 propostas | 14/12 21:33 | [Ver projeto](https://www.freelancer.com/projects/mqtt/Weintek-HMI-developer-EasyBuilder-Pro) |
 | 60% | 99Freelas | Atualização do sistema de atendimento automático com IA | Orçamento não informado · 26 propostas | 14/12 18:46 | [Ver projeto](https://www.99freelas.com.br/project/atualizacao-do-sistema-de-atendimento-automatico-com-ia-805195) |
 | 60% | 99Freelas | Especialista em n8n + WhatsApp Cloud API (Meta) para sessão pontual de 1h | Orçamento não informado · 12 propostas | 14/12 16:49 | [Ver projeto](https://www.99freelas.com.br/project/especialista-em-n8n-whatsapp-cloud-api-meta-para-sessao-pontual-de-1h-805150) |
