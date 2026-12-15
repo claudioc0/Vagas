@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 15/12/2026 às 01:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6414 vagas | **Elegíveis (Score >= 60):** 190 vagas
+> **Última Atualização:** 15/12/2026 às 01:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6418 vagas | **Elegíveis (Score >= 60):** 190 vagas
 
 ---
 
@@ -104,7 +104,6 @@
 | 55% | 99Freelas | Desenvolvimento de sistema de captação e automação de audiência digital | Orçamento não informado · 29 propostas | 12/12 08:08 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-de-captacao-e-automacao-de-audiencia-digital-804768) |
 | 60% | Freelancer.com | Multilingual AI Writing Tools Integration | USD 250–750 (fixo) · 21 propostas | 12/12 05:42 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Multilingual-Writing-Tools-Integration) |
 | 70% | Workana | Desenvolvimento de Plataforma Iot com Esp32 e Bluetooth Ble | USD 250 - 500 · 30 propostas | 12/12 02:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-iot-com-esp32-e-bluetooth-ble) |
-| 55% | 99Freelas | Robô de automação de sinais | Orçamento não informado · 22 propostas | 12/12 01:34 | [Ver projeto](https://www.99freelas.com.br/project/robo-de-automacao-de-sinais-804736) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
