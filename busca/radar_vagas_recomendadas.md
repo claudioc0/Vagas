@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 15/12/2026 às 19:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6640 vagas | **Elegíveis (Score >= 60):** 194 vagas
+> **Última Atualização:** 15/12/2026 às 19:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6644 vagas | **Elegíveis (Score >= 60):** 194 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 85% | Workana | Automatização de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 20 propostas | 15/12 18:40 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-60) |
+| 80% | Workana | Automatização de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 22 propostas | 15/12 18:40 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-60) |
 | 60% | 99Freelas | Desenvolvimento de assistente corporativo com IA integrado ao WhatsApp | Orçamento não informado · 27 propostas | 15/12 18:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-corporativo-com-ia-integrado-ao-whatsapp-805464) |
 | 55% | 99Freelas | Configuração e Instalação do n8n em VPS HostGator | Orçamento não informado · 25 propostas | 15/12 13:36 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-e-instalacao-do-n8n-em-vps-hostgator-805382) |
 | 60% | 99Freelas | Automação de impressão de etiquetas (2 vias) com Odoo e n8n | Orçamento não informado · 19 propostas | 15/12 11:07 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-impressao-de-etiquetas-2-vias-com-odoo-e-n8n-805314) |
