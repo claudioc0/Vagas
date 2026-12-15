@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 15/12/2026 às 20:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6648 vagas | **Elegíveis (Score >= 60):** 194 vagas
+> **Última Atualização:** 15/12/2026 às 20:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6651 vagas | **Elegíveis (Score >= 60):** 194 vagas
 
 ---
 
@@ -78,8 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | 99Freelas | Revisão independente de segurança e DevSecOps (Docker e n8n) | Orçamento não informado · 17 propostas | 15/12 20:06 | [Ver projeto](https://www.99freelas.com.br/project/revisao-independente-de-seguranca-e-devsecops-docker-e-n8n-805488) |
-| 80% | Workana | Automatização de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 28 propostas | 15/12 18:40 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-60) |
+| 55% | 99Freelas | Revisão independente de segurança e DevSecOps (Docker e n8n) | Orçamento não informado · 21 propostas | 15/12 20:06 | [Ver projeto](https://www.99freelas.com.br/project/revisao-independente-de-seguranca-e-devsecops-docker-e-n8n-805488) |
+| 80% | Workana | Automatização de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 15/12 18:40 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-60) |
 | 60% | 99Freelas | Desenvolvimento de assistente corporativo com IA integrado ao WhatsApp | Orçamento não informado · 27 propostas | 15/12 18:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-corporativo-com-ia-integrado-ao-whatsapp-805464) |
 | 55% | 99Freelas | Configuração e Instalação do n8n em VPS HostGator | Orçamento não informado · 25 propostas | 15/12 13:36 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-e-instalacao-do-n8n-em-vps-hostgator-805382) |
 | 60% | 99Freelas | Automação de impressão de etiquetas (2 vias) com Odoo e n8n | Orçamento não informado · 19 propostas | 15/12 11:07 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-impressao-de-etiquetas-2-vias-com-odoo-e-n8n-805314) |
@@ -106,7 +106,6 @@
 | 55% | Freelancer.com | Email Infrastructure & Backend Engineer - KumoMTA, WildDuck, Proxmox, Ansible & APIs | USD 3000–5000 (fixo) · 29 propostas | 13/12 06:05 | [Ver projeto](https://www.freelancer.com/projects/backend-development/Email-Infrastructure-Backend-Engineer) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligência Artificial para Atendimento no Whatsapp | USD 100 - 250 · 30 propostas | 12/12 22:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-atendimento-no-whatsapp-1) |
 | 100% | Workana | Desenvolvimento de Plataforma Saas de Inteligência Artificial para Intervenção Clínica | Más de USD 3.000 · 28 propostas | 12/12 20:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-inteligencia-artificial-para-intervencao-clinica) |
-| 80% | Workana | Erp/Mes industrial completo em Python/Fastapi + React, especificação pronta e aceite por testes | Más de USD 3.000 · 28 propostas | 12/12 20:29 | [Ver projeto](https://www.workana.com/job/erp-mes-industrial-completo-em-python-fastapi-react-especificacao-pronta-e-aceite-por-testes) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
