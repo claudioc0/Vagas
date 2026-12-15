@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 15/12/2026 às 22:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6702 vagas | **Elegíveis (Score >= 60):** 202 vagas
+> **Última Atualização:** 15/12/2026 às 22:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6707 vagas | **Elegíveis (Score >= 60):** 202 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | 99Freelas | Revisão independente de segurança e DevSecOps (Docker e n8n) | Orçamento não informado · 25 propostas | 15/12 20:06 | [Ver projeto](https://www.99freelas.com.br/project/revisao-independente-de-seguranca-e-devsecops-docker-e-n8n-805488) |
+| 55% | 99Freelas | Revisão independente de segurança e DevSecOps (Docker e n8n) | Orçamento não informado · 26 propostas | 15/12 20:06 | [Ver projeto](https://www.99freelas.com.br/project/revisao-independente-de-seguranca-e-devsecops-docker-e-n8n-805488) |
 | 80% | Workana | Automatização de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 15/12 18:40 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-60) |
 | 60% | 99Freelas | Desenvolvimento de assistente corporativo com IA integrado ao WhatsApp | Orçamento não informado · 27 propostas | 15/12 18:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-corporativo-com-ia-integrado-ao-whatsapp-805464) |
 | 55% | 99Freelas | Configuração e Instalação do n8n em VPS HostGator | Orçamento não informado · 25 propostas | 15/12 13:36 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-e-instalacao-do-n8n-em-vps-hostgator-805382) |
@@ -104,7 +104,6 @@
 | 70% | 99Freelas | Automação de cotação de autopeças via WhatsApp com IA e n8n | Orçamento não informado · 25 propostas | 13/12 11:18 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-cotacao-de-autopecas-via-whatsapp-com-ia-e-n8n-804863) |
 | 70% | Freelancer.com | Automotive Marketplace App Development | USD 10000–20000 (fixo) · 3 propostas | 13/12 10:30 | [Ver projeto](https://www.freelancer.com/projects/ios/Automotive-Marketplace-App-Development) |
 | 55% | Freelancer.com | Email Infrastructure & Backend Engineer - KumoMTA, WildDuck, Proxmox, Ansible & APIs | USD 3000–5000 (fixo) · 29 propostas | 13/12 06:05 | [Ver projeto](https://www.freelancer.com/projects/backend-development/Email-Infrastructure-Backend-Engineer) |
-| 85% | Workana | Desenvolvimento de Bot com Inteligência Artificial para Atendimento no Whatsapp | USD 100 - 250 · 30 propostas | 12/12 22:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-atendimento-no-whatsapp-1) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
