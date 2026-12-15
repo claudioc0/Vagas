@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 15/12/2026 às 00:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6399 vagas | **Elegíveis (Score >= 60):** 190 vagas
+> **Última Atualização:** 15/12/2026 às 00:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6402 vagas | **Elegíveis (Score >= 60):** 190 vagas
 
 ---
 
@@ -105,8 +105,6 @@
 | 60% | Freelancer.com | Multilingual AI Writing Tools Integration | USD 250–750 (fixo) · 21 propostas | 12/12 05:42 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Multilingual-Writing-Tools-Integration) |
 | 70% | Workana | Desenvolvimento de Plataforma Iot com Esp32 e Bluetooth Ble | USD 250 - 500 · 30 propostas | 12/12 02:55 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-iot-com-esp32-e-bluetooth-ble) |
 | 55% | 99Freelas | Robô de automação de sinais | Orçamento não informado · 22 propostas | 12/12 01:34 | [Ver projeto](https://www.99freelas.com.br/project/robo-de-automacao-de-sinais-804736) |
-| 65% | 99Freelas | Automacao predial com Home Assistant | Orçamento não informado · 4 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
-| 55% | 99Freelas | Automação predial com Home Assistant | Orçamento não informado · 30 propostas | 12/12 00:42 | [Ver projeto](https://www.99freelas.com.br/project/automacao-predial-com-home-assistant-804731) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
