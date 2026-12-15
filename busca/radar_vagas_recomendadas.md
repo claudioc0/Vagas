@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 15/12/2026 às 21:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6678 vagas | **Elegíveis (Score >= 60):** 199 vagas
+> **Última Atualização:** 15/12/2026 às 21:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6688 vagas | **Elegíveis (Score >= 60):** 202 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | hsnlabs | AI Engineer Jr. · AI Agents | Remoto | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://hsnlabs.ai/vagas/ai-engineer-jr/) |
 | **100%** | Deloitte | Engenheiro(a) de IA Generativa (Agentic AI) Júnior | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://deloitte.inhire.app/vagas/42a41b54-ce64-4def-a6cf-f85872e37c7e/engenheiroa-de-ia-generativa-agentic-ai-junior-recife) |
 | **100%** | BairesDev | Desenvolvedor React Junior - Trabalho Remoto | Remoto | `React, TypeScript, Node.js, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4501232269) |
 | **100%** | BairesDev | Junior Frontend Developer - Remote Work | Remoto | `React, TypeScript, Node.js, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4501216997) |
@@ -58,7 +59,6 @@
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497865080) |
 | **95%** | Oportunidades | ANALISTA DE DADOS JUNIOR | Remoto | `Python, SQL` | [Candidatar-se](https://bancorbras.gupy.io/job/eyJqb2JJZCI6MTI4NDgzOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 | **90%** | Digisystem | Desenvolvedor Backend Junior | Indefinido | `Node.js, SQL, Docker, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4500202423) |
-| **90%** | Capgemini | Data Scientist (Customer & Agent Solutions) | Remoto | `Python, SQL, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4487808956/?) |
 
 ---
 
