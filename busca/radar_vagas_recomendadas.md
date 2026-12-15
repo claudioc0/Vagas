@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 15/12/2026 às 20:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6660 vagas | **Elegíveis (Score >= 60):** 195 vagas
+> **Última Atualização:** 15/12/2026 às 21:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6678 vagas | **Elegíveis (Score >= 60):** 199 vagas
 
 ---
 
@@ -105,7 +105,6 @@
 | 70% | Freelancer.com | Automotive Marketplace App Development | USD 10000–20000 (fixo) · 3 propostas | 13/12 10:30 | [Ver projeto](https://www.freelancer.com/projects/ios/Automotive-Marketplace-App-Development) |
 | 55% | Freelancer.com | Email Infrastructure & Backend Engineer - KumoMTA, WildDuck, Proxmox, Ansible & APIs | USD 3000–5000 (fixo) · 29 propostas | 13/12 06:05 | [Ver projeto](https://www.freelancer.com/projects/backend-development/Email-Infrastructure-Backend-Engineer) |
 | 85% | Workana | Desenvolvimento de Bot com Inteligência Artificial para Atendimento no Whatsapp | USD 100 - 250 · 30 propostas | 12/12 22:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-com-inteligencia-artificial-para-atendimento-no-whatsapp-1) |
-| 100% | Workana | Desenvolvimento de Plataforma Saas de Inteligência Artificial para Intervenção Clínica | Más de USD 3.000 · 28 propostas | 12/12 20:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-inteligencia-artificial-para-intervencao-clinica) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
