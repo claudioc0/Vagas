@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 16/12/2026 às 07:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6827 vagas | **Elegíveis (Score >= 60):** 206 vagas
+> **Última Atualização:** 16/12/2026 às 08:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6829 vagas | **Elegíveis (Score >= 60):** 206 vagas
 
 ---
 
@@ -78,6 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | Freelancer.com | Tableau Higher Education Enrolment and Retention Dashboard | USD 15–25 (por hora) · 7 propostas | 16/12 07:53 | [Ver projeto](https://www.freelancer.com/projects/tableau/Tableau-Higher-Education-Enrolment) |
+| 65% | Freelancer.com | Power BI Field Service Operations Dashboard | USD 25–50 (por hora) · 10 propostas | 16/12 07:49 | [Ver projeto](https://www.freelancer.com/projects/power-bi/Power-Field-Service-Operations-Dashboard) |
 | 80% | Workana | Configuração de automação de respostas no Whatsapp com Inteligência Artificial | USD 500 - 1.000 · 6 propostas | 16/12 03:34 | [Ver projeto](https://www.workana.com/job/configuracao-de-automacao-de-respostas-no-whatsapp-com-inteligencia-artificial) |
 | 85% | Workana | Desenvolvimento de Agente de Ia para Qualificacao de Leads e tinder | USD 500 - 1.000 · 28 propostas | 16/12 03:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-qualificacao-de-leads-e-tinder) |
 | 55% | Workana | Integração e Automação de Redes Sociais com Make.com e Lastlink | USD 100 - 250 · 27 propostas | 16/12 02:27 | [Ver projeto](https://www.workana.com/job/integracao-e-automacao-de-redes-sociais-com-make-com-e-lastlink) |
@@ -106,8 +108,6 @@
 | 65% | Freelancer.com | Secure n8n VPS Deployment | USD 30–250 (fixo) · 10 propostas | 13/12 21:59 | [Ver projeto](https://www.freelancer.com/projects/docker/Secure-VPS-Deployment) |
 | 60% | 99Freelas | Criação de site WordPress para empresa de inteligência artificial | Orçamento não informado · 26 propostas | 13/12 19:44 | [Ver projeto](https://www.99freelas.com.br/project/criacao-de-site-wordpress-para-empresa-de-inteligencia-artificial-804983) |
 | 60% | Freelancer.com | Co-Founder for AI Development Agency | USD 15–25 (por hora) · 27 propostas | 13/12 14:43 | [Ver projeto](https://www.freelancer.com/projects/ai-development/Founder-for-Development-Agency) |
-| 55% | Freelancer.com | Telegram Channel Automation Management System | USD 30–250 (fixo) · 28 propostas | 13/12 11:27 | [Ver projeto](https://www.freelancer.com/projects/telegram-api/Telegram-Channel-Automation-Management) |
-| 70% | 99Freelas | Automação de cotação de autopeças via WhatsApp com IA e n8n | Orçamento não informado · 25 propostas | 13/12 11:18 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-cotacao-de-autopecas-via-whatsapp-com-ia-e-n8n-804863) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
