@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 15/12/2026 às 23:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6725 vagas | **Elegíveis (Score >= 60):** 202 vagas
+> **Última Atualização:** 16/12/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6735 vagas | **Elegíveis (Score >= 60):** 202 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | 99Freelas | Instalar Sistema Node.js em VPS | Orçamento não informado · 15 propostas | 15/12 23:40 | [Ver projeto](https://www.99freelas.com.br/project/instalar-sistema-node-js-em-vps-805540) |
+| 55% | 99Freelas | Instalar Sistema Node.js em VPS | Orçamento não informado · 27 propostas | 15/12 23:40 | [Ver projeto](https://www.99freelas.com.br/project/instalar-sistema-node-js-em-vps-805540) |
 | 55% | 99Freelas | Revisão independente de segurança e DevSecOps (Docker e n8n) | Orçamento não informado · 27 propostas | 15/12 20:06 | [Ver projeto](https://www.99freelas.com.br/project/revisao-independente-de-seguranca-e-devsecops-docker-e-n8n-805488) |
 | 80% | Workana | Automatização de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 15/12 18:40 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-60) |
 | 60% | 99Freelas | Desenvolvimento de assistente corporativo com IA integrado ao WhatsApp | Orçamento não informado · 27 propostas | 15/12 18:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-corporativo-com-ia-integrado-ao-whatsapp-805464) |
