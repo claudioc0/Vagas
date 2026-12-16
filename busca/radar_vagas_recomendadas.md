@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 16/12/2026 às 00:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6753 vagas | **Elegíveis (Score >= 60):** 202 vagas
+> **Última Atualização:** 16/12/2026 às 01:01 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6788 vagas | **Elegíveis (Score >= 60):** 205 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 75% | Freelancer.com | Experts Wanted: Get Paid to Build an AI Agent That Sells Your Expertise (TwinCafe, 10+ Openings) | USD 20 (por hora) · 17 propostas | 16/12 00:39 | [Ver projeto](https://www.freelancer.com/projects/ai-agents/Experts-Wanted-Get-Paid-Build) |
+| 75% | Freelancer.com | Experts Wanted: Get Paid to Build an AI Agent That Sells Your Expertise (TwinCafe, 10+ Openings) | USD 20 (por hora) · 18 propostas | 16/12 00:39 | [Ver projeto](https://www.freelancer.com/projects/ai-agents/Experts-Wanted-Get-Paid-Build) |
 | 55% | 99Freelas | Instalar Sistema Node.js em VPS | Orçamento não informado · 27 propostas | 15/12 23:40 | [Ver projeto](https://www.99freelas.com.br/project/instalar-sistema-node-js-em-vps-805540) |
 | 55% | 99Freelas | Revisão independente de segurança e DevSecOps (Docker e n8n) | Orçamento não informado · 28 propostas | 15/12 20:06 | [Ver projeto](https://www.99freelas.com.br/project/revisao-independente-de-seguranca-e-devsecops-docker-e-n8n-805488) |
 | 80% | Workana | Automatização de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 15/12 18:40 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-60) |
