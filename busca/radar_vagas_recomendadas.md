@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 16/12/2026 às 03:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6805 vagas | **Elegíveis (Score >= 60):** 206 vagas
+> **Última Atualização:** 16/12/2026 às 03:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6811 vagas | **Elegíveis (Score >= 60):** 206 vagas
 
 ---
 
@@ -78,8 +78,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 95% | Workana | Desenvolvimento de Agente de Ia para Qualificacao de Leads e tinder | USD 500 - 1.000 · 8 propostas | 16/12 03:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-qualificacao-de-leads-e-tinder) |
 | 55% | Workana | Integração e Automação de Redes Sociais com Make.com e Lastlink | USD 100 - 250 · 22 propostas | 16/12 02:27 | [Ver projeto](https://www.workana.com/job/integracao-e-automacao-de-redes-sociais-com-make-com-e-lastlink) |
-| 55% | Workana | Desenvolvimento de Chatbot Inteligente para Atendimento e Agendamento Automático | USD 100 - 250 · 21 propostas | 16/12 01:49 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-inteligente-para-atendimento-e-agendamento-automatico) |
+| 55% | Workana | Desenvolvimento de Chatbot Inteligente para Atendimento e Agendamento Automático | USD 100 - 250 · 22 propostas | 16/12 01:49 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-inteligente-para-atendimento-e-agendamento-automatico) |
 | 70% | Freelancer.com | Experts Wanted: Get Paid to Build an AI Agent That Sells Your Expertise (TwinCafe, 10+ Openings) | USD 20 (por hora) · 23 propostas | 16/12 00:39 | [Ver projeto](https://www.freelancer.com/projects/ai-agents/Experts-Wanted-Get-Paid-Build) |
 | 55% | 99Freelas | Instalar Sistema Node.js em VPS | Orçamento não informado · 27 propostas | 15/12 23:40 | [Ver projeto](https://www.99freelas.com.br/project/instalar-sistema-node-js-em-vps-805540) |
 | 55% | 99Freelas | Revisão independente de segurança e DevSecOps (Docker e n8n) | Orçamento não informado · 29 propostas | 15/12 20:06 | [Ver projeto](https://www.99freelas.com.br/project/revisao-independente-de-seguranca-e-devsecops-docker-e-n8n-805488) |
@@ -107,7 +108,6 @@
 | 55% | Freelancer.com | Telegram Channel Automation Management System | USD 30–250 (fixo) · 28 propostas | 13/12 11:27 | [Ver projeto](https://www.freelancer.com/projects/telegram-api/Telegram-Channel-Automation-Management) |
 | 70% | 99Freelas | Automação de cotação de autopeças via WhatsApp com IA e n8n | Orçamento não informado · 25 propostas | 13/12 11:18 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-cotacao-de-autopecas-via-whatsapp-com-ia-e-n8n-804863) |
 | 70% | Freelancer.com | Automotive Marketplace App Development | USD 10000–20000 (fixo) · 3 propostas | 13/12 10:30 | [Ver projeto](https://www.freelancer.com/projects/ios/Automotive-Marketplace-App-Development) |
-| 55% | Freelancer.com | Email Infrastructure & Backend Engineer - KumoMTA, WildDuck, Proxmox, Ansible & APIs | USD 3000–5000 (fixo) · 29 propostas | 13/12 06:05 | [Ver projeto](https://www.freelancer.com/projects/backend-development/Email-Infrastructure-Backend-Engineer) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
