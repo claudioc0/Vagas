@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 16/12/2026 às 03:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6811 vagas | **Elegíveis (Score >= 60):** 206 vagas
+> **Última Atualização:** 16/12/2026 às 03:41 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6813 vagas | **Elegíveis (Score >= 60):** 206 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 80% | Workana | Configuração de automação de respostas no Whatsapp com Inteligência Artificial | USD 500 - 1.000 · 6 propostas | 16/12 03:34 | [Ver projeto](https://www.workana.com/job/configuracao-de-automacao-de-respostas-no-whatsapp-com-inteligencia-artificial) |
 | 90% | Workana | Desenvolvimento de Agente de Ia para Qualificacao de Leads e tinder | USD 500 - 1.000 · 11 propostas | 16/12 03:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-qualificacao-de-leads-e-tinder) |
 | 55% | Workana | Integração e Automação de Redes Sociais com Make.com e Lastlink | USD 100 - 250 · 24 propostas | 16/12 02:27 | [Ver projeto](https://www.workana.com/job/integracao-e-automacao-de-redes-sociais-com-make-com-e-lastlink) |
 | 55% | Workana | Desenvolvimento de Chatbot Inteligente para Atendimento e Agendamento Automático | USD 100 - 250 · 23 propostas | 16/12 01:49 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-inteligente-para-atendimento-e-agendamento-automatico) |
@@ -107,7 +108,6 @@
 | 60% | Freelancer.com | Co-Founder for AI Development Agency | USD 15–25 (por hora) · 27 propostas | 13/12 14:43 | [Ver projeto](https://www.freelancer.com/projects/ai-development/Founder-for-Development-Agency) |
 | 55% | Freelancer.com | Telegram Channel Automation Management System | USD 30–250 (fixo) · 28 propostas | 13/12 11:27 | [Ver projeto](https://www.freelancer.com/projects/telegram-api/Telegram-Channel-Automation-Management) |
 | 70% | 99Freelas | Automação de cotação de autopeças via WhatsApp com IA e n8n | Orçamento não informado · 25 propostas | 13/12 11:18 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-cotacao-de-autopecas-via-whatsapp-com-ia-e-n8n-804863) |
-| 70% | Freelancer.com | Automotive Marketplace App Development | USD 10000–20000 (fixo) · 3 propostas | 13/12 10:30 | [Ver projeto](https://www.freelancer.com/projects/ios/Automotive-Marketplace-App-Development) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
