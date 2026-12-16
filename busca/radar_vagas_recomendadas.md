@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 16/12/2026 às 22:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7020 vagas | **Elegíveis (Score >= 60):** 210 vagas
+> **Última Atualização:** 16/12/2026 às 22:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7021 vagas | **Elegíveis (Score >= 60):** 210 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 75% | Workana | Plataforma Jurídica com Ia para Análise de Decisões Trabalhistas | USD 100 - 250 · 24 propostas | 16/12 22:04 | [Ver projeto](https://www.workana.com/job/plataforma-juridica-com-ia-para-analise-de-decisoes-trabalhistas) |
+| 75% | Workana | Plataforma Jurídica com Ia para Análise de Decisões Trabalhistas | USD 100 - 250 · 25 propostas | 16/12 22:04 | [Ver projeto](https://www.workana.com/job/plataforma-juridica-com-ia-para-analise-de-decisoes-trabalhistas) |
 | 70% | 99Freelas | Automação WhatsApp e WordPress: viabilidade KML/KMZ, OpenAI e Sheets | Orçamento não informado · 22 propostas | 16/12 15:38 | [Ver projeto](https://www.99freelas.com.br/project/automacao-whatsapp-e-wordpress-viabilidade-kml-kmz-openai-e-sheets-805655) |
 | 65% | 99Freelas | Desenvolvimento full stack de plataforma digital de pagamentos e carteira | Orçamento não informado · 7 propostas | 16/12 14:50 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-full-stack-de-plataforma-digital-de-pagamentos-e-carteira-805639) |
 | 55% | Freelancer.com | Tableau Higher Education Enrolment and Retention Dashboard | USD 15–25 (por hora) · 21 propostas | 16/12 07:53 | [Ver projeto](https://www.freelancer.com/projects/tableau/Tableau-Higher-Education-Enrolment) |
