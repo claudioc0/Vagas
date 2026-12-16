@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 16/12/2026 às 21:45 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 16/12/2026 às 22:00 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 7016 vagas | **Elegíveis (Score >= 60):** 210 vagas
 
 ---
@@ -80,7 +80,7 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 70% | 99Freelas | Automação WhatsApp e WordPress: viabilidade KML/KMZ, OpenAI e Sheets | Orçamento não informado · 22 propostas | 16/12 15:38 | [Ver projeto](https://www.99freelas.com.br/project/automacao-whatsapp-e-wordpress-viabilidade-kml-kmz-openai-e-sheets-805655) |
 | 65% | 99Freelas | Desenvolvimento full stack de plataforma digital de pagamentos e carteira | Orçamento não informado · 7 propostas | 16/12 14:50 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-full-stack-de-plataforma-digital-de-pagamentos-e-carteira-805639) |
-| 60% | Freelancer.com | Tableau Higher Education Enrolment and Retention Dashboard | USD 15–25 (por hora) · 20 propostas | 16/12 07:53 | [Ver projeto](https://www.freelancer.com/projects/tableau/Tableau-Higher-Education-Enrolment) |
+| 55% | Freelancer.com | Tableau Higher Education Enrolment and Retention Dashboard | USD 15–25 (por hora) · 21 propostas | 16/12 07:53 | [Ver projeto](https://www.freelancer.com/projects/tableau/Tableau-Higher-Education-Enrolment) |
 | 55% | Freelancer.com | Power BI Field Service Operations Dashboard | USD 25–50 (por hora) · 30 propostas | 16/12 07:49 | [Ver projeto](https://www.freelancer.com/projects/power-bi/Power-Field-Service-Operations-Dashboard) |
 | 80% | Workana | Configuração de automação de respostas no Whatsapp com Inteligência Artificial | USD 500 - 1.000 · 6 propostas | 16/12 03:34 | [Ver projeto](https://www.workana.com/job/configuracao-de-automacao-de-respostas-no-whatsapp-com-inteligencia-artificial) |
 | 85% | Workana | Desenvolvimento de Agente de Ia para Qualificacao de Leads e tinder | USD 500 - 1.000 · 30 propostas | 16/12 03:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-qualificacao-de-leads-e-tinder) |
@@ -107,7 +107,6 @@
 | 55% | Freelancer.com | Email & CRM Specialist (Klaviyo + Salesforce) | USD 25–50 (por hora) · 28 propostas | 13/12 23:56 | [Ver projeto](https://www.freelancer.com/projects/klaviyo/Email-CRM-Specialist-Klaviyo-Salesforce) |
 | 80% | Freelancer.com | CRM + AI Automation Build for Realtor/Mortgage Broker and E-commerce Brand | USD 50 (por hora) · 28 propostas | 13/12 23:27 | [Ver projeto](https://www.freelancer.com/projects/lead-generation/CRM-Automation-Build-for-Realtor) |
 | 55% | Workana | Desenvolvimento da tela inicial para plataforma de aluguel de chácaras | USD 100 - 250 · 23 propostas | 13/12 22:33 | [Ver projeto](https://www.workana.com/job/desenvolvimento-da-tela-inicial-para-plataforma-de-aluguel-de-chacaras) |
-| 65% | Freelancer.com | Secure n8n VPS Deployment | USD 30–250 (fixo) · 10 propostas | 13/12 21:59 | [Ver projeto](https://www.freelancer.com/projects/docker/Secure-VPS-Deployment) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
