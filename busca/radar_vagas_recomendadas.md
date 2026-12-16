@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 16/12/2026 às 02:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 6802 vagas | **Elegíveis (Score >= 60):** 206 vagas
+> **Última Atualização:** 16/12/2026 às 03:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 6805 vagas | **Elegíveis (Score >= 60):** 206 vagas
 
 ---
 
@@ -78,9 +78,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Workana | Integração e Automação de Redes Sociais com Make.com e Lastlink | USD 100 - 250 · 21 propostas | 16/12 02:27 | [Ver projeto](https://www.workana.com/job/integracao-e-automacao-de-redes-sociais-com-make-com-e-lastlink) |
-| 60% | Workana | Desenvolvimento de Chatbot Inteligente para Atendimento e Agendamento Automático | USD 100 - 250 · 20 propostas | 16/12 01:49 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-inteligente-para-atendimento-e-agendamento-automatico) |
-| 70% | Freelancer.com | Experts Wanted: Get Paid to Build an AI Agent That Sells Your Expertise (TwinCafe, 10+ Openings) | USD 20 (por hora) · 22 propostas | 16/12 00:39 | [Ver projeto](https://www.freelancer.com/projects/ai-agents/Experts-Wanted-Get-Paid-Build) |
+| 55% | Workana | Integração e Automação de Redes Sociais com Make.com e Lastlink | USD 100 - 250 · 22 propostas | 16/12 02:27 | [Ver projeto](https://www.workana.com/job/integracao-e-automacao-de-redes-sociais-com-make-com-e-lastlink) |
+| 55% | Workana | Desenvolvimento de Chatbot Inteligente para Atendimento e Agendamento Automático | USD 100 - 250 · 21 propostas | 16/12 01:49 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-inteligente-para-atendimento-e-agendamento-automatico) |
+| 70% | Freelancer.com | Experts Wanted: Get Paid to Build an AI Agent That Sells Your Expertise (TwinCafe, 10+ Openings) | USD 20 (por hora) · 23 propostas | 16/12 00:39 | [Ver projeto](https://www.freelancer.com/projects/ai-agents/Experts-Wanted-Get-Paid-Build) |
 | 55% | 99Freelas | Instalar Sistema Node.js em VPS | Orçamento não informado · 27 propostas | 15/12 23:40 | [Ver projeto](https://www.99freelas.com.br/project/instalar-sistema-node-js-em-vps-805540) |
 | 55% | 99Freelas | Revisão independente de segurança e DevSecOps (Docker e n8n) | Orçamento não informado · 29 propostas | 15/12 20:06 | [Ver projeto](https://www.99freelas.com.br/project/revisao-independente-de-seguranca-e-devsecops-docker-e-n8n-805488) |
 | 80% | Workana | Automatização de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 15/12 18:40 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-60) |
