@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 16/12/2026 às 12:15 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 16/12/2026 às 12:30 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 6850 vagas | **Elegíveis (Score >= 60):** 206 vagas
 
 ---
@@ -79,7 +79,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 60% | Freelancer.com | Tableau Higher Education Enrolment and Retention Dashboard | USD 15–25 (por hora) · 19 propostas | 16/12 07:53 | [Ver projeto](https://www.freelancer.com/projects/tableau/Tableau-Higher-Education-Enrolment) |
-| 55% | Freelancer.com | Power BI Field Service Operations Dashboard | USD 25–50 (por hora) · 28 propostas | 16/12 07:49 | [Ver projeto](https://www.freelancer.com/projects/power-bi/Power-Field-Service-Operations-Dashboard) |
+| 55% | Freelancer.com | Power BI Field Service Operations Dashboard | USD 25–50 (por hora) · 29 propostas | 16/12 07:49 | [Ver projeto](https://www.freelancer.com/projects/power-bi/Power-Field-Service-Operations-Dashboard) |
 | 80% | Workana | Configuração de automação de respostas no Whatsapp com Inteligência Artificial | USD 500 - 1.000 · 6 propostas | 16/12 03:34 | [Ver projeto](https://www.workana.com/job/configuracao-de-automacao-de-respostas-no-whatsapp-com-inteligencia-artificial) |
 | 85% | Workana | Desenvolvimento de Agente de Ia para Qualificacao de Leads e tinder | USD 500 - 1.000 · 30 propostas | 16/12 03:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-qualificacao-de-leads-e-tinder) |
 | 55% | Workana | Integração e Automação de Redes Sociais com Make.com e Lastlink | USD 100 - 250 · 27 propostas | 16/12 02:27 | [Ver projeto](https://www.workana.com/job/integracao-e-automacao-de-redes-sociais-com-make-com-e-lastlink) |
