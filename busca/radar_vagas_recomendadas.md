@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 17/12/2026 às 13:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7172 vagas | **Elegíveis (Score >= 60):** 211 vagas
+> **Última Atualização:** 17/12/2026 às 13:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7181 vagas | **Elegíveis (Score >= 60):** 211 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Workana | Desenvolvimento de Aplicativo Assistente Virtual Ia para Android (ylex) | USD 500 - 1.000 · 26 propostas | 17/12 13:33 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-assistente-virtual-ia-para-android-ylex) |
 | 55% | Workana | Desenvolvimento e Finalização de Marketplace Web com React, Supabase e Stripe Connect | USD 250 - 500 · 27 propostas | 17/12 11:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-finalizacao-de-marketplace-web-com-react-supabase-e-stripe-connect) |
 | 60% | 99Freelas | Criador de Agente ia para what | Orçamento não informado · 30 propostas | 17/12 09:46 | [Ver projeto](https://www.99freelas.com.br/project/criador-de-agente-ia-para-what-805808) |
 | 100% | Workana | Desenvolvimento de automação de respostas Sms com Inteligência Artificial | USD 100 - 250 · 14 propostas | 17/12 09:40 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-respostas-sms-com-inteligencia-artificial) |
@@ -107,7 +108,6 @@
 | 55% | 99Freelas | Configuração e Instalação do n8n em VPS HostGator | Orçamento não informado · 25 propostas | 15/12 13:36 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-e-instalacao-do-n8n-em-vps-hostgator-805382) |
 | 60% | 99Freelas | Automação de impressão de etiquetas (2 vias) com Odoo e n8n | Orçamento não informado · 19 propostas | 15/12 11:07 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-impressao-de-etiquetas-2-vias-com-odoo-e-n8n-805314) |
 | 65% | Freelancer.com | Food System Integration and BOM Analysis | AUD 50–400 (fixo) · 7 propostas | 15/12 08:14 | [Ver projeto](https://www.freelancer.com/projects/mechanical-design/Food-System-Integration-BOM-Analysis) |
-| 55% | Workana | Criacao de Chatbot Automatizado no Whatsapp para Atendimento e Agendamentos | USD 100 - 250 · 26 propostas | 15/12 01:50 | [Ver projeto](https://www.workana.com/job/criacao-de-chatbot-automatizado-no-whatsapp-para-atendimento-e-agendamentos) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
