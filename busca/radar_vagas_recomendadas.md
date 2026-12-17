@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 17/12/2026 às 09:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7149 vagas | **Elegíveis (Score >= 60):** 211 vagas
+> **Última Atualização:** 17/12/2026 às 09:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7150 vagas | **Elegíveis (Score >= 60):** 211 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Freelancer.com | Vision-Action Drone Autonomy System | USD 250–750 (fixo) · 23 propostas | 17/12 09:28 | [Ver projeto](https://www.freelancer.com/projects/machine-learning/Vision-Action-Drone-Autonomy-System) |
 | 75% | Freelancer.com | Korean MMORPG Automation Platform Development | USD 250–750 (fixo) · 13 propostas | 17/12 07:29 | [Ver projeto](https://www.freelancer.com/projects/optical-character-recognition/Korean-MMORPG-Automation-Platform) |
 | 75% | Freelancer.com | WhatsApp Order Notification Automation | USD 25–50 (por hora) · 0 propostas | 17/12 06:36 | [Ver projeto](https://www.freelancer.com/projects/api/WhatsApp-Order-Notification-Automation) |
 | 60% | Workana | Desenvolvimento de página web para gestão de negócios | USD 500 - 1.000 · 20 propostas | 17/12 06:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-pagina-web-para-gestao-de-negocios) |
@@ -107,7 +108,6 @@
 | 60% | 99Freelas | Atualização do sistema de atendimento automático com IA | Orçamento não informado · 26 propostas | 14/12 18:46 | [Ver projeto](https://www.99freelas.com.br/project/atualizacao-do-sistema-de-atendimento-automatico-com-ia-805195) |
 | 60% | 99Freelas | Especialista em n8n + WhatsApp Cloud API (Meta) para sessão pontual de 1h | Orçamento não informado · 12 propostas | 14/12 16:49 | [Ver projeto](https://www.99freelas.com.br/project/especialista-em-n8n-whatsapp-cloud-api-meta-para-sessao-pontual-de-1h-805150) |
 | 55% | 99Freelas | Migração da conexão do n8n para WhatsApp Cloud API da Meta em sessão de 1h | Orçamento não informado · 26 propostas | 14/12 16:49 | [Ver projeto](https://www.99freelas.com.br/project/migracao-da-conexao-do-n8n-para-whatsapp-cloud-api-da-meta-em-sessao-de-1h-805150) |
-| 70% | Workana | Desenvolvimento de sistema para automacao de mensagens no Whatsapp e Tiktok | USD 250 - 500 · 30 propostas | 14/12 12:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-para-automacao-de-mensagens-no-whatsapp-e-tiktok) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
