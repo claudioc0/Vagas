@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 17/12/2026 às 21:01 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7305 vagas | **Elegíveis (Score >= 60):** 212 vagas
+> **Última Atualização:** 17/12/2026 às 21:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7314 vagas | **Elegíveis (Score >= 60):** 212 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | 99Freelas | Manutenção de site, uso de IA e WordPress | Orçamento não informado · 12 propostas | 17/12 20:48 | [Ver projeto](https://www.99freelas.com.br/project/manutencao-de-site-uso-de-ia-e-wordpress-805946) |
+| 60% | 99Freelas | Manutenção de site, uso de IA e WordPress | Orçamento não informado · 28 propostas | 17/12 20:48 | [Ver projeto](https://www.99freelas.com.br/project/manutencao-de-site-uso-de-ia-e-wordpress-805946) |
 | 60% | Workana | Desenvolvimento de Aplicativo Assistente Virtual Ia para Android (ylex) | USD 500 - 1.000 · 26 propostas | 17/12 13:33 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-assistente-virtual-ia-para-android-ylex) |
 | 55% | Workana | Desenvolvimento e Finalização de Marketplace Web com React, Supabase e Stripe Connect | USD 250 - 500 · 27 propostas | 17/12 11:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-finalizacao-de-marketplace-web-com-react-supabase-e-stripe-connect) |
 | 60% | 99Freelas | Criador de Agente ia para what | Orçamento não informado · 30 propostas | 17/12 09:46 | [Ver projeto](https://www.99freelas.com.br/project/criador-de-agente-ia-para-what-805808) |
