@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 17/12/2026 às 08:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7146 vagas | **Elegíveis (Score >= 60):** 211 vagas
+> **Última Atualização:** 17/12/2026 às 08:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7147 vagas | **Elegíveis (Score >= 60):** 211 vagas
 
 ---
 
@@ -80,7 +80,7 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 75% | Freelancer.com | Korean MMORPG Automation Platform Development | USD 250–750 (fixo) · 13 propostas | 17/12 07:29 | [Ver projeto](https://www.freelancer.com/projects/optical-character-recognition/Korean-MMORPG-Automation-Platform) |
 | 75% | Freelancer.com | WhatsApp Order Notification Automation | USD 25–50 (por hora) · 0 propostas | 17/12 06:36 | [Ver projeto](https://www.freelancer.com/projects/api/WhatsApp-Order-Notification-Automation) |
-| 60% | Workana | Desenvolvimento de página web para gestão de negócios | USD 500 - 1.000 · 19 propostas | 17/12 06:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-pagina-web-para-gestao-de-negocios) |
+| 60% | Workana | Desenvolvimento de página web para gestão de negócios | USD 500 - 1.000 · 20 propostas | 17/12 06:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-pagina-web-para-gestao-de-negocios) |
 | 80% | Freelancer.com | Healthcare AI Prompt Development | USD 250–750 (fixo) · 7 propostas | 17/12 03:59 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Healthcare-Prompt-Development) |
 | 75% | Workana | Desenvolvimento de Sistema de Gestão Escolar Web e Aplicativos Móveis (Ios e Android) | USD 1.000 - 3.000 · 27 propostas | 17/12 03:17 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-gestao-escolar-web-e-aplicativos-moveis-ios-e-android) |
 | 80% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial e Integração a Sistema | USD 250 - 500 · 30 propostas | 17/12 03:14 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-e-integracao-a-sistema) |
