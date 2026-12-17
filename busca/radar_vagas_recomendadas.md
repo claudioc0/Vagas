@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 17/12/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7262 vagas | **Elegíveis (Score >= 60):** 212 vagas
+> **Última Atualização:** 17/12/2026 às 18:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7276 vagas | **Elegíveis (Score >= 60):** 212 vagas
 
 ---
 
@@ -85,7 +85,7 @@
 | 65% | Workana | Desenvolvimento de sistema web comercial com agendamento e pagamentos | USD 250 - 500 · 21 propostas | 17/12 09:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-comercial-com-agendamento-e-pagamentos) |
 | 60% | Freelancer.com | Vision-Action Drone Autonomy System | USD 250–750 (fixo) · 23 propostas | 17/12 09:28 | [Ver projeto](https://www.freelancer.com/projects/machine-learning/Vision-Action-Drone-Autonomy-System) |
 | 75% | Freelancer.com | Korean MMORPG Automation Platform Development | USD 250–750 (fixo) · 13 propostas | 17/12 07:29 | [Ver projeto](https://www.freelancer.com/projects/optical-character-recognition/Korean-MMORPG-Automation-Platform) |
-| 75% | Freelancer.com | WhatsApp Order Notification Automation | USD 25–50 (por hora) · 1 propostas | 17/12 06:36 | [Ver projeto](https://www.freelancer.com/projects/api/WhatsApp-Order-Notification-Automation) |
+| 75% | Freelancer.com | WhatsApp Order Notification Automation | USD 25–50 (por hora) · 2 propostas | 17/12 06:36 | [Ver projeto](https://www.freelancer.com/projects/api/WhatsApp-Order-Notification-Automation) |
 | 55% | Workana | Desenvolvimento de página web para gestão de negócios | USD 500 - 1.000 · 27 propostas | 17/12 06:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-pagina-web-para-gestao-de-negocios) |
 | 80% | Freelancer.com | Healthcare AI Prompt Development | USD 250–750 (fixo) · 7 propostas | 17/12 03:59 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Healthcare-Prompt-Development) |
 | 75% | Workana | Desenvolvimento de Sistema de Gestão Escolar Web e Aplicativos Móveis (Ios e Android) | USD 1.000 - 3.000 · 27 propostas | 17/12 03:17 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-gestao-escolar-web-e-aplicativos-moveis-ios-e-android) |
