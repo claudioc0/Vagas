@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 17/12/2026 às 09:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7152 vagas | **Elegíveis (Score >= 60):** 211 vagas
+> **Última Atualização:** 17/12/2026 às 10:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7153 vagas | **Elegíveis (Score >= 60):** 211 vagas
 
 ---
 
@@ -78,12 +78,13 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 100% | Workana | Desenvolvimento de automação de respostas Sms com Inteligência Artificial | USD 100 - 250 · 4 propostas | 17/12 09:40 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-respostas-sms-com-inteligencia-artificial) |
-| 75% | Workana | Desenvolvimento de sistema web comercial com agendamento e pagamentos | USD 250 - 500 · 9 propostas | 17/12 09:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-comercial-com-agendamento-e-pagamentos) |
+| 65% | 99Freelas | Criador de Agente ia para what | Orçamento não informado · 20 propostas | 17/12 09:46 | [Ver projeto](https://www.99freelas.com.br/project/criador-de-agente-ia-para-what-805808) |
+| 100% | Workana | Desenvolvimento de automação de respostas Sms com Inteligência Artificial | USD 100 - 250 · 9 propostas | 17/12 09:40 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-respostas-sms-com-inteligencia-artificial) |
+| 75% | Workana | Desenvolvimento de sistema web comercial com agendamento e pagamentos | USD 250 - 500 · 10 propostas | 17/12 09:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-comercial-com-agendamento-e-pagamentos) |
 | 60% | Freelancer.com | Vision-Action Drone Autonomy System | USD 250–750 (fixo) · 23 propostas | 17/12 09:28 | [Ver projeto](https://www.freelancer.com/projects/machine-learning/Vision-Action-Drone-Autonomy-System) |
 | 75% | Freelancer.com | Korean MMORPG Automation Platform Development | USD 250–750 (fixo) · 13 propostas | 17/12 07:29 | [Ver projeto](https://www.freelancer.com/projects/optical-character-recognition/Korean-MMORPG-Automation-Platform) |
 | 75% | Freelancer.com | WhatsApp Order Notification Automation | USD 25–50 (por hora) · 0 propostas | 17/12 06:36 | [Ver projeto](https://www.freelancer.com/projects/api/WhatsApp-Order-Notification-Automation) |
-| 55% | Workana | Desenvolvimento de página web para gestão de negócios | USD 500 - 1.000 · 21 propostas | 17/12 06:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-pagina-web-para-gestao-de-negocios) |
+| 55% | Workana | Desenvolvimento de página web para gestão de negócios | USD 500 - 1.000 · 22 propostas | 17/12 06:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-pagina-web-para-gestao-de-negocios) |
 | 80% | Freelancer.com | Healthcare AI Prompt Development | USD 250–750 (fixo) · 7 propostas | 17/12 03:59 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Healthcare-Prompt-Development) |
 | 75% | Workana | Desenvolvimento de Sistema de Gestão Escolar Web e Aplicativos Móveis (Ios e Android) | USD 1.000 - 3.000 · 27 propostas | 17/12 03:17 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-gestao-escolar-web-e-aplicativos-moveis-ios-e-android) |
 | 80% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial e Integração a Sistema | USD 250 - 500 · 30 propostas | 17/12 03:14 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-e-integracao-a-sistema) |
@@ -107,7 +108,6 @@
 | 65% | Freelancer.com | Food System Integration and BOM Analysis | AUD 50–400 (fixo) · 7 propostas | 15/12 08:14 | [Ver projeto](https://www.freelancer.com/projects/mechanical-design/Food-System-Integration-BOM-Analysis) |
 | 55% | Workana | Criacao de Chatbot Automatizado no Whatsapp para Atendimento e Agendamentos | USD 100 - 250 · 26 propostas | 15/12 01:50 | [Ver projeto](https://www.workana.com/job/criacao-de-chatbot-automatizado-no-whatsapp-para-atendimento-e-agendamentos) |
 | 55% | Freelancer.com | Weintek HMI developer (EasyBuilder Pro, cMT X): finish existing project + MQTT telemetry | AUD 250–750 (fixo) · 29 propostas | 14/12 21:33 | [Ver projeto](https://www.freelancer.com/projects/mqtt/Weintek-HMI-developer-EasyBuilder-Pro) |
-| 60% | 99Freelas | Atualização do sistema de atendimento automático com IA | Orçamento não informado · 26 propostas | 14/12 18:46 | [Ver projeto](https://www.99freelas.com.br/project/atualizacao-do-sistema-de-atendimento-automatico-com-ia-805195) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
