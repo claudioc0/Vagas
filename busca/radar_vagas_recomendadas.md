@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 17/12/2026 às 10:00 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 17/12/2026 às 10:15 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 7153 vagas | **Elegíveis (Score >= 60):** 211 vagas
 
 ---
@@ -78,8 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | 99Freelas | Criador de Agente ia para what | Orçamento não informado · 20 propostas | 17/12 09:46 | [Ver projeto](https://www.99freelas.com.br/project/criador-de-agente-ia-para-what-805808) |
-| 100% | Workana | Desenvolvimento de automação de respostas Sms com Inteligência Artificial | USD 100 - 250 · 9 propostas | 17/12 09:40 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-respostas-sms-com-inteligencia-artificial) |
+| 60% | 99Freelas | Criador de Agente ia para what | Orçamento não informado · 30 propostas | 17/12 09:46 | [Ver projeto](https://www.99freelas.com.br/project/criador-de-agente-ia-para-what-805808) |
+| 100% | Workana | Desenvolvimento de automação de respostas Sms com Inteligência Artificial | USD 100 - 250 · 14 propostas | 17/12 09:40 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-respostas-sms-com-inteligencia-artificial) |
 | 75% | Workana | Desenvolvimento de sistema web comercial com agendamento e pagamentos | USD 250 - 500 · 10 propostas | 17/12 09:30 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-comercial-com-agendamento-e-pagamentos) |
 | 60% | Freelancer.com | Vision-Action Drone Autonomy System | USD 250–750 (fixo) · 23 propostas | 17/12 09:28 | [Ver projeto](https://www.freelancer.com/projects/machine-learning/Vision-Action-Drone-Autonomy-System) |
 | 75% | Freelancer.com | Korean MMORPG Automation Platform Development | USD 250–750 (fixo) · 13 propostas | 17/12 07:29 | [Ver projeto](https://www.freelancer.com/projects/optical-character-recognition/Korean-MMORPG-Automation-Platform) |
