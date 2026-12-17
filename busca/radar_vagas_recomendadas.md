@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 17/12/2026 às 02:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 17/12/2026 às 02:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 7108 vagas | **Elegíveis (Score >= 60):** 211 vagas
 
 ---
@@ -103,7 +103,6 @@
 | 55% | 99Freelas | Migração da conexão do n8n para WhatsApp Cloud API da Meta em sessão de 1h | Orçamento não informado · 26 propostas | 14/12 16:49 | [Ver projeto](https://www.99freelas.com.br/project/migracao-da-conexao-do-n8n-para-whatsapp-cloud-api-da-meta-em-sessao-de-1h-805150) |
 | 70% | Workana | Desenvolvimento de sistema para automacao de mensagens no Whatsapp e Tiktok | USD 250 - 500 · 30 propostas | 14/12 12:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-para-automacao-de-mensagens-no-whatsapp-e-tiktok) |
 | 95% | Freelancer.com | AI Developer for Automation Projects | USD 750–1500 (fixo) · 0 propostas | 14/12 03:00 | [Ver projeto](https://www.freelancer.com/projects/ai-development/Developer-for-Automation-Projects) |
-| 80% | 99Freelas | Finalizar conexão de agente de IA no n8n + Kapso (WhatsApp Coexistência) | Orçamento não informado · 27 propostas | 14/12 02:37 | [Ver projeto](https://www.99freelas.com.br/project/finalizar-conexao-de-agente-de-ia-no-n8n-kapso-whatsapp-coexistencia-805029) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
