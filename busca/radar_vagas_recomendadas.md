@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 17/12/2026 às 22:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7324 vagas | **Elegíveis (Score >= 60):** 212 vagas
+> **Última Atualização:** 17/12/2026 às 22:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7325 vagas | **Elegíveis (Score >= 60):** 212 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | 99Freelas | Plataforma web de telemedicina em saúde mental (somente empresas com CNPJ) | Orçamento não informado · 6 propostas | 17/12 22:12 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-web-de-telemedicina-em-saude-mental-somente-empresas-com-cnpj-805958) |
 | 80% | 99Freelas | Desenvolvedor Full Stack — PHP, MySQL, APIs e Automação com IA | Orçamento não informado · 4 propostas | 17/12 21:22 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-full-stack-mdash-php-mysql-apis-e-automacao-com-ia-805951) |
 | 60% | 99Freelas | Manutenção de site, uso de IA e WordPress | Orçamento não informado · 28 propostas | 17/12 20:48 | [Ver projeto](https://www.99freelas.com.br/project/manutencao-de-site-uso-de-ia-e-wordpress-805946) |
 | 60% | Workana | Desenvolvimento de Aplicativo Assistente Virtual Ia para Android (ylex) | USD 500 - 1.000 · 26 propostas | 17/12 13:33 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-assistente-virtual-ia-para-android-ylex) |
@@ -107,7 +108,6 @@
 | 55% | 99Freelas | Revisão independente de segurança e DevSecOps (Docker e n8n) | Orçamento não informado · 29 propostas | 15/12 20:06 | [Ver projeto](https://www.99freelas.com.br/project/revisao-independente-de-seguranca-e-devsecops-docker-e-n8n-805488) |
 | 80% | Workana | Automatização de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 15/12 18:40 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-60) |
 | 60% | 99Freelas | Desenvolvimento de assistente corporativo com IA integrado ao WhatsApp | Orçamento não informado · 27 propostas | 15/12 18:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-corporativo-com-ia-integrado-ao-whatsapp-805464) |
-| 55% | 99Freelas | Configuração e Instalação do n8n em VPS HostGator | Orçamento não informado · 25 propostas | 15/12 13:36 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-e-instalacao-do-n8n-em-vps-hostgator-805382) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
