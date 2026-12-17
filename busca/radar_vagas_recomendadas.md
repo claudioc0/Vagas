@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 17/12/2026 às 03:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7111 vagas | **Elegíveis (Score >= 60):** 211 vagas
+> **Última Atualização:** 17/12/2026 às 03:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7114 vagas | **Elegíveis (Score >= 60):** 211 vagas
 
 ---
 
@@ -78,6 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 80% | Workana | Desenvolvimento de Sistema de Gestão Escolar Web e Aplicativos Móveis (Ios e Android) | USD 1.000 - 3.000 · 20 propostas | 17/12 03:17 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-gestao-escolar-web-e-aplicativos-moveis-ios-e-android) |
+| 85% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial e Integração a Sistema | USD 250 - 500 · 12 propostas | 17/12 03:14 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-e-integracao-a-sistema) |
 | 65% | Freelancer.com | Windows Game Automation Vision Software | USD 250–750 (fixo) · 0 propostas | 16/12 23:15 | [Ver projeto](https://www.freelancer.com/projects/computer-vision/Windows-Game-Automation-Vision-Software) |
 | 75% | Workana | Plataforma Jurídica com Ia para Análise de Decisões Trabalhistas | USD 100 - 250 · 26 propostas | 16/12 22:04 | [Ver projeto](https://www.workana.com/job/plataforma-juridica-com-ia-para-analise-de-decisoes-trabalhistas) |
 | 70% | 99Freelas | Automação WhatsApp e WordPress: viabilidade KML/KMZ, OpenAI e Sheets | Orçamento não informado · 22 propostas | 16/12 15:38 | [Ver projeto](https://www.99freelas.com.br/project/automacao-whatsapp-e-wordpress-viabilidade-kml-kmz-openai-e-sheets-805655) |
