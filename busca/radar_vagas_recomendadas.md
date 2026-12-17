@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 17/12/2026 às 20:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7304 vagas | **Elegíveis (Score >= 60):** 212 vagas
+> **Última Atualização:** 17/12/2026 às 21:01 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7305 vagas | **Elegíveis (Score >= 60):** 212 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | 99Freelas | Manutenção de site, uso de IA e WordPress | Orçamento não informado · 12 propostas | 17/12 20:48 | [Ver projeto](https://www.99freelas.com.br/project/manutencao-de-site-uso-de-ia-e-wordpress-805946) |
 | 60% | Workana | Desenvolvimento de Aplicativo Assistente Virtual Ia para Android (ylex) | USD 500 - 1.000 · 26 propostas | 17/12 13:33 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-assistente-virtual-ia-para-android-ylex) |
 | 55% | Workana | Desenvolvimento e Finalização de Marketplace Web com React, Supabase e Stripe Connect | USD 250 - 500 · 27 propostas | 17/12 11:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-finalizacao-de-marketplace-web-com-react-supabase-e-stripe-connect) |
 | 60% | 99Freelas | Criador de Agente ia para what | Orçamento não informado · 30 propostas | 17/12 09:46 | [Ver projeto](https://www.99freelas.com.br/project/criador-de-agente-ia-para-what-805808) |
@@ -107,7 +108,6 @@
 | 60% | 99Freelas | Desenvolvimento de assistente corporativo com IA integrado ao WhatsApp | Orçamento não informado · 27 propostas | 15/12 18:35 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-corporativo-com-ia-integrado-ao-whatsapp-805464) |
 | 55% | 99Freelas | Configuração e Instalação do n8n em VPS HostGator | Orçamento não informado · 25 propostas | 15/12 13:36 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-e-instalacao-do-n8n-em-vps-hostgator-805382) |
 | 60% | 99Freelas | Automação de impressão de etiquetas (2 vias) com Odoo e n8n | Orçamento não informado · 19 propostas | 15/12 11:07 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-impressao-de-etiquetas-2-vias-com-odoo-e-n8n-805314) |
-| 65% | Freelancer.com | Food System Integration and BOM Analysis | AUD 50–400 (fixo) · 7 propostas | 15/12 08:14 | [Ver projeto](https://www.freelancer.com/projects/mechanical-design/Food-System-Integration-BOM-Analysis) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
