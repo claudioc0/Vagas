@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 17/12/2026 às 07:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7141 vagas | **Elegíveis (Score >= 60):** 211 vagas
+> **Última Atualização:** 17/12/2026 às 07:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7142 vagas | **Elegíveis (Score >= 60):** 211 vagas
 
 ---
 
@@ -78,11 +78,12 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | Freelancer.com | Korean MMORPG Automation Platform Development | USD 250–750 (fixo) · 13 propostas | 17/12 07:29 | [Ver projeto](https://www.freelancer.com/projects/optical-character-recognition/Korean-MMORPG-Automation-Platform) |
 | 75% | Freelancer.com | WhatsApp Order Notification Automation | USD 25–50 (por hora) · 0 propostas | 17/12 06:36 | [Ver projeto](https://www.freelancer.com/projects/api/WhatsApp-Order-Notification-Automation) |
-| 60% | Workana | Desenvolvimento de página web para gestão de negócios | USD 500 - 1.000 · 11 propostas | 17/12 06:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-pagina-web-para-gestao-de-negocios) |
+| 60% | Workana | Desenvolvimento de página web para gestão de negócios | USD 500 - 1.000 · 17 propostas | 17/12 06:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-pagina-web-para-gestao-de-negocios) |
 | 80% | Freelancer.com | Healthcare AI Prompt Development | USD 250–750 (fixo) · 7 propostas | 17/12 03:59 | [Ver projeto](https://www.freelancer.com/projects/ai-content-creation/Healthcare-Prompt-Development) |
 | 75% | Workana | Desenvolvimento de Sistema de Gestão Escolar Web e Aplicativos Móveis (Ios e Android) | USD 1.000 - 3.000 · 27 propostas | 17/12 03:17 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-gestao-escolar-web-e-aplicativos-moveis-ios-e-android) |
-| 80% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial e Integração a Sistema | USD 250 - 500 · 27 propostas | 17/12 03:14 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-e-integracao-a-sistema) |
+| 80% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial e Integração a Sistema | USD 250 - 500 · 28 propostas | 17/12 03:14 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-e-integracao-a-sistema) |
 | 65% | Freelancer.com | Windows Game Automation Vision Software | USD 250–750 (fixo) · 0 propostas | 16/12 23:15 | [Ver projeto](https://www.freelancer.com/projects/computer-vision/Windows-Game-Automation-Vision-Software) |
 | 75% | Workana | Plataforma Jurídica com Ia para Análise de Decisões Trabalhistas | USD 100 - 250 · 26 propostas | 16/12 22:04 | [Ver projeto](https://www.workana.com/job/plataforma-juridica-com-ia-para-analise-de-decisoes-trabalhistas) |
 | 70% | 99Freelas | Automação WhatsApp e WordPress: viabilidade KML/KMZ, OpenAI e Sheets | Orçamento não informado · 22 propostas | 16/12 15:38 | [Ver projeto](https://www.99freelas.com.br/project/automacao-whatsapp-e-wordpress-viabilidade-kml-kmz-openai-e-sheets-805655) |
