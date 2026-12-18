@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 18/12/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7340 vagas | **Elegíveis (Score >= 60):** 212 vagas
+> **Última Atualização:** 18/12/2026 às 00:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7345 vagas | **Elegíveis (Score >= 60):** 212 vagas
 
 ---
 
@@ -78,8 +78,10 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | Workana | Desenvolvimento de Ferramenta de Inteligência Comercial e Coleta de Dados para Licitações | USD 250 - 500 · 15 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ferramenta-de-inteligencia-comercial-e-coleta-de-dados-para-licitacoes) |
+| 70% | Workana | Desenvolvimento Full Stack de Plataforma Saas de Viagens Corporativas com Ia | Más de USD 3.000 · 7 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-full-stack-de-plataforma-saas-de-viagens-corporativas-com-ia) |
 | 65% | 99Freelas | Revisão de código Python e suporte técnico em sistema IoT | Orçamento não informado · 15 propostas | 17/12 23:40 | [Ver projeto](https://www.99freelas.com.br/project/revisao-de-codigo-python-e-suporte-tecnico-em-sistema-iot-805974) |
-| 80% | Workana | Desenvolvimento de plataforma web com Ia para rede nacional de apoio a Ongs de animais | USD 100 - 250 · 23 propostas | 17/12 22:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-com-ia-para-rede-nacional-de-apoio-a-ongs-de-animais) |
+| 80% | Workana | Desenvolvimento de plataforma web com Ia para rede nacional de apoio a Ongs de animais | USD 100 - 250 · 25 propostas | 17/12 22:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-com-ia-para-rede-nacional-de-apoio-a-ongs-de-animais) |
 | 65% | 99Freelas | Plataforma web de telemedicina em saúde mental (somente empresas com CNPJ) | Orçamento não informado · 6 propostas | 17/12 22:12 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-web-de-telemedicina-em-saude-mental-somente-empresas-com-cnpj-805958) |
 | 80% | 99Freelas | Desenvolvedor Full Stack — PHP, MySQL, APIs e Automação com IA | Orçamento não informado · 4 propostas | 17/12 21:22 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-full-stack-mdash-php-mysql-apis-e-automacao-com-ia-805951) |
 | 60% | 99Freelas | Manutenção de site, uso de IA e WordPress | Orçamento não informado · 28 propostas | 17/12 20:48 | [Ver projeto](https://www.99freelas.com.br/project/manutencao-de-site-uso-de-ia-e-wordpress-805946) |
@@ -106,8 +108,6 @@
 | 55% | Workana | Integração e Automação de Redes Sociais com Make.com e Lastlink | USD 100 - 250 · 27 propostas | 16/12 02:27 | [Ver projeto](https://www.workana.com/job/integracao-e-automacao-de-redes-sociais-com-make-com-e-lastlink) |
 | 55% | Workana | Desenvolvimento de Chatbot Inteligente para Atendimento e Agendamento Automático | USD 100 - 250 · 30 propostas | 16/12 01:49 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-inteligente-para-atendimento-e-agendamento-automatico) |
 | 70% | Freelancer.com | Experts Wanted: Get Paid to Build an AI Agent That Sells Your Expertise (TwinCafe, 10+ Openings) | USD 20 (por hora) · 30 propostas | 16/12 00:39 | [Ver projeto](https://www.freelancer.com/projects/ai-agents/Experts-Wanted-Get-Paid-Build) |
-| 55% | 99Freelas | Instalar Sistema Node.js em VPS | Orçamento não informado · 27 propostas | 15/12 23:40 | [Ver projeto](https://www.99freelas.com.br/project/instalar-sistema-node-js-em-vps-805540) |
-| 55% | 99Freelas | Revisão independente de segurança e DevSecOps (Docker e n8n) | Orçamento não informado · 29 propostas | 15/12 20:06 | [Ver projeto](https://www.99freelas.com.br/project/revisao-independente-de-seguranca-e-devsecops-docker-e-n8n-805488) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
