@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 18/12/2026 às 10:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7421 vagas | **Elegíveis (Score >= 60):** 215 vagas
+> **Última Atualização:** 18/12/2026 às 10:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7425 vagas | **Elegíveis (Score >= 60):** 215 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | Workana | Especialista em Ia e Automação para Operação Comercial e Voz | USD 500 - 1.000 · pagamento verificado · 15 propostas | 18/12 10:14 | [Ver projeto](https://www.workana.com/job/especialista-em-ia-e-automacao-para-operacao-comercial-e-voz) |
 | 60% | Workana | Desenvolvimento de Robô de Trade em Python para Binance Futuros com Painel Web | USD 250 - 500 · 28 propostas | 18/12 04:31 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-de-trade-em-python-para-binance-futuros-com-painel-web) |
 | 85% | Workana | Desenvolvimento de Inteligencia Artificial para Lixeira Inteligente | USD 100 - 250 · 9 propostas | 18/12 01:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-inteligencia-artificial-para-lixeira-inteligente) |
 | 80% | Workana | Desenvolvimento de Plataforma Saas de Viagens Corporativas com Apps e Ia | USD 250 - 500 · 29 propostas | 18/12 00:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-viagens-corporativas-com-apps-e-ia) |
@@ -107,7 +108,6 @@
 | 55% | Freelancer.com | Tableau Higher Education Enrolment and Retention Dashboard | USD 15–25 (por hora) · 23 propostas | 16/12 07:53 | [Ver projeto](https://www.freelancer.com/projects/tableau/Tableau-Higher-Education-Enrolment) |
 | 55% | Freelancer.com | Power BI Field Service Operations Dashboard | USD 25–50 (por hora) · 30 propostas | 16/12 07:49 | [Ver projeto](https://www.freelancer.com/projects/power-bi/Power-Field-Service-Operations-Dashboard) |
 | 80% | Workana | Configuração de automação de respostas no Whatsapp com Inteligência Artificial | USD 500 - 1.000 · 6 propostas | 16/12 03:34 | [Ver projeto](https://www.workana.com/job/configuracao-de-automacao-de-respostas-no-whatsapp-com-inteligencia-artificial) |
-| 85% | Workana | Desenvolvimento de Agente de Ia para Qualificacao de Leads e tinder | USD 500 - 1.000 · 30 propostas | 16/12 03:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-qualificacao-de-leads-e-tinder) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
