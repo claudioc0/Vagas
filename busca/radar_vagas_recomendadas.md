@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 18/12/2026 às 00:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7345 vagas | **Elegíveis (Score >= 60):** 212 vagas
+> **Última Atualização:** 18/12/2026 às 00:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7355 vagas | **Elegíveis (Score >= 60):** 214 vagas
 
 ---
 
@@ -78,10 +78,10 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 75% | Workana | Desenvolvimento de Ferramenta de Inteligência Comercial e Coleta de Dados para Licitações | USD 250 - 500 · 15 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ferramenta-de-inteligencia-comercial-e-coleta-de-dados-para-licitacoes) |
-| 70% | Workana | Desenvolvimento Full Stack de Plataforma Saas de Viagens Corporativas com Ia | Más de USD 3.000 · 7 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-full-stack-de-plataforma-saas-de-viagens-corporativas-com-ia) |
+| 70% | Workana | Desenvolvimento de Ferramenta de Inteligência Comercial e Coleta de Dados para Licitações | USD 250 - 500 · 24 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ferramenta-de-inteligencia-comercial-e-coleta-de-dados-para-licitacoes) |
+| 60% | Workana | Desenvolvimento Full Stack de Plataforma Saas de Viagens Corporativas com Ia | Más de USD 3.000 · 21 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-full-stack-de-plataforma-saas-de-viagens-corporativas-com-ia) |
 | 65% | 99Freelas | Revisão de código Python e suporte técnico em sistema IoT | Orçamento não informado · 15 propostas | 17/12 23:40 | [Ver projeto](https://www.99freelas.com.br/project/revisao-de-codigo-python-e-suporte-tecnico-em-sistema-iot-805974) |
-| 80% | Workana | Desenvolvimento de plataforma web com Ia para rede nacional de apoio a Ongs de animais | USD 100 - 250 · 25 propostas | 17/12 22:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-com-ia-para-rede-nacional-de-apoio-a-ongs-de-animais) |
+| 80% | Workana | Desenvolvimento de plataforma web com Ia para rede nacional de apoio a Ongs de animais | USD 100 - 250 · 27 propostas | 17/12 22:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-com-ia-para-rede-nacional-de-apoio-a-ongs-de-animais) |
 | 65% | 99Freelas | Plataforma web de telemedicina em saúde mental (somente empresas com CNPJ) | Orçamento não informado · 6 propostas | 17/12 22:12 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-web-de-telemedicina-em-saude-mental-somente-empresas-com-cnpj-805958) |
 | 80% | 99Freelas | Desenvolvedor Full Stack — PHP, MySQL, APIs e Automação com IA | Orçamento não informado · 4 propostas | 17/12 21:22 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-full-stack-mdash-php-mysql-apis-e-automacao-com-ia-805951) |
 | 60% | 99Freelas | Manutenção de site, uso de IA e WordPress | Orçamento não informado · 28 propostas | 17/12 20:48 | [Ver projeto](https://www.99freelas.com.br/project/manutencao-de-site-uso-de-ia-e-wordpress-805946) |
