@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 18/12/2026 às 01:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7367 vagas | **Elegíveis (Score >= 60):** 214 vagas
+> **Última Atualização:** 18/12/2026 às 01:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7372 vagas | **Elegíveis (Score >= 60):** 214 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 80% | Workana | Desenvolvimento de Plataforma Saas de Viagens Corporativas com Apps e Ia | USD 250 - 500 · 24 propostas | 18/12 00:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-viagens-corporativas-com-apps-e-ia) |
+| 80% | Workana | Desenvolvimento de Plataforma Saas de Viagens Corporativas com Apps e Ia | USD 250 - 500 · 26 propostas | 18/12 00:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-viagens-corporativas-com-apps-e-ia) |
 | 70% | Workana | Desenvolvimento de Ferramenta de Inteligência Comercial e Coleta de Dados para Licitações | USD 250 - 500 · 28 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ferramenta-de-inteligencia-comercial-e-coleta-de-dados-para-licitacoes) |
 | 60% | Workana | Desenvolvimento Full Stack de Plataforma Saas de Viagens Corporativas com Ia | Más de USD 3.000 · 21 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-full-stack-de-plataforma-saas-de-viagens-corporativas-com-ia) |
 | 65% | 99Freelas | Revisão de código Python e suporte técnico em sistema IoT | Orçamento não informado · 15 propostas | 17/12 23:40 | [Ver projeto](https://www.99freelas.com.br/project/revisao-de-codigo-python-e-suporte-tecnico-em-sistema-iot-805974) |
