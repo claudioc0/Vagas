@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 18/12/2026 às 20:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7555 vagas | **Elegíveis (Score >= 60):** 218 vagas
+> **Última Atualização:** 18/12/2026 às 20:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7558 vagas | **Elegíveis (Score >= 60):** 218 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 95% | Workana | Desenvolvimento de Plataforma Saas de Avatares de Ia em Tempo Real | USD 100 - 250 · 25 propostas | 18/12 20:23 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-avatares-de-ia-em-tempo-real) |
+| 95% | Workana | Desenvolvimento de Plataforma Saas de Avatares de Ia em Tempo Real | USD 100 - 250 · 27 propostas | 18/12 20:23 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-avatares-de-ia-em-tempo-real) |
 | 75% | Workana | Automação de Atendimento e Respostas no Whatsapp com Ia | USD 100 - 250 · 20 propostas | 18/12 19:50 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-e-respostas-no-whatsapp-com-ia) |
 | 60% | 99Freelas | Automatização de contatos recebidos pelo site | Orçamento não informado · 14 propostas | 18/12 17:52 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-de-contatos-recebidos-pelo-site-806115) |
 | 55% | Workana | Desenvolvimento de aplicativo móvel para Ios e Android com Gps e Gateway de Pagamento | USD 500 - 1.000 · 22 propostas | 18/12 17:23 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-para-ios-e-android-com-gps-e-gateway-de-pagamento) |
