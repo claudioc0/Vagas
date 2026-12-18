@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 18/12/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7484 vagas | **Elegíveis (Score >= 60):** 215 vagas
+> **Última Atualização:** 18/12/2026 às 17:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7491 vagas | **Elegíveis (Score >= 60):** 216 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | Semantix | Desenvolvedora Back-end Junior (Python & IA) | Remoto | `Python, IA/LLM` | [Candidatar-se](https://carreiras-semantix.inhire.app/vagas/47a6385f-5fff-4fd3-a85a-cbd17209e5b5/desenvolvedora-back-end-junior-python-and-ia) |
 | **100%** | hsnlabs | AI Engineer Jr. · AI Agents | Remoto | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://hsnlabs.ai/vagas/ai-engineer-jr/) |
 | **100%** | Deloitte | Engenheiro(a) de IA Generativa (Agentic AI) Júnior | Remoto | `Python, IA/LLM, Git` | [Candidatar-se](https://deloitte.inhire.app/vagas/42a41b54-ce64-4def-a6cf-f85872e37c7e/engenheiroa-de-ia-generativa-agentic-ai-junior-recife) |
 | **100%** | BairesDev | Desenvolvedor React Junior - Trabalho Remoto | Remoto | `React, TypeScript, Node.js, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4501232269) |
@@ -58,7 +59,6 @@
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497854829) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497865080) |
 | **95%** | Oportunidades | ANALISTA DE DADOS JUNIOR | Remoto | `Python, SQL` | [Candidatar-se](https://bancorbras.gupy.io/job/eyJqb2JJZCI6MTI4NDgzOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
-| **90%** | Digisystem | Desenvolvedor Backend Junior | Indefinido | `Node.js, SQL, Docker, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4500202423) |
 
 ---
 
