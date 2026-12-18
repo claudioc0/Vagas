@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 18/12/2026 às 01:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7378 vagas | **Elegíveis (Score >= 60):** 214 vagas
+> **Última Atualização:** 18/12/2026 às 02:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7380 vagas | **Elegíveis (Score >= 60):** 214 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 85% | Workana | Desenvolvimento de Inteligencia Artificial para Lixeira Inteligente | USD 100 - 250 · 2 propostas | 18/12 01:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-inteligencia-artificial-para-lixeira-inteligente) |
 | 80% | Workana | Desenvolvimento de Plataforma Saas de Viagens Corporativas com Apps e Ia | USD 250 - 500 · 29 propostas | 18/12 00:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-viagens-corporativas-com-apps-e-ia) |
 | 70% | Workana | Desenvolvimento de Ferramenta de Inteligência Comercial e Coleta de Dados para Licitações | USD 250 - 500 · 28 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ferramenta-de-inteligencia-comercial-e-coleta-de-dados-para-licitacoes) |
 | 60% | Workana | Desenvolvimento Full Stack de Plataforma Saas de Viagens Corporativas com Ia | Más de USD 3.000 · 21 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-full-stack-de-plataforma-saas-de-viagens-corporativas-com-ia) |
@@ -107,7 +108,6 @@
 | 80% | Workana | Configuração de automação de respostas no Whatsapp com Inteligência Artificial | USD 500 - 1.000 · 6 propostas | 16/12 03:34 | [Ver projeto](https://www.workana.com/job/configuracao-de-automacao-de-respostas-no-whatsapp-com-inteligencia-artificial) |
 | 85% | Workana | Desenvolvimento de Agente de Ia para Qualificacao de Leads e tinder | USD 500 - 1.000 · 30 propostas | 16/12 03:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-qualificacao-de-leads-e-tinder) |
 | 55% | Workana | Integração e Automação de Redes Sociais com Make.com e Lastlink | USD 100 - 250 · 27 propostas | 16/12 02:27 | [Ver projeto](https://www.workana.com/job/integracao-e-automacao-de-redes-sociais-com-make-com-e-lastlink) |
-| 55% | Workana | Desenvolvimento de Chatbot Inteligente para Atendimento e Agendamento Automático | USD 100 - 250 · 30 propostas | 16/12 01:49 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-chatbot-inteligente-para-atendimento-e-agendamento-automatico) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
