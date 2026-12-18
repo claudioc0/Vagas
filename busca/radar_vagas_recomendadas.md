@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 18/12/2026 às 06:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7403 vagas | **Elegíveis (Score >= 60):** 215 vagas
+> **Última Atualização:** 18/12/2026 às 06:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7405 vagas | **Elegíveis (Score >= 60):** 215 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Workana | Desenvolvimento de Robô de Trade em Python para Binance Futuros com Painel Web | USD 250 - 500 · 12 propostas | 18/12 04:31 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-de-trade-em-python-para-binance-futuros-com-painel-web) |
+| 65% | Workana | Desenvolvimento de Robô de Trade em Python para Binance Futuros com Painel Web | USD 250 - 500 · 13 propostas | 18/12 04:31 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-de-trade-em-python-para-binance-futuros-com-painel-web) |
 | 85% | Workana | Desenvolvimento de Inteligencia Artificial para Lixeira Inteligente | USD 100 - 250 · 8 propostas | 18/12 01:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-inteligencia-artificial-para-lixeira-inteligente) |
 | 80% | Workana | Desenvolvimento de Plataforma Saas de Viagens Corporativas com Apps e Ia | USD 250 - 500 · 29 propostas | 18/12 00:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-viagens-corporativas-com-apps-e-ia) |
 | 70% | Workana | Desenvolvimento de Ferramenta de Inteligência Comercial e Coleta de Dados para Licitações | USD 250 - 500 · 28 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ferramenta-de-inteligencia-comercial-e-coleta-de-dados-para-licitacoes) |
