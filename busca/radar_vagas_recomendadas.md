@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 18/12/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7499 vagas | **Elegíveis (Score >= 60):** 216 vagas
+> **Última Atualização:** 18/12/2026 às 18:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7502 vagas | **Elegíveis (Score >= 60):** 216 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | 99Freelas | Automatização de contatos recebidos pelo site | Orçamento não informado · 14 propostas | 18/12 17:52 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-de-contatos-recebidos-pelo-site-806115) |
 | 55% | Workana | Desenvolvimento de aplicativo móvel para Ios e Android com Gps e Gateway de Pagamento | USD 500 - 1.000 · 22 propostas | 18/12 17:23 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-para-ios-e-android-com-gps-e-gateway-de-pagamento) |
 | 70% | Freelancer.com | Validate 3,000 CRM Contact Records | USD 15–25 (por hora) · 20 propostas | 18/12 13:56 | [Ver projeto](https://www.freelancer.com/projects/crm/Validate-CRM-Contact-Records) |
 | 60% | Freelancer.com | Modify Crestron Lighting Automation | USD 750–1500 (fixo) · 18 propostas | 18/12 12:58 | [Ver projeto](https://www.freelancer.com/projects/crestron/Modify-Crestron-Lighting-Automation) |
@@ -107,7 +108,6 @@
 | 65% | Freelancer.com | Windows Game Automation Vision Software | USD 250–750 (fixo) · 0 propostas | 16/12 23:15 | [Ver projeto](https://www.freelancer.com/projects/computer-vision/Windows-Game-Automation-Vision-Software) |
 | 75% | Workana | Plataforma Jurídica com Ia para Análise de Decisões Trabalhistas | USD 100 - 250 · 26 propostas | 16/12 22:04 | [Ver projeto](https://www.workana.com/job/plataforma-juridica-com-ia-para-analise-de-decisoes-trabalhistas) |
 | 70% | 99Freelas | Automação WhatsApp e WordPress: viabilidade KML/KMZ, OpenAI e Sheets | Orçamento não informado · 22 propostas | 16/12 15:38 | [Ver projeto](https://www.99freelas.com.br/project/automacao-whatsapp-e-wordpress-viabilidade-kml-kmz-openai-e-sheets-805655) |
-| 65% | 99Freelas | Desenvolvimento full stack de plataforma digital de pagamentos e carteira | Orçamento não informado · 7 propostas | 16/12 14:50 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-full-stack-de-plataforma-digital-de-pagamentos-e-carteira-805639) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
