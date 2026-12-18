@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 18/12/2026 às 19:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7538 vagas | **Elegíveis (Score >= 60):** 218 vagas
+> **Última Atualização:** 18/12/2026 às 20:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7540 vagas | **Elegíveis (Score >= 60):** 218 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | Workana | Automação de Atendimento e Respostas no Whatsapp com Ia | USD 100 - 250 · 20 propostas | 18/12 19:50 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-e-respostas-no-whatsapp-com-ia) |
 | 60% | 99Freelas | Automatização de contatos recebidos pelo site | Orçamento não informado · 14 propostas | 18/12 17:52 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-de-contatos-recebidos-pelo-site-806115) |
 | 55% | Workana | Desenvolvimento de aplicativo móvel para Ios e Android com Gps e Gateway de Pagamento | USD 500 - 1.000 · 22 propostas | 18/12 17:23 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-para-ios-e-android-com-gps-e-gateway-de-pagamento) |
 | 70% | Freelancer.com | Validate 3,000 CRM Contact Records | USD 15–25 (por hora) · 20 propostas | 18/12 13:56 | [Ver projeto](https://www.freelancer.com/projects/crm/Validate-CRM-Contact-Records) |
@@ -107,7 +108,6 @@
 | 80% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial e Integração a Sistema | USD 250 - 500 · 30 propostas | 17/12 03:14 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-e-integracao-a-sistema) |
 | 65% | Freelancer.com | Windows Game Automation Vision Software | USD 250–750 (fixo) · 0 propostas | 16/12 23:15 | [Ver projeto](https://www.freelancer.com/projects/computer-vision/Windows-Game-Automation-Vision-Software) |
 | 75% | Workana | Plataforma Jurídica com Ia para Análise de Decisões Trabalhistas | USD 100 - 250 · 26 propostas | 16/12 22:04 | [Ver projeto](https://www.workana.com/job/plataforma-juridica-com-ia-para-analise-de-decisoes-trabalhistas) |
-| 70% | 99Freelas | Automação WhatsApp e WordPress: viabilidade KML/KMZ, OpenAI e Sheets | Orçamento não informado · 22 propostas | 16/12 15:38 | [Ver projeto](https://www.99freelas.com.br/project/automacao-whatsapp-e-wordpress-viabilidade-kml-kmz-openai-e-sheets-805655) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
