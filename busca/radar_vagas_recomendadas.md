@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 19/12/2026 às 21:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7762 vagas | **Elegíveis (Score >= 60):** 220 vagas
+> **Última Atualização:** 19/12/2026 às 21:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7764 vagas | **Elegíveis (Score >= 60):** 220 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 55% | Workana | Desenvolvimento de aplicativo de carteira digital e conta para jovens | USD 500 - 1.000 · 28 propostas | 19/12 21:00 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-carteira-digital-e-conta-para-jovens) |
 | 85% | Freelancer.com | Customer-Facing Generative AI Chatbot | EUR 250–750 (fixo) · 18 propostas | 19/12 02:59 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Customer-Facing-Generative-Chatbot) |
 | 90% | Freelancer.com | Complete AI Investor Campaign Platform -- 2 | USD 5000–10000 (fixo) · 0 propostas | 19/12 02:44 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Complete-Investor-Campaign-Platform) |
 | 55% | Workana | Desenvolvimento de Jogo e Servidor Idle para Navegador e Mobile | USD 500 - 1.000 · 27 propostas | 19/12 01:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-jogo-e-servidor-idle-para-navegador-e-mobile) |
@@ -107,7 +108,6 @@
 | 60% | Freelancer.com | Vision-Action Drone Autonomy System | USD 250–750 (fixo) · 23 propostas | 17/12 09:28 | [Ver projeto](https://www.freelancer.com/projects/machine-learning/Vision-Action-Drone-Autonomy-System) |
 | 75% | Freelancer.com | Korean MMORPG Automation Platform Development | USD 250–750 (fixo) · 13 propostas | 17/12 07:29 | [Ver projeto](https://www.freelancer.com/projects/optical-character-recognition/Korean-MMORPG-Automation-Platform) |
 | 75% | Freelancer.com | WhatsApp Order Notification Automation | USD 25–50 (por hora) · 2 propostas | 17/12 06:36 | [Ver projeto](https://www.freelancer.com/projects/api/WhatsApp-Order-Notification-Automation) |
-| 55% | Workana | Desenvolvimento de página web para gestão de negócios | USD 500 - 1.000 · 27 propostas | 17/12 06:24 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-pagina-web-para-gestao-de-negocios) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
