@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 19/12/2026 às 03:15 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 19/12/2026 às 03:30 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 7615 vagas | **Elegíveis (Score >= 60):** 220 vagas
 
 ---
@@ -80,8 +80,8 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 85% | Freelancer.com | Customer-Facing Generative AI Chatbot | EUR 250–750 (fixo) · 18 propostas | 19/12 02:59 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Customer-Facing-Generative-Chatbot) |
 | 90% | Freelancer.com | Complete AI Investor Campaign Platform -- 2 | USD 5000–10000 (fixo) · 0 propostas | 19/12 02:44 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Complete-Investor-Campaign-Platform) |
-| 60% | Workana | Desenvolvimento de Jogo e Servidor Idle para Navegador e Mobile | USD 500 - 1.000 · 11 propostas | 19/12 01:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-jogo-e-servidor-idle-para-navegador-e-mobile) |
-| 70% | Workana | Desenvolvimento de plataforma para escritório de contabilidade online | USD 100 - 250 · 17 propostas | 19/12 01:15 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-para-escritorio-de-contabilidade-online) |
+| 60% | Workana | Desenvolvimento de Jogo e Servidor Idle para Navegador e Mobile | USD 500 - 1.000 · 14 propostas | 19/12 01:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-jogo-e-servidor-idle-para-navegador-e-mobile) |
+| 65% | Workana | Desenvolvimento de plataforma para escritório de contabilidade online | USD 100 - 250 · 23 propostas | 19/12 01:15 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-para-escritorio-de-contabilidade-online) |
 | 95% | Workana | Desenvolvimento de Plataforma Saas de Avatares de Ia em Tempo Real | USD 100 - 250 · 27 propostas | 18/12 20:23 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-avatares-de-ia-em-tempo-real) |
 | 75% | Workana | Automação de Atendimento e Respostas no Whatsapp com Ia | USD 100 - 250 · 20 propostas | 18/12 19:50 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-e-respostas-no-whatsapp-com-ia) |
 | 60% | 99Freelas | Automatização de contatos recebidos pelo site | Orçamento não informado · 14 propostas | 18/12 17:52 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-de-contatos-recebidos-pelo-site-806115) |
