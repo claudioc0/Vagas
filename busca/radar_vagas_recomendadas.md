@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 20/12/2026 às 20:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7974 vagas | **Elegíveis (Score >= 60):** 221 vagas
+> **Última Atualização:** 20/12/2026 às 21:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7978 vagas | **Elegíveis (Score >= 60):** 221 vagas
 
 ---
 
@@ -78,8 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 100% | Workana | Desenvolvimento de Bot para Whatsapp com Ia e Google Agenda | USD 250 - 500 · 11 propostas | 20/12 20:32 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-whatsapp-com-ia-e-google-agenda) |
-| 85% | Workana | Desenvolvimento de automação de rotas inteligentes e alertas via Whatsapp | USD 100 - 250 · 19 propostas | 20/12 19:10 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-rotas-inteligentes-e-alertas-via-whatsapp) |
+| 100% | Workana | Desenvolvimento de Bot para Whatsapp com Ia e Google Agenda | USD 250 - 500 · 13 propostas | 20/12 20:32 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-whatsapp-com-ia-e-google-agenda) |
+| 80% | Workana | Desenvolvimento de automação de rotas inteligentes e alertas via Whatsapp | USD 100 - 250 · 21 propostas | 20/12 19:10 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-rotas-inteligentes-e-alertas-via-whatsapp) |
 | 60% | 99Freelas | Conversar como cliente com assistente de imobiliária e relatar erros | Orçamento não informado · 14 propostas | 20/12 18:12 | [Ver projeto](https://www.99freelas.com.br/project/conversar-como-cliente-com-assistente-de-imobiliaria-e-relatar-erros-806384) |
 | 75% | Freelancer.com | Automation Specialist – Paid Ads, Staff Workflows & Team Training | USD 30–250 (fixo) · 1 propostas | 20/12 12:45 | [Ver projeto](https://www.freelancer.com/projects/automation/Automation-Specialist-Paid-Ads-Staff) |
 | 65% | Workana | Desenvolvimento de Plataforma Digital de Serviços e Oportunidades Online | USD 250 - 500 · 30 propostas | 20/12 05:25 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-digital-de-servicos-e-oportunidades-online) |
