@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 20/12/2026 às 06:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 20/12/2026 às 06:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 7836 vagas | **Elegíveis (Score >= 60):** 221 vagas
 
 ---
@@ -80,7 +80,7 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 70% | Workana | Desenvolvimento de Plataforma Digital de Serviços e Oportunidades Online | USD 250 - 500 · 13 propostas | 20/12 05:25 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-digital-de-servicos-e-oportunidades-online) |
 | 60% | 99Freelas | Aplicativo de mininovelas de IA | Orçamento não informado · 22 propostas | 20/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/aplicativo-de-mininovelas-de-ia-806337) |
-| 60% | 99Freelas | Testar assistente de atendimento por chat conversando como cliente | Orçamento não informado · 17 propostas | 20/12 04:19 | [Ver projeto](https://www.99freelas.com.br/project/testar-assistente-de-atendimento-por-chat-conversando-como-cliente-806324) |
+| 60% | 99Freelas | Testar assistente de atendimento por chat conversando como cliente | Orçamento não informado · 18 propostas | 20/12 04:19 | [Ver projeto](https://www.99freelas.com.br/project/testar-assistente-de-atendimento-por-chat-conversando-como-cliente-806324) |
 | 55% | Workana | Desenvolvedor Mobile Full-Stack para Finalização e Publicação de App Ios e Android | USD 250 - 500 · 30 propostas | 20/12 02:02 | [Ver projeto](https://www.workana.com/job/desenvolvedor-mobile-full-stack-para-finalizacao-e-publicacao-de-app-ios-e-android) |
 | 55% | 99Freelas | Revisão e implementação de segurança em plataforma EdTech com Node.js | Orçamento não informado · 30 propostas | 20/12 01:28 | [Ver projeto](https://www.99freelas.com.br/project/revisao-e-implementacao-de-seguranca-em-plataforma-edtech-com-node-js-806316) |
 | 60% | 99Freelas | Canal de games, Minecraft, roblox e React | Orçamento não informado · 11 propostas | 19/12 23:43 | [Ver projeto](https://www.99freelas.com.br/project/canal-de-games-minecraft-roblox-e-react-806308) |
