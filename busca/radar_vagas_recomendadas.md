@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 20/12/2026 às 01:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7806 vagas | **Elegíveis (Score >= 60):** 220 vagas
+> **Última Atualização:** 20/12/2026 às 01:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7812 vagas | **Elegíveis (Score >= 60):** 220 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | 99Freelas | Revisão e implementação de segurança em plataforma EdTech com Node.js | Orçamento não informado · 17 propostas | 20/12 01:28 | [Ver projeto](https://www.99freelas.com.br/project/revisao-e-implementacao-de-seguranca-em-plataforma-edtech-com-node-js-806316) |
 | 60% | 99Freelas | Canal de games, Minecraft, roblox e React | Orçamento não informado · 11 propostas | 19/12 23:43 | [Ver projeto](https://www.99freelas.com.br/project/canal-de-games-minecraft-roblox-e-react-806308) |
 | 55% | 99Freelas | Testar assistente de atendimento por chat conversando como cliente | Orçamento não informado · 23 propostas | 19/12 23:35 | [Ver projeto](https://www.99freelas.com.br/project/testar-assistente-de-atendimento-por-chat-conversando-como-cliente-806306) |
 | 95% | 99Freelas | Parceria: Especialista em Automação de WhatsApp e Agentes de IA | Orçamento não informado · 22 propostas | 19/12 22:15 | [Ver projeto](https://www.99freelas.com.br/project/parceria-especialista-em-automacao-de-whatsapp-e-agentes-de-ia-806297) |
@@ -107,7 +108,6 @@
 | 60% | Workana | Desenvolvimento de Aplicativo Assistente Virtual Ia para Android (ylex) | USD 500 - 1.000 · 26 propostas | 17/12 13:33 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-assistente-virtual-ia-para-android-ylex) |
 | 55% | Workana | Desenvolvimento e Finalização de Marketplace Web com React, Supabase e Stripe Connect | USD 250 - 500 · 27 propostas | 17/12 11:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-finalizacao-de-marketplace-web-com-react-supabase-e-stripe-connect) |
 | 60% | 99Freelas | Criador de Agente ia para what | Orçamento não informado · 30 propostas | 17/12 09:46 | [Ver projeto](https://www.99freelas.com.br/project/criador-de-agente-ia-para-what-805808) |
-| 100% | Workana | Desenvolvimento de automação de respostas Sms com Inteligência Artificial | USD 100 - 250 · 14 propostas | 17/12 09:40 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-respostas-sms-com-inteligencia-artificial) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
