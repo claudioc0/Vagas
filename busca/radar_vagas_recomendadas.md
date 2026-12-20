@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 20/12/2026 às 05:50 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7834 vagas | **Elegíveis (Score >= 60):** 221 vagas
+> **Última Atualização:** 20/12/2026 às 06:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7835 vagas | **Elegíveis (Score >= 60):** 221 vagas
 
 ---
 
@@ -79,7 +79,8 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 70% | Workana | Desenvolvimento de Plataforma Digital de Serviços e Oportunidades Online | USD 250 - 500 · 13 propostas | 20/12 05:25 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-digital-de-servicos-e-oportunidades-online) |
-| 60% | 99Freelas | Testar assistente de atendimento por chat conversando como cliente | Orçamento não informado · 15 propostas | 20/12 04:19 | [Ver projeto](https://www.99freelas.com.br/project/testar-assistente-de-atendimento-por-chat-conversando-como-cliente-806324) |
+| 65% | 99Freelas | Aplicativo de mininovelas de IA | Orçamento não informado · 15 propostas | 20/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/aplicativo-de-mininovelas-de-ia-806337) |
+| 60% | 99Freelas | Testar assistente de atendimento por chat conversando como cliente | Orçamento não informado · 16 propostas | 20/12 04:19 | [Ver projeto](https://www.99freelas.com.br/project/testar-assistente-de-atendimento-por-chat-conversando-como-cliente-806324) |
 | 55% | Workana | Desenvolvedor Mobile Full-Stack para Finalização e Publicação de App Ios e Android | USD 250 - 500 · 30 propostas | 20/12 02:02 | [Ver projeto](https://www.workana.com/job/desenvolvedor-mobile-full-stack-para-finalizacao-e-publicacao-de-app-ios-e-android) |
 | 55% | 99Freelas | Revisão e implementação de segurança em plataforma EdTech com Node.js | Orçamento não informado · 30 propostas | 20/12 01:28 | [Ver projeto](https://www.99freelas.com.br/project/revisao-e-implementacao-de-seguranca-em-plataforma-edtech-com-node-js-806316) |
 | 60% | 99Freelas | Canal de games, Minecraft, roblox e React | Orçamento não informado · 11 propostas | 19/12 23:43 | [Ver projeto](https://www.99freelas.com.br/project/canal-de-games-minecraft-roblox-e-react-806308) |
@@ -107,7 +108,6 @@
 | 80% | Workana | Desenvolvimento de plataforma web com Ia para rede nacional de apoio a Ongs de animais | USD 100 - 250 · 30 propostas | 17/12 22:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-com-ia-para-rede-nacional-de-apoio-a-ongs-de-animais) |
 | 65% | 99Freelas | Plataforma web de telemedicina em saúde mental (somente empresas com CNPJ) | Orçamento não informado · 6 propostas | 17/12 22:12 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-web-de-telemedicina-em-saude-mental-somente-empresas-com-cnpj-805958) |
 | 80% | 99Freelas | Desenvolvedor Full Stack — PHP, MySQL, APIs e Automação com IA | Orçamento não informado · 4 propostas | 17/12 21:22 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-full-stack-mdash-php-mysql-apis-e-automacao-com-ia-805951) |
-| 60% | 99Freelas | Manutenção de site, uso de IA e WordPress | Orçamento não informado · 28 propostas | 17/12 20:48 | [Ver projeto](https://www.99freelas.com.br/project/manutencao-de-site-uso-de-ia-e-wordpress-805946) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
