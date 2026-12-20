@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 20/12/2026 às 22:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7986 vagas | **Elegíveis (Score >= 60):** 221 vagas
+> **Última Atualização:** 20/12/2026 às 22:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7988 vagas | **Elegíveis (Score >= 60):** 221 vagas
 
 ---
 
@@ -78,9 +78,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 75% | Workana | Desenvolvimento de Agente de Ia para Whatsapp e Qualificação de Leads | USD 100 - 250 · 20 propostas | 20/12 21:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-e-qualificacao-de-leads) |
+| 70% | Workana | Desenvolvimento de Agente de Ia para Whatsapp e Qualificação de Leads | USD 100 - 250 · 23 propostas | 20/12 21:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-e-qualificacao-de-leads) |
 | 95% | Workana | Desenvolvimento de Bot para Whatsapp com Ia e Google Agenda | USD 250 - 500 · 29 propostas | 20/12 20:32 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-whatsapp-com-ia-e-google-agenda) |
-| 80% | Workana | Desenvolvimento de automação de rotas inteligentes e alertas via Whatsapp | USD 100 - 250 · 26 propostas | 20/12 19:10 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-rotas-inteligentes-e-alertas-via-whatsapp) |
+| 80% | Workana | Desenvolvimento de automação de rotas inteligentes e alertas via Whatsapp | USD 100 - 250 · 27 propostas | 20/12 19:10 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-rotas-inteligentes-e-alertas-via-whatsapp) |
 | 60% | 99Freelas | Conversar como cliente com assistente de imobiliária e relatar erros | Orçamento não informado · 15 propostas | 20/12 18:12 | [Ver projeto](https://www.99freelas.com.br/project/conversar-como-cliente-com-assistente-de-imobiliaria-e-relatar-erros-806384) |
 | 75% | Freelancer.com | Automation Specialist – Paid Ads, Staff Workflows & Team Training | USD 30–250 (fixo) · 1 propostas | 20/12 12:45 | [Ver projeto](https://www.freelancer.com/projects/automation/Automation-Specialist-Paid-Ads-Staff) |
 | 65% | Workana | Desenvolvimento de Plataforma Digital de Serviços e Oportunidades Online | USD 250 - 500 · 30 propostas | 20/12 05:25 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-digital-de-servicos-e-oportunidades-online) |
