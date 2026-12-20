@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 20/12/2026 às 19:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7961 vagas | **Elegíveis (Score >= 60):** 221 vagas
+> **Última Atualização:** 20/12/2026 às 19:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7962 vagas | **Elegíveis (Score >= 60):** 221 vagas
 
 ---
 
@@ -78,7 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | 99Freelas | Conversar como cliente com assistente de imobiliária e relatar erros | Orçamento não informado · 10 propostas | 20/12 18:12 | [Ver projeto](https://www.99freelas.com.br/project/conversar-como-cliente-com-assistente-de-imobiliaria-e-relatar-erros-806384) |
+| 90% | Workana | Desenvolvimento de automação de rotas inteligentes e alertas via Whatsapp | USD 100 - 250 · 5 propostas | 20/12 19:10 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-rotas-inteligentes-e-alertas-via-whatsapp) |
+| 60% | 99Freelas | Conversar como cliente com assistente de imobiliária e relatar erros | Orçamento não informado · 12 propostas | 20/12 18:12 | [Ver projeto](https://www.99freelas.com.br/project/conversar-como-cliente-com-assistente-de-imobiliaria-e-relatar-erros-806384) |
 | 75% | Freelancer.com | Automation Specialist – Paid Ads, Staff Workflows & Team Training | USD 30–250 (fixo) · 1 propostas | 20/12 12:45 | [Ver projeto](https://www.freelancer.com/projects/automation/Automation-Specialist-Paid-Ads-Staff) |
 | 65% | Workana | Desenvolvimento de Plataforma Digital de Serviços e Oportunidades Online | USD 250 - 500 · 30 propostas | 20/12 05:25 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-digital-de-servicos-e-oportunidades-online) |
 | 60% | 99Freelas | Aplicativo de mininovelas de IA | Orçamento não informado · 22 propostas | 20/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/aplicativo-de-mininovelas-de-ia-806337) |
@@ -107,7 +108,6 @@
 | 70% | Workana | Desenvolvimento de Ferramenta de Inteligência Comercial e Coleta de Dados para Licitações | USD 250 - 500 · 28 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ferramenta-de-inteligencia-comercial-e-coleta-de-dados-para-licitacoes) |
 | 60% | Workana | Desenvolvimento Full Stack de Plataforma Saas de Viagens Corporativas com Ia | Más de USD 3.000 · 21 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-full-stack-de-plataforma-saas-de-viagens-corporativas-com-ia) |
 | 65% | 99Freelas | Revisão de código Python e suporte técnico em sistema IoT | Orçamento não informado · 15 propostas | 17/12 23:40 | [Ver projeto](https://www.99freelas.com.br/project/revisao-de-codigo-python-e-suporte-tecnico-em-sistema-iot-805974) |
-| 80% | Workana | Desenvolvimento de plataforma web com Ia para rede nacional de apoio a Ongs de animais | USD 100 - 250 · 30 propostas | 17/12 22:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-com-ia-para-rede-nacional-de-apoio-a-ongs-de-animais) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
