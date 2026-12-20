@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 20/12/2026 às 05:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7831 vagas | **Elegíveis (Score >= 60):** 221 vagas
+> **Última Atualização:** 20/12/2026 às 05:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7834 vagas | **Elegíveis (Score >= 60):** 221 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | Workana | Desenvolvimento de Plataforma Digital de Serviços e Oportunidades Online | USD 250 - 500 · 9 propostas | 20/12 05:25 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-digital-de-servicos-e-oportunidades-online) |
 | 60% | 99Freelas | Testar assistente de atendimento por chat conversando como cliente | Orçamento não informado · 14 propostas | 20/12 04:19 | [Ver projeto](https://www.99freelas.com.br/project/testar-assistente-de-atendimento-por-chat-conversando-como-cliente-806324) |
 | 55% | Workana | Desenvolvedor Mobile Full-Stack para Finalização e Publicação de App Ios e Android | USD 250 - 500 · 30 propostas | 20/12 02:02 | [Ver projeto](https://www.workana.com/job/desenvolvedor-mobile-full-stack-para-finalizacao-e-publicacao-de-app-ios-e-android) |
 | 55% | 99Freelas | Revisão e implementação de segurança em plataforma EdTech com Node.js | Orçamento não informado · 30 propostas | 20/12 01:28 | [Ver projeto](https://www.99freelas.com.br/project/revisao-e-implementacao-de-seguranca-em-plataforma-edtech-com-node-js-806316) |
@@ -107,7 +108,6 @@
 | 65% | 99Freelas | Plataforma web de telemedicina em saúde mental (somente empresas com CNPJ) | Orçamento não informado · 6 propostas | 17/12 22:12 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-web-de-telemedicina-em-saude-mental-somente-empresas-com-cnpj-805958) |
 | 80% | 99Freelas | Desenvolvedor Full Stack — PHP, MySQL, APIs e Automação com IA | Orçamento não informado · 4 propostas | 17/12 21:22 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-full-stack-mdash-php-mysql-apis-e-automacao-com-ia-805951) |
 | 60% | 99Freelas | Manutenção de site, uso de IA e WordPress | Orçamento não informado · 28 propostas | 17/12 20:48 | [Ver projeto](https://www.99freelas.com.br/project/manutencao-de-site-uso-de-ia-e-wordpress-805946) |
-| 60% | Workana | Desenvolvimento de Aplicativo Assistente Virtual Ia para Android (ylex) | USD 500 - 1.000 · 26 propostas | 17/12 13:33 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-assistente-virtual-ia-para-android-ylex) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
