@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 20/12/2026 às 12:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7885 vagas | **Elegíveis (Score >= 60):** 221 vagas
+> **Última Atualização:** 20/12/2026 às 12:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7888 vagas | **Elegíveis (Score >= 60):** 221 vagas
 
 ---
 
@@ -78,7 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Workana | Desenvolvimento de Plataforma Digital de Serviços e Oportunidades Online | USD 250 - 500 · 25 propostas | 20/12 05:25 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-digital-de-servicos-e-oportunidades-online) |
+| 75% | Freelancer.com | Automation Specialist – Paid Ads, Staff Workflows & Team Training | USD 30–250 (fixo) · 1 propostas | 20/12 12:45 | [Ver projeto](https://www.freelancer.com/projects/automation/Automation-Specialist-Paid-Ads-Staff) |
+| 65% | Workana | Desenvolvimento de Plataforma Digital de Serviços e Oportunidades Online | USD 250 - 500 · 27 propostas | 20/12 05:25 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-digital-de-servicos-e-oportunidades-online) |
 | 60% | 99Freelas | Aplicativo de mininovelas de IA | Orçamento não informado · 22 propostas | 20/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/aplicativo-de-mininovelas-de-ia-806337) |
 | 55% | 99Freelas | Testar assistente de atendimento por chat conversando como cliente | Orçamento não informado · 30 propostas | 20/12 04:19 | [Ver projeto](https://www.99freelas.com.br/project/testar-assistente-de-atendimento-por-chat-conversando-como-cliente-806324) |
 | 55% | Workana | Desenvolvedor Mobile Full-Stack para Finalização e Publicação de App Ios e Android | USD 250 - 500 · 30 propostas | 20/12 02:02 | [Ver projeto](https://www.workana.com/job/desenvolvedor-mobile-full-stack-para-finalizacao-e-publicacao-de-app-ios-e-android) |
@@ -107,7 +108,6 @@
 | 65% | 99Freelas | Revisão de código Python e suporte técnico em sistema IoT | Orçamento não informado · 15 propostas | 17/12 23:40 | [Ver projeto](https://www.99freelas.com.br/project/revisao-de-codigo-python-e-suporte-tecnico-em-sistema-iot-805974) |
 | 80% | Workana | Desenvolvimento de plataforma web com Ia para rede nacional de apoio a Ongs de animais | USD 100 - 250 · 30 propostas | 17/12 22:59 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-com-ia-para-rede-nacional-de-apoio-a-ongs-de-animais) |
 | 65% | 99Freelas | Plataforma web de telemedicina em saúde mental (somente empresas com CNPJ) | Orçamento não informado · 6 propostas | 17/12 22:12 | [Ver projeto](https://www.99freelas.com.br/project/plataforma-web-de-telemedicina-em-saude-mental-somente-empresas-com-cnpj-805958) |
-| 80% | 99Freelas | Desenvolvedor Full Stack — PHP, MySQL, APIs e Automação com IA | Orçamento não informado · 4 propostas | 17/12 21:22 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-full-stack-mdash-php-mysql-apis-e-automacao-com-ia-805951) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
