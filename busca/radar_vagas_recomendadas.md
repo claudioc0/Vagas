@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 20/12/2026 às 01:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 7793 vagas | **Elegíveis (Score >= 60):** 220 vagas
+> **Última Atualização:** 20/12/2026 às 01:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 7805 vagas | **Elegíveis (Score >= 60):** 220 vagas
 
 ---
 
@@ -81,7 +81,7 @@
 | 60% | 99Freelas | Canal de games, Minecraft, roblox e React | Orçamento não informado · 11 propostas | 19/12 23:43 | [Ver projeto](https://www.99freelas.com.br/project/canal-de-games-minecraft-roblox-e-react-806308) |
 | 55% | 99Freelas | Testar assistente de atendimento por chat conversando como cliente | Orçamento não informado · 23 propostas | 19/12 23:35 | [Ver projeto](https://www.99freelas.com.br/project/testar-assistente-de-atendimento-por-chat-conversando-como-cliente-806306) |
 | 95% | 99Freelas | Parceria: Especialista em Automação de WhatsApp e Agentes de IA | Orçamento não informado · 22 propostas | 19/12 22:15 | [Ver projeto](https://www.99freelas.com.br/project/parceria-especialista-em-automacao-de-whatsapp-e-agentes-de-ia-806297) |
-| 55% | Workana | Desenvolvimento de aplicativo de conta móvel voltado para o público jovem | USD 500 - 1.000 · 28 propostas | 19/12 21:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-conta-movel-voltado-para-o-publico-jovem) |
+| 55% | Workana | Desenvolvimento de aplicativo de conta móvel voltado para o público jovem | USD 500 - 1.000 · 29 propostas | 19/12 21:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-conta-movel-voltado-para-o-publico-jovem) |
 | 55% | Workana | Desenvolvimento de aplicativo de carteira digital e conta para jovens | USD 500 - 1.000 · 28 propostas | 19/12 21:00 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-carteira-digital-e-conta-para-jovens) |
 | 85% | Freelancer.com | Customer-Facing Generative AI Chatbot | EUR 250–750 (fixo) · 18 propostas | 19/12 02:59 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Customer-Facing-Generative-Chatbot) |
 | 90% | Freelancer.com | Complete AI Investor Campaign Platform -- 2 | USD 5000–10000 (fixo) · 0 propostas | 19/12 02:44 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Complete-Investor-Campaign-Platform) |
