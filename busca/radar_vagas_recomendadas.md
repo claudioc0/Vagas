@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 21/12/2026 às 13:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8124 vagas | **Elegíveis (Score >= 60):** 221 vagas
+> **Última Atualização:** 21/12/2026 às 14:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8125 vagas | **Elegíveis (Score >= 60):** 221 vagas
 
 ---
 
@@ -106,7 +106,6 @@
 | 75% | Workana | Automação de Atendimento e Respostas no Whatsapp com Ia | USD 100 - 250 · 20 propostas | 18/12 19:50 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-e-respostas-no-whatsapp-com-ia) |
 | 60% | 99Freelas | Automatização de contatos recebidos pelo site | Orçamento não informado · 14 propostas | 18/12 17:52 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-de-contatos-recebidos-pelo-site-806115) |
 | 55% | Workana | Desenvolvimento de aplicativo móvel para Ios e Android com Gps e Gateway de Pagamento | USD 500 - 1.000 · 22 propostas | 18/12 17:23 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-para-ios-e-android-com-gps-e-gateway-de-pagamento) |
-| 70% | Freelancer.com | Validate 3,000 CRM Contact Records | USD 15–25 (por hora) · 20 propostas | 18/12 13:56 | [Ver projeto](https://www.freelancer.com/projects/crm/Validate-CRM-Contact-Records) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
