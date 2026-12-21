@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 21/12/2026 às 20:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8247 vagas | **Elegíveis (Score >= 60):** 225 vagas
+> **Última Atualização:** 21/12/2026 às 20:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8249 vagas | **Elegíveis (Score >= 60):** 226 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | BairesDev | Junior Frontend Developer - Remote Work | Remoto | `React, TypeScript, Node.js, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4503699800) |
 | **100%** | BairesDev | Desenvolvedor React Junior - Trabalho Remoto | Remoto | `React, TypeScript, Node.js, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4504056840) |
 | **100%** | CAST | DESENVOLVEDOR(A) BACKEND JÚNIOR | Remoto | `Python, TypeScript, Node.js, Docker, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4504590734) |
 | **100%** | Semantix | Desenvolvedor(a) Back-end Júnior (Python & IA) | Presencial | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4502983219) |
@@ -58,7 +59,6 @@
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497857550) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497862247) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497866241) |
-| **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497864262) |
 
 ---
 
@@ -107,7 +107,6 @@
 | 90% | Freelancer.com | Complete AI Investor Campaign Platform -- 2 | USD 5000–10000 (fixo) · 0 propostas | 19/12 02:44 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Complete-Investor-Campaign-Platform) |
 | 55% | Workana | Desenvolvimento de Jogo e Servidor Idle para Navegador e Mobile | USD 500 - 1.000 · 27 propostas | 19/12 01:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-jogo-e-servidor-idle-para-navegador-e-mobile) |
 | 65% | Workana | Desenvolvimento de plataforma para escritório de contabilidade online | USD 100 - 250 · 29 propostas | 19/12 01:15 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-para-escritorio-de-contabilidade-online) |
-| 95% | Workana | Desenvolvimento de Plataforma Saas de Avatares de Ia em Tempo Real | USD 100 - 250 · 27 propostas | 18/12 20:23 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-avatares-de-ia-em-tempo-real) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
