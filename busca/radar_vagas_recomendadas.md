@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 21/12/2026 às 04:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 21/12/2026 às 04:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 8038 vagas | **Elegíveis (Score >= 60):** 221 vagas
 
 ---
@@ -80,7 +80,7 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 55% | Workana | Programador Capaz De Criar Plataforma De Iptv E Fornecer Conteudo Legalizado | Más de USD 3.000 · 28 propostas | 21/12 03:10 | [Ver projeto](https://www.workana.com/job/programador-capaz-de-criar-plataforma-de-iptv-e-fornecer-conteudo-legalizado) |
 | 100% | Workana | Desenvolvimento e Evolução de Plataforma Saas com Agentes de Ia | USD 100 - 250 · 29 propostas | 21/12 02:31 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-evolucao-de-plataforma-saas-com-agentes-de-ia) |
-| 80% | Workana | Automação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 23 propostas | 21/12 01:45 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-inteligentes-no-whatsapp-com-ia) |
+| 80% | Workana | Automação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 24 propostas | 21/12 01:45 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-inteligentes-no-whatsapp-com-ia) |
 | 70% | Workana | Desenvolvimento de Agente de Ia para Whatsapp e Qualificação de Leads | USD 100 - 250 · 29 propostas | 20/12 21:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-e-qualificacao-de-leads) |
 | 95% | Workana | Desenvolvimento de Bot para Whatsapp com Ia e Google Agenda | USD 250 - 500 · 29 propostas | 20/12 20:32 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-whatsapp-com-ia-e-google-agenda) |
 | 80% | Workana | Desenvolvimento de automação de rotas inteligentes e alertas via Whatsapp | USD 100 - 250 · 27 propostas | 20/12 19:10 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-rotas-inteligentes-e-alertas-via-whatsapp) |
@@ -107,7 +107,6 @@
 | 70% | Freelancer.com | Validate 3,000 CRM Contact Records | USD 15–25 (por hora) · 20 propostas | 18/12 13:56 | [Ver projeto](https://www.freelancer.com/projects/crm/Validate-CRM-Contact-Records) |
 | 60% | Freelancer.com | Modify Crestron Lighting Automation | USD 750–1500 (fixo) · 18 propostas | 18/12 12:58 | [Ver projeto](https://www.freelancer.com/projects/crestron/Modify-Crestron-Lighting-Automation) |
 | 70% | Workana | Especialista em Ia e Automação para Operação Comercial e Voz | USD 500 - 1.000 · pagamento verificado · 24 propostas | 18/12 10:14 | [Ver projeto](https://www.workana.com/job/especialista-em-ia-e-automacao-para-operacao-comercial-e-voz) |
-| 60% | Workana | Desenvolvimento de Robô de Trade em Python para Binance Futuros com Painel Web | USD 250 - 500 · 29 propostas | 18/12 04:31 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-de-trade-em-python-para-binance-futuros-com-painel-web) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
