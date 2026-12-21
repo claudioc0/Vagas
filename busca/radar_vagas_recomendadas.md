@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 21/12/2026 às 19:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8227 vagas | **Elegíveis (Score >= 60):** 223 vagas
+> **Última Atualização:** 21/12/2026 às 19:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8232 vagas | **Elegíveis (Score >= 60):** 224 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | BairesDev | Desenvolvedor React Junior - Trabalho Remoto | Remoto | `React, TypeScript, Node.js, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4504056840) |
 | **100%** | CAST | DESENVOLVEDOR(A) BACKEND JÚNIOR | Remoto | `Python, TypeScript, Node.js, Docker, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4504590734) |
 | **100%** | Semantix | Desenvolvedor(a) Back-end Júnior (Python & IA) | Presencial | `Python, SQL, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4502983219) |
 | **100%** | Semantix | Desenvolvedora Back-end Junior (Python & IA) | Remoto | `Python, IA/LLM` | [Candidatar-se](https://carreiras-semantix.inhire.app/vagas/47a6385f-5fff-4fd3-a85a-cbd17209e5b5/desenvolvedora-back-end-junior-python-and-ia) |
@@ -58,7 +59,6 @@
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497862247) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497866241) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497864262) |
-| **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497854829) |
 
 ---
 
