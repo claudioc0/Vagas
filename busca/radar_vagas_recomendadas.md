@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 21/12/2026 às 02:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8014 vagas | **Elegíveis (Score >= 60):** 221 vagas
+> **Última Atualização:** 21/12/2026 às 02:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8027 vagas | **Elegíveis (Score >= 60):** 221 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 85% | Workana | Automação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 15 propostas | 21/12 01:45 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-inteligentes-no-whatsapp-com-ia) |
+| 85% | Workana | Automação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 16 propostas | 21/12 01:45 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-inteligentes-no-whatsapp-com-ia) |
 | 70% | Workana | Desenvolvimento de Agente de Ia para Whatsapp e Qualificação de Leads | USD 100 - 250 · 29 propostas | 20/12 21:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-e-qualificacao-de-leads) |
 | 95% | Workana | Desenvolvimento de Bot para Whatsapp com Ia e Google Agenda | USD 250 - 500 · 29 propostas | 20/12 20:32 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-whatsapp-com-ia-e-google-agenda) |
 | 80% | Workana | Desenvolvimento de automação de rotas inteligentes e alertas via Whatsapp | USD 100 - 250 · 27 propostas | 20/12 19:10 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-rotas-inteligentes-e-alertas-via-whatsapp) |
