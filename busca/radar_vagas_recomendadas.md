@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 21/12/2026 às 19:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8222 vagas | **Elegíveis (Score >= 60):** 223 vagas
+> **Última Atualização:** 21/12/2026 às 19:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8227 vagas | **Elegíveis (Score >= 60):** 223 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | 99Freelas | Instalação e configuração de sistema Node.js em VPS | Orçamento não informado · 14 propostas | 21/12 19:09 | [Ver projeto](https://www.99freelas.com.br/project/instalacao-e-configuracao-de-sistema-node-js-em-vps-806579) |
 | 75% | 99Freelas | Automação de atendimento no WhatsApp com IA e n8n | Orçamento não informado · 12 propostas | 21/12 16:22 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-atendimento-no-whatsapp-com-ia-e-n8n-806545) |
 | 60% | 99Freelas | Desenvolvimento de CRM personalizado para controle de clientes | Orçamento não informado · 19 propostas | 21/12 16:20 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-crm-personalizado-para-controle-de-clientes-806543) |
 | 55% | Workana | Automação de Respostas de Ti para Serviços e Servidores | USD 100 - 250 · 30 propostas | 21/12 16:06 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-de-ti-para-servicos-e-servidores) |
@@ -107,7 +108,6 @@
 | 55% | Workana | Desenvolvimento de Jogo e Servidor Idle para Navegador e Mobile | USD 500 - 1.000 · 27 propostas | 19/12 01:36 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-jogo-e-servidor-idle-para-navegador-e-mobile) |
 | 65% | Workana | Desenvolvimento de plataforma para escritório de contabilidade online | USD 100 - 250 · 29 propostas | 19/12 01:15 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-para-escritorio-de-contabilidade-online) |
 | 95% | Workana | Desenvolvimento de Plataforma Saas de Avatares de Ia em Tempo Real | USD 100 - 250 · 27 propostas | 18/12 20:23 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-avatares-de-ia-em-tempo-real) |
-| 75% | Workana | Automação de Atendimento e Respostas no Whatsapp com Ia | USD 100 - 250 · 20 propostas | 18/12 19:50 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-e-respostas-no-whatsapp-com-ia) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
