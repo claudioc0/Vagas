@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 21/12/2026 às 21:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8255 vagas | **Elegíveis (Score >= 60):** 226 vagas
+> **Última Atualização:** 21/12/2026 às 21:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8260 vagas | **Elegíveis (Score >= 60):** 227 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | VENHA SER #SANGUELARANJA 🧡🚀 | Desenvolvedor Fullstack - Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNTkyNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 | **100%** | BairesDev | Junior Frontend Developer - Remote Work | Remoto | `React, TypeScript, Node.js, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4503699800) |
 | **100%** | BairesDev | Desenvolvedor React Junior - Trabalho Remoto | Remoto | `React, TypeScript, Node.js, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4504056840) |
 | **100%** | CAST | DESENVOLVEDOR(A) BACKEND JÚNIOR | Remoto | `Python, TypeScript, Node.js, Docker, IA/LLM, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4504590734) |
@@ -58,7 +59,6 @@
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497857676) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497857550) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497862247) |
-| **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497866241) |
 
 ---
 
