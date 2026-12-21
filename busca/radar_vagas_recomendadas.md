@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 21/12/2026 às 16:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8168 vagas | **Elegíveis (Score >= 60):** 222 vagas
+> **Última Atualização:** 21/12/2026 às 16:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8177 vagas | **Elegíveis (Score >= 60):** 222 vagas
 
 ---
 
@@ -78,7 +78,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Workana | Automação de Respostas de Ti para Serviços e Servidores | USD 100 - 250 · 19 propostas | 21/12 16:06 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-de-ti-para-servicos-e-servidores) |
+| 75% | 99Freelas | Automação de atendimento no WhatsApp com IA e n8n | Orçamento não informado · 12 propostas | 21/12 16:22 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-atendimento-no-whatsapp-com-ia-e-n8n-806545) |
+| 60% | 99Freelas | Desenvolvimento de CRM personalizado para controle de clientes | Orçamento não informado · 19 propostas | 21/12 16:20 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-crm-personalizado-para-controle-de-clientes-806543) |
+| 55% | Workana | Automação de Respostas de Ti para Serviços e Servidores | USD 100 - 250 · 30 propostas | 21/12 16:06 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-de-ti-para-servicos-e-servidores) |
 | 65% | 99Freelas | Integração da API oficial do WhatsApp (Meta Cloud API) | Orçamento não informado · 20 propostas | 21/12 14:38 | [Ver projeto](https://www.99freelas.com.br/project/integracao-da-api-oficial-do-whatsapp-meta-cloud-api-806506) |
 | 95% | Workana | Desenvolvimento de automação de respostas com Ia para Whatsapp | USD 100 - 250 · 30 propostas | 21/12 11:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-respostas-com-ia-para-whatsapp) |
 | 55% | Freelancer.com | BusinessOptix Workflow Configuration Specialist | USD 30–250 (fixo) · 30 propostas | 21/12 08:48 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/BusinessOptix-Workflow-Configuration) |
@@ -106,8 +108,6 @@
 | 65% | Workana | Desenvolvimento de plataforma para escritório de contabilidade online | USD 100 - 250 · 29 propostas | 19/12 01:15 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-para-escritorio-de-contabilidade-online) |
 | 95% | Workana | Desenvolvimento de Plataforma Saas de Avatares de Ia em Tempo Real | USD 100 - 250 · 27 propostas | 18/12 20:23 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-avatares-de-ia-em-tempo-real) |
 | 75% | Workana | Automação de Atendimento e Respostas no Whatsapp com Ia | USD 100 - 250 · 20 propostas | 18/12 19:50 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-e-respostas-no-whatsapp-com-ia) |
-| 60% | 99Freelas | Automatização de contatos recebidos pelo site | Orçamento não informado · 14 propostas | 18/12 17:52 | [Ver projeto](https://www.99freelas.com.br/project/automatizacao-de-contatos-recebidos-pelo-site-806115) |
-| 55% | Workana | Desenvolvimento de aplicativo móvel para Ios e Android com Gps e Gateway de Pagamento | USD 500 - 1.000 · 22 propostas | 18/12 17:23 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-movel-para-ios-e-android-com-gps-e-gateway-de-pagamento) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
