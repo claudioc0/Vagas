@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 21/12/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8000 vagas | **Elegíveis (Score >= 60):** 221 vagas
+> **Última Atualização:** 21/12/2026 às 00:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8002 vagas | **Elegíveis (Score >= 60):** 221 vagas
 
 ---
 
@@ -107,7 +107,6 @@
 | 60% | Workana | Desenvolvimento de Robô de Trade em Python para Binance Futuros com Painel Web | USD 250 - 500 · 29 propostas | 18/12 04:31 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-robo-de-trade-em-python-para-binance-futuros-com-painel-web) |
 | 80% | Workana | Desenvolvimento de Inteligencia Artificial para Lixeira Inteligente | USD 100 - 250 · 14 propostas | 18/12 01:54 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-inteligencia-artificial-para-lixeira-inteligente) |
 | 80% | Workana | Desenvolvimento de Plataforma Saas de Viagens Corporativas com Apps e Ia | USD 250 - 500 · 29 propostas | 18/12 00:52 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-viagens-corporativas-com-apps-e-ia) |
-| 70% | Workana | Desenvolvimento de Ferramenta de Inteligência Comercial e Coleta de Dados para Licitações | USD 250 - 500 · 28 propostas | 18/12 00:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ferramenta-de-inteligencia-comercial-e-coleta-de-dados-para-licitacoes) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
