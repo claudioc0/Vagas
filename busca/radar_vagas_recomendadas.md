@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 22/12/2026 às 20:45 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 22/12/2026 às 21:00 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 8520 vagas | **Elegíveis (Score >= 60):** 233 vagas
 
 ---
@@ -105,7 +105,6 @@
 | 55% | 99Freelas | Testar assistente de atendimento por chat conversando como cliente | Orçamento não informado · 23 propostas | 19/12 23:35 | [Ver projeto](https://www.99freelas.com.br/project/testar-assistente-de-atendimento-por-chat-conversando-como-cliente-806306) |
 | 95% | 99Freelas | Parceria: Especialista em Automação de WhatsApp e Agentes de IA | Orçamento não informado · 22 propostas | 19/12 22:15 | [Ver projeto](https://www.99freelas.com.br/project/parceria-especialista-em-automacao-de-whatsapp-e-agentes-de-ia-806297) |
 | 55% | Workana | Desenvolvimento de aplicativo de conta móvel voltado para o público jovem | USD 500 - 1.000 · 30 propostas | 19/12 21:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-conta-movel-voltado-para-o-publico-jovem) |
-| 55% | Workana | Desenvolvimento de aplicativo de carteira digital e conta para jovens | USD 500 - 1.000 · 28 propostas | 19/12 21:00 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-carteira-digital-e-conta-para-jovens) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
