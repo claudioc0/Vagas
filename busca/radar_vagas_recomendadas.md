@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 22/12/2026 às 09:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8348 vagas | **Elegíveis (Score >= 60):** 232 vagas
+> **Última Atualização:** 22/12/2026 às 09:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8349 vagas | **Elegíveis (Score >= 60):** 232 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 90% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 9 propostas | 22/12 09:00 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-27) |
 | 60% | 99Freelas | Code review de segurança de um CRM com IA | Orçamento não informado · 27 propostas | 22/12 01:19 | [Ver projeto](https://www.99freelas.com.br/project/code-review-de-seguranca-de-um-crm-com-ia-806626) |
 | 60% | 99Freelas | Instalação e configuração de sistema Node.js em VPS | Orçamento não informado · 14 propostas | 21/12 19:09 | [Ver projeto](https://www.99freelas.com.br/project/instalacao-e-configuracao-de-sistema-node-js-em-vps-806579) |
 | 75% | 99Freelas | Automação de atendimento no WhatsApp com IA e n8n | Orçamento não informado · 12 propostas | 21/12 16:22 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-atendimento-no-whatsapp-com-ia-e-n8n-806545) |
