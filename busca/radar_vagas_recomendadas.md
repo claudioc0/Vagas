@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 22/12/2026 às 02:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8309 vagas | **Elegíveis (Score >= 60):** 232 vagas
+> **Última Atualização:** 22/12/2026 às 03:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8313 vagas | **Elegíveis (Score >= 60):** 232 vagas
 
 ---
 
@@ -104,7 +104,6 @@
 | 95% | 99Freelas | Parceria: Especialista em Automação de WhatsApp e Agentes de IA | Orçamento não informado · 22 propostas | 19/12 22:15 | [Ver projeto](https://www.99freelas.com.br/project/parceria-especialista-em-automacao-de-whatsapp-e-agentes-de-ia-806297) |
 | 55% | Workana | Desenvolvimento de aplicativo de conta móvel voltado para o público jovem | USD 500 - 1.000 · 30 propostas | 19/12 21:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-conta-movel-voltado-para-o-publico-jovem) |
 | 55% | Workana | Desenvolvimento de aplicativo de carteira digital e conta para jovens | USD 500 - 1.000 · 28 propostas | 19/12 21:00 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-carteira-digital-e-conta-para-jovens) |
-| 85% | Freelancer.com | Customer-Facing Generative AI Chatbot | EUR 250–750 (fixo) · 18 propostas | 19/12 02:59 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Customer-Facing-Generative-Chatbot) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
