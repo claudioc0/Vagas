@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 22/12/2026 às 22:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8546 vagas | **Elegíveis (Score >= 60):** 233 vagas
+> **Última Atualização:** 22/12/2026 às 22:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8548 vagas | **Elegíveis (Score >= 60):** 233 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 95% | Workana | Automatizacao de respostas no Whatsapp com Inteligencia Artificial | USD 250 - 500 · 23 propostas | 22/12 22:07 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-63) |
 | 60% | Freelancer.com | PowerApps QR Delivery Tracking Integration -- 2 | USD 30–250 (fixo) · 29 propostas | 22/12 18:44 | [Ver projeto](https://www.freelancer.com/projects/powerapps/PowerApps-Delivery-Tracking-Integration-40879645) |
 | 80% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 22/12 09:00 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-27) |
 | 60% | 99Freelas | Code review de segurança de um CRM com IA | Orçamento não informado · 27 propostas | 22/12 01:19 | [Ver projeto](https://www.99freelas.com.br/project/code-review-de-seguranca-de-um-crm-com-ia-806626) |
@@ -103,7 +104,6 @@
 | 55% | 99Freelas | Revisão e implementação de segurança em plataforma EdTech com Node.js | Orçamento não informado · 30 propostas | 20/12 01:28 | [Ver projeto](https://www.99freelas.com.br/project/revisao-e-implementacao-de-seguranca-em-plataforma-edtech-com-node-js-806316) |
 | 60% | 99Freelas | Canal de games, Minecraft, roblox e React | Orçamento não informado · 11 propostas | 19/12 23:43 | [Ver projeto](https://www.99freelas.com.br/project/canal-de-games-minecraft-roblox-e-react-806308) |
 | 55% | 99Freelas | Testar assistente de atendimento por chat conversando como cliente | Orçamento não informado · 23 propostas | 19/12 23:35 | [Ver projeto](https://www.99freelas.com.br/project/testar-assistente-de-atendimento-por-chat-conversando-como-cliente-806306) |
-| 95% | 99Freelas | Parceria: Especialista em Automação de WhatsApp e Agentes de IA | Orçamento não informado · 22 propostas | 19/12 22:15 | [Ver projeto](https://www.99freelas.com.br/project/parceria-especialista-em-automacao-de-whatsapp-e-agentes-de-ia-806297) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
