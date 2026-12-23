@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 22/12/2026 às 23:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8567 vagas | **Elegíveis (Score >= 60):** 233 vagas
+> **Última Atualização:** 23/12/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8568 vagas | **Elegíveis (Score >= 60):** 233 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | 99Freelas | Desenvolvimento de SaaS + APIs de inteligência artificial | Orçamento não informado · 22 propostas | 22/12 23:48 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-saas-apis-de-inteligencia-artificial-806820) |
 | 95% | Workana | Automatizacao de respostas no Whatsapp com Inteligencia Artificial | USD 250 - 500 · 23 propostas | 22/12 22:07 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-63) |
 | 60% | Freelancer.com | PowerApps QR Delivery Tracking Integration -- 2 | USD 30–250 (fixo) · 29 propostas | 22/12 18:44 | [Ver projeto](https://www.freelancer.com/projects/powerapps/PowerApps-Delivery-Tracking-Integration-40879645) |
 | 80% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 22/12 09:00 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-27) |
