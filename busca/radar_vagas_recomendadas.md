@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 23/12/2026 às 16:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8751 vagas | **Elegíveis (Score >= 60):** 234 vagas
+> **Última Atualização:** 23/12/2026 às 16:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8753 vagas | **Elegíveis (Score >= 60):** 234 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | 99Freelas | Desenvolvimento de sistema web de gestão empresarial | Orçamento não informado · 24 propostas | 23/12 16:19 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-web-de-gestao-empresarial-806937) |
 | 65% | 99Freelas | Desenvolvimento de plataforma imobiliária full stack com API Órulo | Orçamento não informado · 24 propostas | 23/12 15:29 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-plataforma-imobiliaria-full-stack-com-api-orulo-806930) |
 | 95% | Workana | Automação de mensagens com inteligência artificial no Whatsapp | USD 250 - 500 · 29 propostas | 23/12 14:55 | [Ver projeto](https://www.workana.com/job/automacao-de-mensagens-com-inteligencia-artificial-no-whatsapp) |
 | 75% | 99Freelas | Desenvolvedor Full-Stack & Dados (Python/React) para Plataforma de Scouting | Orçamento não informado · 12 propostas | 23/12 12:41 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-full-stack-amp-dados-python-react-para-plataforma-de-scouting-806889) |
