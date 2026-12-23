@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 23/12/2026 às 15:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8737 vagas | **Elegíveis (Score >= 60):** 234 vagas
+> **Última Atualização:** 23/12/2026 às 15:44 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8743 vagas | **Elegíveis (Score >= 60):** 234 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | 99Freelas | Desenvolvimento de plataforma imobiliária full stack com API Órulo | Orçamento não informado · 24 propostas | 23/12 15:29 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-plataforma-imobiliaria-full-stack-com-api-orulo-806930) |
 | 95% | Workana | Automação de mensagens com inteligência artificial no Whatsapp | USD 250 - 500 · 26 propostas | 23/12 14:55 | [Ver projeto](https://www.workana.com/job/automacao-de-mensagens-com-inteligencia-artificial-no-whatsapp) |
 | 75% | 99Freelas | Desenvolvedor Full-Stack & Dados (Python/React) para Plataforma de Scouting | Orçamento não informado · 12 propostas | 23/12 12:41 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-full-stack-amp-dados-python-react-para-plataforma-de-scouting-806889) |
 | 60% | 99Freelas | Web scraping para baixar PDFs de um único site | Orçamento não informado · 17 propostas | 23/12 12:16 | [Ver projeto](https://www.99freelas.com.br/project/web-scraping-para-baixar-pdfs-de-um-unico-site-806749) |
