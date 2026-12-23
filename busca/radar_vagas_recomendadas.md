@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 23/12/2026 às 01:16 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8599 vagas | **Elegíveis (Score >= 60):** 233 vagas
+> **Última Atualização:** 23/12/2026 às 01:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8603 vagas | **Elegíveis (Score >= 60):** 233 vagas
 
 ---
 
@@ -102,7 +102,6 @@
 | 60% | 99Freelas | Aplicativo de mininovelas de IA | Orçamento não informado · 22 propostas | 20/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/aplicativo-de-mininovelas-de-ia-806337) |
 | 55% | 99Freelas | Testar assistente de atendimento por chat conversando como cliente | Orçamento não informado · 30 propostas | 20/12 04:19 | [Ver projeto](https://www.99freelas.com.br/project/testar-assistente-de-atendimento-por-chat-conversando-como-cliente-806324) |
 | 55% | Workana | Desenvolvedor Mobile Full-Stack para Finalização e Publicação de App Ios e Android | USD 250 - 500 · 30 propostas | 20/12 02:02 | [Ver projeto](https://www.workana.com/job/desenvolvedor-mobile-full-stack-para-finalizacao-e-publicacao-de-app-ios-e-android) |
-| 55% | 99Freelas | Revisão e implementação de segurança em plataforma EdTech com Node.js | Orçamento não informado · 30 propostas | 20/12 01:28 | [Ver projeto](https://www.99freelas.com.br/project/revisao-e-implementacao-de-seguranca-em-plataforma-edtech-com-node-js-806316) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
