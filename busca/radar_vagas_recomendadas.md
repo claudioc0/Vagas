@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 23/12/2026 às 04:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8617 vagas | **Elegíveis (Score >= 60):** 233 vagas
+> **Última Atualização:** 23/12/2026 às 04:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8618 vagas | **Elegíveis (Score >= 60):** 233 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Workana | Automação de Acompanhamento de Pedidos e Rastreamento via Whatsapp para Shopify | USD 100 - 250 · 27 propostas | 23/12 03:47 | [Ver projeto](https://www.workana.com/job/automacao-de-acompanhamento-de-pedidos-e-rastreamento-via-whatsapp-para-shopify) |
+| 55% | Workana | Automação de Acompanhamento de Pedidos e Rastreamento via Whatsapp para Shopify | USD 100 - 250 · 30 propostas | 23/12 03:47 | [Ver projeto](https://www.workana.com/job/automacao-de-acompanhamento-de-pedidos-e-rastreamento-via-whatsapp-para-shopify) |
 | 60% | 99Freelas | Desenvolvimento de SaaS + APIs de inteligência artificial | Orçamento não informado · 22 propostas | 22/12 23:48 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-saas-apis-de-inteligencia-artificial-806820) |
 | 95% | Workana | Automatizacao de respostas no Whatsapp com Inteligencia Artificial | USD 250 - 500 · 23 propostas | 22/12 22:07 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-63) |
 | 60% | Freelancer.com | PowerApps QR Delivery Tracking Integration -- 2 | USD 30–250 (fixo) · 29 propostas | 22/12 18:44 | [Ver projeto](https://www.freelancer.com/projects/powerapps/PowerApps-Delivery-Tracking-Integration-40879645) |
@@ -101,7 +101,6 @@
 | 75% | Freelancer.com | Automation Specialist – Paid Ads, Staff Workflows & Team Training | USD 30–250 (fixo) · 1 propostas | 20/12 12:45 | [Ver projeto](https://www.freelancer.com/projects/automation/Automation-Specialist-Paid-Ads-Staff) |
 | 65% | Workana | Desenvolvimento de Plataforma Digital de Serviços e Oportunidades Online | USD 250 - 500 · 30 propostas | 20/12 05:25 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-digital-de-servicos-e-oportunidades-online) |
 | 60% | 99Freelas | Aplicativo de mininovelas de IA | Orçamento não informado · 22 propostas | 20/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/aplicativo-de-mininovelas-de-ia-806337) |
-| 55% | 99Freelas | Testar assistente de atendimento por chat conversando como cliente | Orçamento não informado · 30 propostas | 20/12 04:19 | [Ver projeto](https://www.99freelas.com.br/project/testar-assistente-de-atendimento-por-chat-conversando-como-cliente-806324) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
