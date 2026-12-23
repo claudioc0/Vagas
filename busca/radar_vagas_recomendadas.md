@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 23/12/2026 às 07:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8634 vagas | **Elegíveis (Score >= 60):** 234 vagas
+> **Última Atualização:** 23/12/2026 às 07:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8636 vagas | **Elegíveis (Score >= 60):** 234 vagas
 
 ---
 
@@ -78,7 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 80% | Workana | Evolução e Integração de Plataforma Saas Modular com Ia e Omnichannel | USD 250 - 500 · 22 propostas | 23/12 04:57 | [Ver projeto](https://www.workana.com/job/evolucao-e-integracao-de-plataforma-saas-modular-com-ia-e-omnichannel) |
+| 65% | Workana | Desenvolvimento de Mvp de Saas B2b de Provador Virtual com Ia | USD 100 - 250 · 16 propostas | 23/12 07:06 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-mvp-de-saas-b2b-de-provador-virtual-com-ia) |
+| 80% | Workana | Evolução e Integração de Plataforma Saas Modular com Ia e Omnichannel | USD 250 - 500 · 25 propostas | 23/12 04:57 | [Ver projeto](https://www.workana.com/job/evolucao-e-integracao-de-plataforma-saas-modular-com-ia-e-omnichannel) |
 | 55% | Workana | Automação de Acompanhamento de Pedidos e Rastreamento via Whatsapp para Shopify | USD 100 - 250 · 30 propostas | 23/12 03:47 | [Ver projeto](https://www.workana.com/job/automacao-de-acompanhamento-de-pedidos-e-rastreamento-via-whatsapp-para-shopify) |
 | 60% | 99Freelas | Desenvolvimento de SaaS + APIs de inteligência artificial | Orçamento não informado · 22 propostas | 22/12 23:48 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-saas-apis-de-inteligencia-artificial-806820) |
 | 95% | Workana | Automatizacao de respostas no Whatsapp com Inteligencia Artificial | USD 250 - 500 · 23 propostas | 22/12 22:07 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-63) |
