@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 23/12/2026 às 12:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8675 vagas | **Elegíveis (Score >= 60):** 234 vagas
+> **Última Atualização:** 23/12/2026 às 12:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8676 vagas | **Elegíveis (Score >= 60):** 234 vagas
 
 ---
 
@@ -78,7 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 75% | Workana | Configuração de Automação de Respostas Inteligentes para Whatsapp | USD 100 - 250 · 10 propostas | 23/12 11:56 | [Ver projeto](https://www.workana.com/job/configuracao-de-automacao-de-respostas-inteligentes-para-whatsapp) |
+| 60% | 99Freelas | Web scraping para baixar PDFs de um único site | Orçamento não informado · 17 propostas | 23/12 12:16 | [Ver projeto](https://www.99freelas.com.br/project/web-scraping-para-baixar-pdfs-de-um-unico-site-806749) |
+| 65% | Workana | Configuração de Automação de Respostas Inteligentes para Whatsapp | USD 100 - 250 · 21 propostas | 23/12 11:56 | [Ver projeto](https://www.workana.com/job/configuracao-de-automacao-de-respostas-inteligentes-para-whatsapp) |
 | 60% | Workana | Desenvolvimento de Mvp de Saas B2b de Provador Virtual com Ia | USD 100 - 250 · 30 propostas | 23/12 07:06 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-mvp-de-saas-b2b-de-provador-virtual-com-ia) |
 | 80% | Workana | Evolução e Integração de Plataforma Saas Modular com Ia e Omnichannel | USD 250 - 500 · 28 propostas | 23/12 04:57 | [Ver projeto](https://www.workana.com/job/evolucao-e-integracao-de-plataforma-saas-modular-com-ia-e-omnichannel) |
 | 55% | Workana | Automação de Acompanhamento de Pedidos e Rastreamento via Whatsapp para Shopify | USD 100 - 250 · 30 propostas | 23/12 03:47 | [Ver projeto](https://www.workana.com/job/automacao-de-acompanhamento-de-pedidos-e-rastreamento-via-whatsapp-para-shopify) |
