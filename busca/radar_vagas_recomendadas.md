@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 23/12/2026 às 18:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8774 vagas | **Elegíveis (Score >= 60):** 235 vagas
+> **Última Atualização:** 23/12/2026 às 18:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8779 vagas | **Elegíveis (Score >= 60):** 235 vagas
 
 ---
 
@@ -105,7 +105,6 @@
 | 70% | Workana | Desenvolvimento de Agente de Ia para Whatsapp e Qualificação de Leads | USD 100 - 250 · 29 propostas | 20/12 21:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-e-qualificacao-de-leads) |
 | 95% | Workana | Desenvolvimento de Bot para Whatsapp com Ia e Google Agenda | USD 250 - 500 · 29 propostas | 20/12 20:32 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-whatsapp-com-ia-e-google-agenda) |
 | 80% | Workana | Desenvolvimento de automação de rotas inteligentes e alertas via Whatsapp | USD 100 - 250 · 27 propostas | 20/12 19:10 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-rotas-inteligentes-e-alertas-via-whatsapp) |
-| 55% | 99Freelas | Conversar como cliente com assistente de imobiliária e relatar erros | Orçamento não informado · 30 propostas | 20/12 18:12 | [Ver projeto](https://www.99freelas.com.br/project/conversar-como-cliente-com-assistente-de-imobiliaria-e-relatar-erros-806384) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
