@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 23/12/2026 às 12:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8676 vagas | **Elegíveis (Score >= 60):** 234 vagas
+> **Última Atualização:** 23/12/2026 às 12:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8678 vagas | **Elegíveis (Score >= 60):** 234 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | 99Freelas | Desenvolvedor Full-Stack & Dados (Python/React) para Plataforma de Scouting | Orçamento não informado · 12 propostas | 23/12 12:41 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-full-stack-amp-dados-python-react-para-plataforma-de-scouting-806889) |
 | 60% | 99Freelas | Web scraping para baixar PDFs de um único site | Orçamento não informado · 17 propostas | 23/12 12:16 | [Ver projeto](https://www.99freelas.com.br/project/web-scraping-para-baixar-pdfs-de-um-unico-site-806749) |
 | 65% | Workana | Configuração de Automação de Respostas Inteligentes para Whatsapp | USD 100 - 250 · 21 propostas | 23/12 11:56 | [Ver projeto](https://www.workana.com/job/configuracao-de-automacao-de-respostas-inteligentes-para-whatsapp) |
 | 60% | Workana | Desenvolvimento de Mvp de Saas B2b de Provador Virtual com Ia | USD 100 - 250 · 30 propostas | 23/12 07:06 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-mvp-de-saas-b2b-de-provador-virtual-com-ia) |
@@ -102,7 +103,6 @@
 | 95% | Workana | Desenvolvimento de Bot para Whatsapp com Ia e Google Agenda | USD 250 - 500 · 29 propostas | 20/12 20:32 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-whatsapp-com-ia-e-google-agenda) |
 | 80% | Workana | Desenvolvimento de automação de rotas inteligentes e alertas via Whatsapp | USD 100 - 250 · 27 propostas | 20/12 19:10 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-rotas-inteligentes-e-alertas-via-whatsapp) |
 | 55% | 99Freelas | Conversar como cliente com assistente de imobiliária e relatar erros | Orçamento não informado · 30 propostas | 20/12 18:12 | [Ver projeto](https://www.99freelas.com.br/project/conversar-como-cliente-com-assistente-de-imobiliaria-e-relatar-erros-806384) |
-| 75% | Freelancer.com | Automation Specialist – Paid Ads, Staff Workflows & Team Training | USD 30–250 (fixo) · 1 propostas | 20/12 12:45 | [Ver projeto](https://www.freelancer.com/projects/automation/Automation-Specialist-Paid-Ads-Staff) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
