@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 23/12/2026 às 05:15 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 23/12/2026 às 05:30 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 8625 vagas | **Elegíveis (Score >= 60):** 233 vagas
 
 ---
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 85% | Workana | Evolução e Integração de Plataforma Saas Modular com Ia e Omnichannel | USD 250 - 500 · 16 propostas | 23/12 04:57 | [Ver projeto](https://www.workana.com/job/evolucao-e-integracao-de-plataforma-saas-modular-com-ia-e-omnichannel) |
+| 85% | Workana | Evolução e Integração de Plataforma Saas Modular com Ia e Omnichannel | USD 250 - 500 · 18 propostas | 23/12 04:57 | [Ver projeto](https://www.workana.com/job/evolucao-e-integracao-de-plataforma-saas-modular-com-ia-e-omnichannel) |
 | 55% | Workana | Automação de Acompanhamento de Pedidos e Rastreamento via Whatsapp para Shopify | USD 100 - 250 · 30 propostas | 23/12 03:47 | [Ver projeto](https://www.workana.com/job/automacao-de-acompanhamento-de-pedidos-e-rastreamento-via-whatsapp-para-shopify) |
 | 60% | 99Freelas | Desenvolvimento de SaaS + APIs de inteligência artificial | Orçamento não informado · 22 propostas | 22/12 23:48 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-saas-apis-de-inteligencia-artificial-806820) |
 | 95% | Workana | Automatizacao de respostas no Whatsapp com Inteligencia Artificial | USD 250 - 500 · 23 propostas | 22/12 22:07 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-63) |
@@ -100,8 +100,6 @@
 | 80% | Workana | Desenvolvimento de automação de rotas inteligentes e alertas via Whatsapp | USD 100 - 250 · 27 propostas | 20/12 19:10 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-rotas-inteligentes-e-alertas-via-whatsapp) |
 | 55% | 99Freelas | Conversar como cliente com assistente de imobiliária e relatar erros | Orçamento não informado · 30 propostas | 20/12 18:12 | [Ver projeto](https://www.99freelas.com.br/project/conversar-como-cliente-com-assistente-de-imobiliaria-e-relatar-erros-806384) |
 | 75% | Freelancer.com | Automation Specialist – Paid Ads, Staff Workflows & Team Training | USD 30–250 (fixo) · 1 propostas | 20/12 12:45 | [Ver projeto](https://www.freelancer.com/projects/automation/Automation-Specialist-Paid-Ads-Staff) |
-| 65% | Workana | Desenvolvimento de Plataforma Digital de Serviços e Oportunidades Online | USD 250 - 500 · 30 propostas | 20/12 05:25 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-digital-de-servicos-e-oportunidades-online) |
-| 60% | 99Freelas | Aplicativo de mininovelas de IA | Orçamento não informado · 22 propostas | 20/12 05:16 | [Ver projeto](https://www.99freelas.com.br/project/aplicativo-de-mininovelas-de-ia-806337) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
