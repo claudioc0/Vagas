@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 23/12/2026 às 20:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8804 vagas | **Elegíveis (Score >= 60):** 237 vagas
+> **Última Atualização:** 23/12/2026 às 20:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8810 vagas | **Elegíveis (Score >= 60):** 237 vagas
 
 ---
 
@@ -103,7 +103,6 @@
 | 100% | Workana | Desenvolvimento e Evolução de Plataforma Saas com Agentes de Ia | USD 100 - 250 · 29 propostas | 21/12 02:31 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-evolucao-de-plataforma-saas-com-agentes-de-ia) |
 | 80% | Workana | Automação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 29 propostas | 21/12 01:45 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-inteligentes-no-whatsapp-com-ia) |
 | 70% | Workana | Desenvolvimento de Agente de Ia para Whatsapp e Qualificação de Leads | USD 100 - 250 · 29 propostas | 20/12 21:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agente-de-ia-para-whatsapp-e-qualificacao-de-leads) |
-| 95% | Workana | Desenvolvimento de Bot para Whatsapp com Ia e Google Agenda | USD 250 - 500 · 29 propostas | 20/12 20:32 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-para-whatsapp-com-ia-e-google-agenda) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
