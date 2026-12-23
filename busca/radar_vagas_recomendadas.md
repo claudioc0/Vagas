@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 23/12/2026 às 22:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8836 vagas | **Elegíveis (Score >= 60):** 239 vagas
+> **Última Atualização:** 23/12/2026 às 22:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8840 vagas | **Elegíveis (Score >= 60):** 239 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | 99Freelas | Configuração e Automação Completa de Servidor Discord para Criador de Conte | Orçamento não informado · 0 propostas | 23/12 22:43 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-e-automacao-completa-de-servidor-discord-para-criador-de-conte-806998) |
 | 70% | 99Freelas | Automação WhatsApp + IA (OCR) + Google Sheets (Make ou n8n) | Orçamento não informado · 24 propostas | 23/12 22:07 | [Ver projeto](https://www.99freelas.com.br/project/automacao-whatsapp-ia-ocr-google-sheets-make-ou-n8n-806992) |
 | 60% | 99Freelas | Desenvolvimento de sistema web de gestão empresarial | Orçamento não informado · 24 propostas | 23/12 16:19 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-web-de-gestao-empresarial-806937) |
 | 65% | 99Freelas | Desenvolvimento de plataforma imobiliária full stack com API Órulo | Orçamento não informado · 24 propostas | 23/12 15:29 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-plataforma-imobiliaria-full-stack-com-api-orulo-806930) |
