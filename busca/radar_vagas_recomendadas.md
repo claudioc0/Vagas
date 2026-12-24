@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 24/12/2026 às 01:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8889 vagas | **Elegíveis (Score >= 60):** 241 vagas
+> **Última Atualização:** 24/12/2026 às 02:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8893 vagas | **Elegíveis (Score >= 60):** 242 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | Grupo FCamara | Desenvolvedor Fullstack - Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNTkyNzYsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **100%** | AVANTTi | Software Developer Fullstack Jr | Remoto | `TypeScript, SQL, IA/LLM, Git` | [Candidatar-se](https://jobs.quickin.io/avanttibr/jobs/6b2b9eb0d385dc001373f698) |
 | **100%** | VENHA SER #SANGUELARANJA 🧡🚀 | Desenvolvedor Fullstack - Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNTkyNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
 | **100%** | BairesDev | Junior Frontend Developer - Remote Work | Remoto | `React, TypeScript, Node.js, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4503699800) |
@@ -58,7 +59,6 @@
 | **95%** | AMcom | Analista de Dados Júnior | Remoto | `Python, SQL` | [Candidatar-se](https://amcom.inhire.app/vagas/ccb95a84-feb5-460b-91ae-7ef4e625d541/pessoa-analista-de-dados-junior) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497869089) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497857676) |
-| **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497857550) |
 
 ---
 
@@ -103,7 +103,6 @@
 | 55% | Freelancer.com | BusinessOptix Workflow Configuration Specialist | USD 30–250 (fixo) · 30 propostas | 21/12 08:48 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/BusinessOptix-Workflow-Configuration) |
 | 55% | Workana | Programador Capaz De Criar Plataforma De Iptv E Fornecer Conteudo Legalizado | Más de USD 3.000 · 30 propostas | 21/12 03:10 | [Ver projeto](https://www.workana.com/job/programador-capaz-de-criar-plataforma-de-iptv-e-fornecer-conteudo-legalizado) |
 | 100% | Workana | Desenvolvimento e Evolução de Plataforma Saas com Agentes de Ia | USD 100 - 250 · 29 propostas | 21/12 02:31 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-evolucao-de-plataforma-saas-com-agentes-de-ia) |
-| 80% | Workana | Automação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 29 propostas | 21/12 01:45 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-inteligentes-no-whatsapp-com-ia) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
