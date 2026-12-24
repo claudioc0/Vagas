@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 24/12/2026 às 20:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8987 vagas | **Elegíveis (Score >= 60):** 244 vagas
+> **Última Atualização:** 24/12/2026 às 20:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8990 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 80% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial | USD 100 - 250 · 24 propostas | 24/12 20:02 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-1) |
+| 80% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 24/12 20:02 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-1) |
 | 65% | 99Freelas | Ajuste em script Python/Playwright com integração de API e interface Window | Orçamento não informado · 13 propostas | 24/12 18:33 | [Ver projeto](https://www.99freelas.com.br/project/ajuste-em-script-python-playwright-com-integracao-de-api-e-interface-window-807089) |
 | 100% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 24/12 18:06 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-29) |
 | 65% | 99Freelas | Configuração e Automação Completa de Servidor Discord para Criador de Conte | Orçamento não informado · 0 propostas | 23/12 22:43 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-e-automacao-completa-de-servidor-discord-para-criador-de-conte-806998) |
