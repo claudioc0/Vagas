@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 24/12/2026 às 18:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8974 vagas | **Elegíveis (Score >= 60):** 243 vagas
+> **Última Atualização:** 24/12/2026 às 19:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8979 vagas | **Elegíveis (Score >= 60):** 244 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | Crewlia | Junior Machine Learning Engineer (Remote) | Remoto | `Python, React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4506172204) |
 | **100%** | Grupo FCamara | Desenvolvedor Fullstack - Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNTkyNzYsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
 | **100%** | AVANTTi | Software Developer Fullstack Jr | Remoto | `TypeScript, SQL, IA/LLM, Git` | [Candidatar-se](https://jobs.quickin.io/avanttibr/jobs/6b2b9eb0d385dc001373f698) |
 | **100%** | VENHA SER #SANGUELARANJA 🧡🚀 | Desenvolvedor Fullstack - Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNTkyNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) |
@@ -58,7 +59,6 @@
 | **95%** | Nava Tech for Business | Desenvolvedor Fullstack Java/Angular - Junior | Remoto | `TypeScript, SQL, Git` | [Candidatar-se](https://www.geekhunter.com.br/nava-technology-for-business-1/jobs/desenvolvedor-fullstack-java-angular---junior-1) |
 | **95%** | THS Tecnologia | CIENTISTA DE DADOS JÚNIOR - 100% HOME OFFICE | Remoto | `Python, SQL` | [Candidatar-se](https://www.linkedin.com/jobs/view/4500229925) |
 | **95%** | AMcom | Analista de Dados Júnior | Remoto | `Python, SQL` | [Candidatar-se](https://amcom.inhire.app/vagas/ccb95a84-feb5-460b-91ae-7ef4e625d541/pessoa-analista-de-dados-junior) |
-| **95%** | FullStack | Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4497869089) |
 
 ---
 
