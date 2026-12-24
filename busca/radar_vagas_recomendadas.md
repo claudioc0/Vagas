@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 24/12/2026 às 19:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8979 vagas | **Elegíveis (Score >= 60):** 244 vagas
+> **Última Atualização:** 24/12/2026 às 19:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8984 vagas | **Elegíveis (Score >= 60):** 244 vagas
 
 ---
 
@@ -96,7 +96,6 @@
 | 60% | Freelancer.com | PowerApps QR Delivery Tracking Integration -- 2 | USD 30–250 (fixo) · 29 propostas | 22/12 18:44 | [Ver projeto](https://www.freelancer.com/projects/powerapps/PowerApps-Delivery-Tracking-Integration-40879645) |
 | 80% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 22/12 09:00 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-27) |
 | 60% | 99Freelas | Code review de segurança de um CRM com IA | Orçamento não informado · 27 propostas | 22/12 01:19 | [Ver projeto](https://www.99freelas.com.br/project/code-review-de-seguranca-de-um-crm-com-ia-806626) |
-| 60% | 99Freelas | Instalação e configuração de sistema Node.js em VPS | Orçamento não informado · 14 propostas | 21/12 19:09 | [Ver projeto](https://www.99freelas.com.br/project/instalacao-e-configuracao-de-sistema-node-js-em-vps-806579) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
