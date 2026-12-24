@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 24/12/2026 às 08:45 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 24/12/2026 às 09:00 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 8920 vagas | **Elegíveis (Score >= 60):** 242 vagas
 
 ---
@@ -100,7 +100,6 @@
 | 55% | Workana | Automação de Respostas de Ti para Serviços e Servidores | USD 100 - 250 · 30 propostas | 21/12 16:06 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-de-ti-para-servicos-e-servidores) |
 | 65% | 99Freelas | Integração da API oficial do WhatsApp (Meta Cloud API) | Orçamento não informado · 20 propostas | 21/12 14:38 | [Ver projeto](https://www.99freelas.com.br/project/integracao-da-api-oficial-do-whatsapp-meta-cloud-api-806506) |
 | 95% | Workana | Desenvolvimento de automação de respostas com Ia para Whatsapp | USD 100 - 250 · 30 propostas | 21/12 11:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-respostas-com-ia-para-whatsapp) |
-| 55% | Freelancer.com | BusinessOptix Workflow Configuration Specialist | USD 30–250 (fixo) · 30 propostas | 21/12 08:48 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/BusinessOptix-Workflow-Configuration) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
