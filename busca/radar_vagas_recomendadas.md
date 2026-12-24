@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 24/12/2026 às 16:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8954 vagas | **Elegíveis (Score >= 60):** 243 vagas
+> **Última Atualização:** 24/12/2026 às 16:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8958 vagas | **Elegíveis (Score >= 60):** 243 vagas
 
 ---
 
@@ -95,8 +95,6 @@
 | 80% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 22/12 09:00 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-27) |
 | 60% | 99Freelas | Code review de segurança de um CRM com IA | Orçamento não informado · 27 propostas | 22/12 01:19 | [Ver projeto](https://www.99freelas.com.br/project/code-review-de-seguranca-de-um-crm-com-ia-806626) |
 | 60% | 99Freelas | Instalação e configuração de sistema Node.js em VPS | Orçamento não informado · 14 propostas | 21/12 19:09 | [Ver projeto](https://www.99freelas.com.br/project/instalacao-e-configuracao-de-sistema-node-js-em-vps-806579) |
-| 75% | 99Freelas | Automação de atendimento no WhatsApp com IA e n8n | Orçamento não informado · 12 propostas | 21/12 16:22 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-atendimento-no-whatsapp-com-ia-e-n8n-806545) |
-| 60% | 99Freelas | Desenvolvimento de CRM personalizado para controle de clientes | Orçamento não informado · 19 propostas | 21/12 16:20 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-crm-personalizado-para-controle-de-clientes-806543) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
