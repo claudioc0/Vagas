@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 24/12/2026 às 02:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 24/12/2026 às 02:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 8894 vagas | **Elegíveis (Score >= 60):** 242 vagas
 
 ---
@@ -102,7 +102,6 @@
 | 95% | Workana | Desenvolvimento de automação de respostas com Ia para Whatsapp | USD 100 - 250 · 30 propostas | 21/12 11:46 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-de-respostas-com-ia-para-whatsapp) |
 | 55% | Freelancer.com | BusinessOptix Workflow Configuration Specialist | USD 30–250 (fixo) · 30 propostas | 21/12 08:48 | [Ver projeto](https://www.freelancer.com/projects/workflow-automation/BusinessOptix-Workflow-Configuration) |
 | 55% | Workana | Programador Capaz De Criar Plataforma De Iptv E Fornecer Conteudo Legalizado | Más de USD 3.000 · 30 propostas | 21/12 03:10 | [Ver projeto](https://www.workana.com/job/programador-capaz-de-criar-plataforma-de-iptv-e-fornecer-conteudo-legalizado) |
-| 100% | Workana | Desenvolvimento e Evolução de Plataforma Saas com Agentes de Ia | USD 100 - 250 · 29 propostas | 21/12 02:31 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-evolucao-de-plataforma-saas-com-agentes-de-ia) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
