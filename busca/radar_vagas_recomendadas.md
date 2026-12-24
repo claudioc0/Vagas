@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 24/12/2026 às 16:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 8953 vagas | **Elegíveis (Score >= 60):** 243 vagas
+> **Última Atualização:** 24/12/2026 às 16:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 8954 vagas | **Elegíveis (Score >= 60):** 243 vagas
 
 ---
 
@@ -97,7 +97,6 @@
 | 60% | 99Freelas | Instalação e configuração de sistema Node.js em VPS | Orçamento não informado · 14 propostas | 21/12 19:09 | [Ver projeto](https://www.99freelas.com.br/project/instalacao-e-configuracao-de-sistema-node-js-em-vps-806579) |
 | 75% | 99Freelas | Automação de atendimento no WhatsApp com IA e n8n | Orçamento não informado · 12 propostas | 21/12 16:22 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-atendimento-no-whatsapp-com-ia-e-n8n-806545) |
 | 60% | 99Freelas | Desenvolvimento de CRM personalizado para controle de clientes | Orçamento não informado · 19 propostas | 21/12 16:20 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-crm-personalizado-para-controle-de-clientes-806543) |
-| 55% | Workana | Automação de Respostas de Ti para Serviços e Servidores | USD 100 - 250 · 30 propostas | 21/12 16:06 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-de-ti-para-servicos-e-servidores) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
