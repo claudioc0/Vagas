@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 25/12/2026 às 10:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9069 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 25/12/2026 às 10:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9072 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,6 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 70% | Freelancer.com | Full-Stack Developer for Web, App & AI - 26/07/2026 09:22 EDT | USD 30–250 (fixo) · 24 propostas | 25/12 10:19 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Full-Stack-Developer-for-Web-40606054) |
+| 70% | Freelancer.com | Full-Stack Developer for Web, App & AI | USD 30–250 (fixo) · 23 propostas | 25/12 10:19 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Full-Stack-Developer-for-Web) |
 | 55% | Workana | Desenvolvimento de Plataforma Web de Gerenciamento de Futebol (Estilo Football Manager) | USD 250 - 500 · 30 propostas | 25/12 09:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-de-gerenciamento-de-futebol-estilo-football-manager) |
 | 55% | Freelancer.com | Premium Web Designer for Live Collaboration | USD 15–25 (por hora) · 29 propostas | 25/12 07:31 | [Ver projeto](https://www.freelancer.com/projects/animation/Premium-Web-Designer-for-Live) |
 | 75% | Workana | Desenvolvimento de sistema web para gestao de pesquisas e automacoes com Ia | USD 100 - 250 · 25 propostas | 25/12 00:25 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-para-gestao-de-pesquisas-e-automacoes-com-ia) |
