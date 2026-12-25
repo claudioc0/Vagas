@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 25/12/2026 às 00:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9003 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 25/12/2026 às 00:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9005 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | Workana | Desenvolvimento de sistema web para gestao de pesquisas e automacoes com Ia | USD 100 - 250 · 25 propostas | 25/12 00:25 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-para-gestao-de-pesquisas-e-automacoes-com-ia) |
 | 80% | Freelancer.com | IPK Satellite Trigger Automation | USD 500000–1000000 (por hora) · 30 propostas | 24/12 23:56 | [Ver projeto](https://www.freelancer.com/projects/automation/IPK-Satellite-Trigger-Automation) |
 | 80% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 24/12 20:02 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-1) |
 | 65% | 99Freelas | Ajuste em script Python/Playwright com integração de API e interface Window | Orçamento não informado · 13 propostas | 24/12 18:33 | [Ver projeto](https://www.99freelas.com.br/project/ajuste-em-script-python-playwright-com-integracao-de-api-e-interface-window-807089) |
