@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 25/12/2026 às 16:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9127 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 25/12/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9129 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 75% | Freelancer.com | AI Business Development Partnership | USD 30–250 (fixo) · 15 propostas | 25/12 15:50 | [Ver projeto](https://www.freelancer.com/projects/mobile-app-development/Business-Development-Partnership) |
+| 75% | Freelancer.com | AI Business Development Partnership | USD 30–250 (fixo) · 16 propostas | 25/12 15:50 | [Ver projeto](https://www.freelancer.com/projects/mobile-app-development/Business-Development-Partnership) |
 | 70% | Freelancer.com | Full-Stack Developer for Web, App & AI - 26/07/2026 09:22 EDT | USD 30–250 (fixo) · 28 propostas | 25/12 10:19 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Full-Stack-Developer-for-Web-40606054) |
 | 70% | Freelancer.com | Full-Stack Developer for Web, App & AI | USD 30–250 (fixo) · 23 propostas | 25/12 10:19 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Full-Stack-Developer-for-Web) |
 | 55% | Workana | Desenvolvimento de Plataforma Web de Gerenciamento de Futebol (Estilo Football Manager) | USD 250 - 500 · 30 propostas | 25/12 09:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-de-gerenciamento-de-futebol-estilo-football-manager) |
