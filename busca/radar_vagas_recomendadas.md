@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 25/12/2026 às 09:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 25/12/2026 às 09:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 9061 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Workana | Desenvolvimento de Plataforma Web de Gerenciamento de Futebol (Estilo Football Manager) | USD 250 - 500 · 9 propostas | 25/12 09:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-de-gerenciamento-de-futebol-estilo-football-manager) |
+| 65% | Workana | Desenvolvimento de Plataforma Web de Gerenciamento de Futebol (Estilo Football Manager) | USD 250 - 500 · 10 propostas | 25/12 09:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-de-gerenciamento-de-futebol-estilo-football-manager) |
 | 55% | Freelancer.com | Premium Web Designer for Live Collaboration | USD 15–25 (por hora) · 29 propostas | 25/12 07:31 | [Ver projeto](https://www.freelancer.com/projects/animation/Premium-Web-Designer-for-Live) |
 | 75% | Workana | Desenvolvimento de sistema web para gestao de pesquisas e automacoes com Ia | USD 100 - 250 · 25 propostas | 25/12 00:25 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-para-gestao-de-pesquisas-e-automacoes-com-ia) |
 | 80% | Freelancer.com | IPK Satellite Trigger Automation | USD 500000–1000000 (por hora) · 30 propostas | 24/12 23:56 | [Ver projeto](https://www.freelancer.com/projects/automation/IPK-Satellite-Trigger-Automation) |
