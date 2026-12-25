@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 25/12/2026 às 22:00 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 25/12/2026 às 22:15 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 9162 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 90% | 99Freelas | OpenCode completo: configuração de agentes e modelos de IA | Orçamento não informado · 19 propostas | 25/12 20:33 | [Ver projeto](https://www.99freelas.com.br/project/opencode-completo-configuracao-de-agentes-e-modelos-de-ia-807157) |
+| 85% | 99Freelas | OpenCode completo: configuração de agentes e modelos de IA | Orçamento não informado · 21 propostas | 25/12 20:33 | [Ver projeto](https://www.99freelas.com.br/project/opencode-completo-configuracao-de-agentes-e-modelos-de-ia-807157) |
 | 60% | 99Freelas | Desenvolvimento de assistente pessoal e comercial com inteligência artificial | Orçamento não informado · 28 propostas | 25/12 20:25 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-pessoal-e-comercial-com-inteligencia-artificial-807172) |
 | 70% | Freelancer.com | AI Business Development Partnership | USD 30–250 (fixo) · 21 propostas | 25/12 15:50 | [Ver projeto](https://www.freelancer.com/projects/mobile-app-development/Business-Development-Partnership) |
 | 70% | Freelancer.com | Full-Stack Developer for Web, App & AI - 26/07/2026 09:22 EDT | USD 30–250 (fixo) · 28 propostas | 25/12 10:19 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Full-Stack-Developer-for-Web-40606054) |
@@ -102,7 +102,6 @@
 | 80% | Workana | Evolução e Integração de Plataforma Saas Modular com Ia e Omnichannel | USD 250 - 500 · 28 propostas | 23/12 04:57 | [Ver projeto](https://www.workana.com/job/evolucao-e-integracao-de-plataforma-saas-modular-com-ia-e-omnichannel) |
 | 55% | Workana | Automação de Acompanhamento de Pedidos e Rastreamento via Whatsapp para Shopify | USD 100 - 250 · 30 propostas | 23/12 03:47 | [Ver projeto](https://www.workana.com/job/automacao-de-acompanhamento-de-pedidos-e-rastreamento-via-whatsapp-para-shopify) |
 | 60% | 99Freelas | Desenvolvimento de SaaS + APIs de inteligência artificial | Orçamento não informado · 22 propostas | 22/12 23:48 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-saas-apis-de-inteligencia-artificial-806820) |
-| 95% | Workana | Automatizacao de respostas no Whatsapp com Inteligencia Artificial | USD 250 - 500 · 23 propostas | 22/12 22:07 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-63) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
