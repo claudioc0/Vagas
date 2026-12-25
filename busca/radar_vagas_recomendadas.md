@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 25/12/2026 às 21:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9160 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 25/12/2026 às 21:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9161 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 90% | 99Freelas | OpenCode completo: configuração de agentes e modelos de IA | Orçamento não informado · 11 propostas | 25/12 20:33 | [Ver projeto](https://www.99freelas.com.br/project/opencode-completo-configuracao-de-agentes-e-modelos-de-ia-807157) |
+| 90% | 99Freelas | OpenCode completo: configuração de agentes e modelos de IA | Orçamento não informado · 14 propostas | 25/12 20:33 | [Ver projeto](https://www.99freelas.com.br/project/opencode-completo-configuracao-de-agentes-e-modelos-de-ia-807157) |
 | 60% | 99Freelas | Desenvolvimento de assistente pessoal e comercial com inteligência artificial | Orçamento não informado · 28 propostas | 25/12 20:25 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-pessoal-e-comercial-com-inteligencia-artificial-807172) |
 | 75% | Freelancer.com | AI Business Development Partnership | USD 30–250 (fixo) · 19 propostas | 25/12 15:50 | [Ver projeto](https://www.freelancer.com/projects/mobile-app-development/Business-Development-Partnership) |
 | 70% | Freelancer.com | Full-Stack Developer for Web, App & AI - 26/07/2026 09:22 EDT | USD 30–250 (fixo) · 28 propostas | 25/12 10:19 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Full-Stack-Developer-for-Web-40606054) |
