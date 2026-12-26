@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 26/12/2026 às 12:00 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 26/12/2026 às 12:15 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 9227 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
@@ -83,7 +83,7 @@
 | 95% | Workana | Automação de mensagens no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 26/12 05:58 | [Ver projeto](https://www.workana.com/job/automacao-de-mensagens-no-whatsapp-com-inteligencia-artificial-1) |
 | 60% | 99Freelas | Agente Comercial no Claude | Orçamento não informado · 27 propostas | 26/12 02:45 | [Ver projeto](https://www.99freelas.com.br/project/agente-comercial-no-claude-807205) |
 | 55% | Workana | Desenvolvedor Full Stack Flutter e Backend para Plataforma de Saúde | Más de USD 3.000 · 30 propostas | 26/12 01:54 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-flutter-e-backend-para-plataforma-de-saude) |
-| 55% | Workana | Desenvolvimento, Correções e Otimização de Jogo Online Charatank 5.5 | USD 100 - 250 · 25 propostas | 26/12 00:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-correcoes-e-otimizacao-de-jogo-online-charatank-5-5) |
+| 55% | Workana | Desenvolvimento, Correções e Otimização de Jogo Online Charatank 5.5 | USD 100 - 250 · 26 propostas | 26/12 00:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-correcoes-e-otimizacao-de-jogo-online-charatank-5-5) |
 | 80% | Workana | Desenvolvimento de Automação Inteligente de Atendimento com Ia no Whatsapp | USD 250 - 500 · 27 propostas | 26/12 00:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-de-atendimento-com-ia-no-whatsapp) |
 | 85% | 99Freelas | OpenCode completo: configuração de agentes e modelos de IA | Orçamento não informado · 29 propostas | 25/12 20:33 | [Ver projeto](https://www.99freelas.com.br/project/opencode-completo-configuracao-de-agentes-e-modelos-de-ia-807157) |
 | 60% | 99Freelas | Desenvolvimento de assistente pessoal e comercial com inteligência artificial | Orçamento não informado · 28 propostas | 25/12 20:25 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-pessoal-e-comercial-com-inteligencia-artificial-807172) |
