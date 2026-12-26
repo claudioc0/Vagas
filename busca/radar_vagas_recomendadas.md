@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 26/12/2026 às 12:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9229 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 26/12/2026 às 12:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9234 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | Expert Assistance with Saudi Government Platforms - 09/02/2026 05:33 EST | USD 250–750 (fixo) · 12 propostas | 26/12 08:21 | [Ver projeto](https://www.freelancer.com/projects/compliance/Expert-Assistance-with-Saudi-Government-40216425) |
+| 60% | Freelancer.com | Expert Assistance with Saudi Government Platforms - 09/02/2026 05:33 EST | USD 250–750 (fixo) · 13 propostas | 26/12 08:21 | [Ver projeto](https://www.freelancer.com/projects/compliance/Expert-Assistance-with-Saudi-Government-40216425) |
 | 60% | Freelancer.com | Expert Assistance with Saudi Government Platforms | USD 250–750 (fixo) · 12 propostas | 26/12 08:21 | [Ver projeto](https://www.freelancer.com/projects/compliance/Expert-Assistance-with-Saudi-Government) |
 | 95% | Workana | Automação de mensagens no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 26/12 05:58 | [Ver projeto](https://www.workana.com/job/automacao-de-mensagens-no-whatsapp-com-inteligencia-artificial-1) |
 | 60% | 99Freelas | Agente Comercial no Claude | Orçamento não informado · 27 propostas | 26/12 02:45 | [Ver projeto](https://www.99freelas.com.br/project/agente-comercial-no-claude-807205) |
@@ -102,7 +102,6 @@
 | 60% | 99Freelas | Desenvolvimento de sistema web de gestão empresarial | Orçamento não informado · 24 propostas | 23/12 16:19 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-web-de-gestao-empresarial-806937) |
 | 65% | 99Freelas | Desenvolvimento de plataforma imobiliária full stack com API Órulo | Orçamento não informado · 24 propostas | 23/12 15:29 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-plataforma-imobiliaria-full-stack-com-api-orulo-806930) |
 | 95% | Workana | Automação de mensagens com inteligência artificial no Whatsapp | USD 250 - 500 · 29 propostas | 23/12 14:55 | [Ver projeto](https://www.workana.com/job/automacao-de-mensagens-com-inteligencia-artificial-no-whatsapp) |
-| 75% | 99Freelas | Desenvolvedor Full-Stack & Dados (Python/React) para Plataforma de Scouting | Orçamento não informado · 12 propostas | 23/12 12:41 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvedor-full-stack-amp-dados-python-react-para-plataforma-de-scouting-806889) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
