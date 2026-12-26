@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 26/12/2026 às 06:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9197 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 26/12/2026 às 06:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9200 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 100% | Workana | Automação de mensagens no Whatsapp com Inteligência Artificial | USD 100 - 250 · 16 propostas | 26/12 05:58 | [Ver projeto](https://www.workana.com/job/automacao-de-mensagens-no-whatsapp-com-inteligencia-artificial-1) |
+| 100% | Workana | Automação de mensagens no Whatsapp com Inteligência Artificial | USD 100 - 250 · 17 propostas | 26/12 05:58 | [Ver projeto](https://www.workana.com/job/automacao-de-mensagens-no-whatsapp-com-inteligencia-artificial-1) |
 | 60% | 99Freelas | Agente Comercial no Claude | Orçamento não informado · 27 propostas | 26/12 02:45 | [Ver projeto](https://www.99freelas.com.br/project/agente-comercial-no-claude-807205) |
 | 55% | Workana | Desenvolvedor Full Stack Flutter e Backend para Plataforma de Saúde | Más de USD 3.000 · 28 propostas | 26/12 01:54 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-flutter-e-backend-para-plataforma-de-saude) |
 | 55% | Workana | Desenvolvimento, Correções e Otimização de Jogo Online Charatank 5.5 | USD 100 - 250 · 21 propostas | 26/12 00:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-correcoes-e-otimizacao-de-jogo-online-charatank-5-5) |
