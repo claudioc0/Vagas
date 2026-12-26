@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 26/12/2026 às 16:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9251 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 26/12/2026 às 16:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9252 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -100,7 +100,6 @@
 | 100% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 24/12 18:06 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-29) |
 | 65% | 99Freelas | Configuração e Automação Completa de Servidor Discord para Criador de Conte | Orçamento não informado · 0 propostas | 23/12 22:43 | [Ver projeto](https://www.99freelas.com.br/project/configuracao-e-automacao-completa-de-servidor-discord-para-criador-de-conte-806998) |
 | 70% | 99Freelas | Automação WhatsApp + IA (OCR) + Google Sheets (Make ou n8n) | Orçamento não informado · 24 propostas | 23/12 22:07 | [Ver projeto](https://www.99freelas.com.br/project/automacao-whatsapp-ia-ocr-google-sheets-make-ou-n8n-806992) |
-| 60% | 99Freelas | Desenvolvimento de sistema web de gestão empresarial | Orçamento não informado · 24 propostas | 23/12 16:19 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-sistema-web-de-gestao-empresarial-806937) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
