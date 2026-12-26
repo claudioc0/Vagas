@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 26/12/2026 às 15:00 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 26/12/2026 às 15:15 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 9245 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
@@ -80,7 +80,7 @@
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 100% | Freelancer.com | AI Business Automation Web App | USD 15–25 (por hora) · 3 propostas | 26/12 13:49 | [Ver projeto](https://www.freelancer.com/projects/python/Business-Automation-Web-App) |
 | 60% | Freelancer.com | Expert Assistance with Saudi Government Platforms - 09/02/2026 05:33 EST | USD 250–750 (fixo) · 14 propostas | 26/12 08:21 | [Ver projeto](https://www.freelancer.com/projects/compliance/Expert-Assistance-with-Saudi-Government-40216425) |
-| 60% | Freelancer.com | Expert Assistance with Saudi Government Platforms | USD 250–750 (fixo) · 13 propostas | 26/12 08:21 | [Ver projeto](https://www.freelancer.com/projects/compliance/Expert-Assistance-with-Saudi-Government) |
+| 60% | Freelancer.com | Expert Assistance with Saudi Government Platforms | USD 250–750 (fixo) · 14 propostas | 26/12 08:21 | [Ver projeto](https://www.freelancer.com/projects/compliance/Expert-Assistance-with-Saudi-Government) |
 | 95% | Workana | Automação de mensagens no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 26/12 05:58 | [Ver projeto](https://www.workana.com/job/automacao-de-mensagens-no-whatsapp-com-inteligencia-artificial-1) |
 | 60% | 99Freelas | Agente Comercial no Claude | Orçamento não informado · 27 propostas | 26/12 02:45 | [Ver projeto](https://www.99freelas.com.br/project/agente-comercial-no-claude-807205) |
 | 55% | Workana | Desenvolvedor Full Stack Flutter e Backend para Plataforma de Saúde | Más de USD 3.000 · 30 propostas | 26/12 01:54 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-flutter-e-backend-para-plataforma-de-saude) |
