@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 26/12/2026 às 13:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9237 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 26/12/2026 às 13:50 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9240 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 100% | Freelancer.com | AI Business Automation Web App | USD 15–25 (por hora) · 3 propostas | 26/12 13:49 | [Ver projeto](https://www.freelancer.com/projects/python/Business-Automation-Web-App) |
 | 60% | Freelancer.com | Expert Assistance with Saudi Government Platforms - 09/02/2026 05:33 EST | USD 250–750 (fixo) · 13 propostas | 26/12 08:21 | [Ver projeto](https://www.freelancer.com/projects/compliance/Expert-Assistance-with-Saudi-Government-40216425) |
 | 60% | Freelancer.com | Expert Assistance with Saudi Government Platforms | USD 250–750 (fixo) · 12 propostas | 26/12 08:21 | [Ver projeto](https://www.freelancer.com/projects/compliance/Expert-Assistance-with-Saudi-Government) |
 | 95% | Workana | Automação de mensagens no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 26/12 05:58 | [Ver projeto](https://www.workana.com/job/automacao-de-mensagens-no-whatsapp-com-inteligencia-artificial-1) |
