@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 26/12/2026 às 00:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9170 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 26/12/2026 às 00:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9172 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,6 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 65% | Workana | Desenvolvimento, Correções e Otimização de Jogo Online Charatank 5.5 | USD 100 - 250 · 7 propostas | 26/12 00:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-correcoes-e-otimizacao-de-jogo-online-charatank-5-5) |
+| 80% | Workana | Desenvolvimento de Automação Inteligente de Atendimento com Ia no Whatsapp | USD 250 - 500 · 25 propostas | 26/12 00:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-de-atendimento-com-ia-no-whatsapp) |
 | 85% | 99Freelas | OpenCode completo: configuração de agentes e modelos de IA | Orçamento não informado · 24 propostas | 25/12 20:33 | [Ver projeto](https://www.99freelas.com.br/project/opencode-completo-configuracao-de-agentes-e-modelos-de-ia-807157) |
 | 60% | 99Freelas | Desenvolvimento de assistente pessoal e comercial com inteligência artificial | Orçamento não informado · 28 propostas | 25/12 20:25 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-pessoal-e-comercial-com-inteligencia-artificial-807172) |
 | 70% | Freelancer.com | AI Business Development Partnership | USD 30–250 (fixo) · 21 propostas | 25/12 15:50 | [Ver projeto](https://www.freelancer.com/projects/mobile-app-development/Business-Development-Partnership) |
