@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 27/12/2026 às 16:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9386 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 27/12/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9387 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -79,7 +79,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 75% | 99Freelas | Desenvolvimento de Agente de IA Operacional por Voz — Gestão Empresarial In | Orçamento não informado · 20 propostas | 27/12 16:15 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-agente-de-ia-operacional-por-voz-mdash-gestao-empresarial-in-807397) |
-| 55% | Workana | Automacao de Publicacao em Redes Sociais e Integracao Lastlink | USD 100 - 250 · 22 propostas | 27/12 15:46 | [Ver projeto](https://www.workana.com/job/automacao-de-publicacao-em-redes-sociais-e-integracao-lastlink) |
+| 55% | Workana | Automacao de Publicacao em Redes Sociais e Integracao Lastlink | USD 100 - 250 · 27 propostas | 27/12 15:46 | [Ver projeto](https://www.workana.com/job/automacao-de-publicacao-em-redes-sociais-e-integracao-lastlink) |
 | 65% | 99Freelas | Web app educativo de jogos do SAEB para o 9º ano, com áudio e ranking | Orçamento não informado · 25 propostas | 27/12 13:51 | [Ver projeto](https://www.99freelas.com.br/project/web-app-educativo-de-jogos-do-saeb-para-o-9-ordm-ano-com-audio-e-ranking-807378) |
 | 75% | Workana | Desenvolvimento de Gerador de Conteúdo e Roteiros com Ia Personalizada | USD 100 - 250 · 30 propostas | 27/12 10:58 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-gerador-de-conteudo-e-roteiros-com-ia-personalizada) |
 | 85% | Workana | Implementação de Automação de Atendimento e Respostas com Ia | USD 100 - 250 · 27 propostas | 27/12 06:58 | [Ver projeto](https://www.workana.com/job/implementacao-de-automacao-de-atendimento-e-respostas-com-ia) |
