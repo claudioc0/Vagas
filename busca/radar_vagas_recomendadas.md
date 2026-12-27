@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 27/12/2026 às 07:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9332 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 27/12/2026 às 07:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9333 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -79,7 +79,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 90% | Workana | Implementação de Automação de Atendimento e Respostas com Ia | USD 100 - 250 · 12 propostas | 27/12 06:58 | [Ver projeto](https://www.workana.com/job/implementacao-de-automacao-de-atendimento-e-respostas-com-ia) |
-| 65% | Workana | Desenvolvedor Full-Stack (Next.js + Supabase) para Pwa de Gestão de Estoque | USD 250 - 500 · 22 propostas | 27/12 05:56 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-next-js-supabase-para-pwa-de-gestao-de-estoque) |
+| 65% | Workana | Desenvolvedor Full-Stack (Next.js + Supabase) para Pwa de Gestão de Estoque | USD 250 - 500 · 23 propostas | 27/12 05:56 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-next-js-supabase-para-pwa-de-gestao-de-estoque) |
 | 75% | Workana | Desenvolvimento de Plataforma Saas de Ia Conversacional para Voz e Texto | USD 100 - 250 · 25 propostas | 27/12 01:27 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-ia-conversacional-para-voz-e-texto) |
 | 65% | Workana | Criação de automação de respostas e suporte para Whatsapp | USD 100 - 250 · 29 propostas | 27/12 00:58 | [Ver projeto](https://www.workana.com/job/criacao-de-automacao-de-respostas-e-suporte-para-whatsapp) |
 | 55% | Workana | Desenvolvimento de aplicativo de rastreamento veicular Gps para motos (Ios, Android e Web) | USD 500 - 1.000 · 25 propostas | 26/12 20:39 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-rastreamento-veicular-gps-para-motos-ios-android-e-web) |
