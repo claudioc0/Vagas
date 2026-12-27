@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 27/12/2026 às 22:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9429 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 27/12/2026 às 22:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9431 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | Workana | Desenvolvimento de plataforma de jogos de cartas online multiplayer para mobile e web | USD 15 - 45 / hora (por hora) · 26 propostas | 27/12 21:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-jogos-de-cartas-online-multiplayer-para-mobile-e-web) |
+| 55% | Workana | Desenvolvimento de plataforma de jogos de cartas online multiplayer para mobile e web | USD 15 - 45 / hora (por hora) · 27 propostas | 27/12 21:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-jogos-de-cartas-online-multiplayer-para-mobile-e-web) |
 | 55% | Workana | Desenvolvimento de Plataforma e Aplicativo de Truco Online Multiplayer | USD 1.000 - 3.000 · 25 propostas | 27/12 19:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-e-aplicativo-de-truco-online-multiplayer) |
 | 95% | Workana | Desenvolvimento de Plataforma Saas com Agente de Ia para Whatsapp | USD 500 - 1.000 · 29 propostas | 27/12 17:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-com-agente-de-ia-para-whatsapp) |
 | 75% | 99Freelas | Desenvolvimento de Agente de IA Operacional por Voz — Gestão Empresarial In | Orçamento não informado · 20 propostas | 27/12 16:15 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-agente-de-ia-operacional-por-voz-mdash-gestao-empresarial-in-807397) |
