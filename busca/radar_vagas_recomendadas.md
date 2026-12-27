@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 27/12/2026 às 17:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9394 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 27/12/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9396 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 95% | Workana | Desenvolvimento de Plataforma Saas com Agente de Ia para Whatsapp | USD 500 - 1.000 · 25 propostas | 27/12 17:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-com-agente-de-ia-para-whatsapp) |
 | 75% | 99Freelas | Desenvolvimento de Agente de IA Operacional por Voz — Gestão Empresarial In | Orçamento não informado · 20 propostas | 27/12 16:15 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-agente-de-ia-operacional-por-voz-mdash-gestao-empresarial-in-807397) |
 | 55% | Workana | Automacao de Publicacao em Redes Sociais e Integracao Lastlink | USD 100 - 250 · 28 propostas | 27/12 15:46 | [Ver projeto](https://www.workana.com/job/automacao-de-publicacao-em-redes-sociais-e-integracao-lastlink) |
 | 65% | 99Freelas | Web app educativo de jogos do SAEB para o 9º ano, com áudio e ranking | Orçamento não informado · 25 propostas | 27/12 13:51 | [Ver projeto](https://www.99freelas.com.br/project/web-app-educativo-de-jogos-do-saeb-para-o-9-ordm-ano-com-audio-e-ranking-807378) |
@@ -107,7 +108,6 @@
 | 80% | Freelancer.com | IPK Satellite Trigger Automation | USD 500000–1000000 (por hora) · 30 propostas | 24/12 23:56 | [Ver projeto](https://www.freelancer.com/projects/automation/IPK-Satellite-Trigger-Automation) |
 | 80% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 24/12 20:02 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-1) |
 | 65% | 99Freelas | Ajuste em script Python/Playwright com integração de API e interface Window | Orçamento não informado · 13 propostas | 24/12 18:33 | [Ver projeto](https://www.99freelas.com.br/project/ajuste-em-script-python-playwright-com-integracao-de-api-e-interface-window-807089) |
-| 100% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 24/12 18:06 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-29) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
