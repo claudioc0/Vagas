@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 27/12/2026 às 23:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9437 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 27/12/2026 às 23:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9439 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Workana | Desenvolvimento de aplicativo para saúde, exercícios e perda de peso | USD 500 - 1.000 · 11 propostas | 27/12 22:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-para-saude-exercicios-e-perda-de-peso) |
+| 55% | Workana | Desenvolvimento de aplicativo para saúde, exercícios e perda de peso | USD 500 - 1.000 · 21 propostas | 27/12 22:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-para-saude-exercicios-e-perda-de-peso) |
 | 55% | Workana | Desenvolvimento de plataforma de jogos de cartas online multiplayer para mobile e web | USD 15 - 45 / hora (por hora) · 30 propostas | 27/12 21:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-jogos-de-cartas-online-multiplayer-para-mobile-e-web) |
 | 55% | Workana | Desenvolvimento de Plataforma e Aplicativo de Truco Online Multiplayer | USD 1.000 - 3.000 · 25 propostas | 27/12 19:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-e-aplicativo-de-truco-online-multiplayer) |
 | 95% | Workana | Desenvolvimento de Plataforma Saas com Agente de Ia para Whatsapp | USD 500 - 1.000 · 29 propostas | 27/12 17:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-com-agente-de-ia-para-whatsapp) |
