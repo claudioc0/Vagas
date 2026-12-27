@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 27/12/2026 às 03:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9309 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 27/12/2026 às 03:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9312 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 75% | Workana | Desenvolvimento de Plataforma Saas de Ia Conversacional para Voz e Texto | USD 100 - 250 · 22 propostas | 27/12 01:27 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-ia-conversacional-para-voz-e-texto) |
+| 75% | Workana | Desenvolvimento de Plataforma Saas de Ia Conversacional para Voz e Texto | USD 100 - 250 · 23 propostas | 27/12 01:27 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-ia-conversacional-para-voz-e-texto) |
 | 65% | Workana | Criação de automação de respostas e suporte para Whatsapp | USD 100 - 250 · 29 propostas | 27/12 00:58 | [Ver projeto](https://www.workana.com/job/criacao-de-automacao-de-respostas-e-suporte-para-whatsapp) |
 | 55% | Workana | Desenvolvimento de aplicativo de rastreamento veicular Gps para motos (Ios, Android e Web) | USD 500 - 1.000 · 25 propostas | 26/12 20:39 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-rastreamento-veicular-gps-para-motos-ios-android-e-web) |
 | 100% | Freelancer.com | AI Business Automation Web App | USD 15–25 (por hora) · 3 propostas | 26/12 13:49 | [Ver projeto](https://www.freelancer.com/projects/python/Business-Automation-Web-App) |
