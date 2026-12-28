@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/12/2026 às 19:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9707 vagas | **Elegíveis (Score >= 60):** 249 vagas
+> **Última Atualização:** 28/12/2026 às 19:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9712 vagas | **Elegíveis (Score >= 60):** 249 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 85% | Workana | Desenvolvimento e implantação de agente de Ia no Whatsapp integrado a sistema interno | USD 500 - 1.000 · 24 propostas | 28/12 19:40 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-implantacao-de-agente-de-ia-no-whatsapp-integrado-a-sistema-interno) |
 | 95% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 28/12 17:47 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-30) |
 | 60% | Workana | Desenvolvimento e evolução de plataforma educacional Saas com Ia | USD 100 - 250 · 30 propostas | 28/12 15:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-evolucao-de-plataforma-educacional-saas-com-ia) |
 | 75% | Workana | Automatizacao de Respostas no Whatsapp com Inteligencia Artificial | USD 100 - 250 · 17 propostas | 28/12 14:40 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-64) |
@@ -107,7 +108,6 @@
 | 55% | Workana | Desenvolvedor Full Stack Flutter e Backend para Plataforma de Saúde | Más de USD 3.000 · 30 propostas | 26/12 01:54 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-flutter-e-backend-para-plataforma-de-saude) |
 | 55% | Workana | Desenvolvimento, Correções e Otimização de Jogo Online Charatank 5.5 | USD 100 - 250 · 29 propostas | 26/12 00:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-correcoes-e-otimizacao-de-jogo-online-charatank-5-5) |
 | 80% | Workana | Desenvolvimento de Automação Inteligente de Atendimento com Ia no Whatsapp | USD 250 - 500 · 27 propostas | 26/12 00:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-de-atendimento-com-ia-no-whatsapp) |
-| 85% | 99Freelas | OpenCode completo: configuração de agentes e modelos de IA | Orçamento não informado · 30 propostas | 25/12 20:33 | [Ver projeto](https://www.99freelas.com.br/project/opencode-completo-configuracao-de-agentes-e-modelos-de-ia-807157) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
