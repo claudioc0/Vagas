@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/12/2026 às 16:59 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9650 vagas | **Elegíveis (Score >= 60):** 248 vagas
+> **Última Atualização:** 28/12/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9656 vagas | **Elegíveis (Score >= 60):** 249 vagas
 
 ---
 
@@ -9,6 +9,7 @@
 
 | Fit | Empresa | Título da Vaga | Modalidade | Tecnologias | Link |
 | :---: | :--- | :--- | :---: | :--- | :---: |
+| **100%** | BairesDev | Junior Frontend Developer - Remote Work | Remoto | `React, TypeScript, Node.js, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4505590684) |
 | **100%** | BairesDev | Desenvolvedor React Junior - Trabalho Remoto | Remoto | `React, TypeScript, Node.js, Git` | [Candidatar-se](https://www.linkedin.com/jobs/view/4505583630) |
 | **100%** | Crewlia | Junior Machine Learning Engineer (Remote) | Remoto | `Python, React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4506172204) |
 | **100%** | Grupo FCamara | Desenvolvedor Fullstack - Júnior | Remoto | `React, TypeScript, Node.js` | [Candidatar-se](https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNTkyNzYsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar) |
@@ -58,7 +59,6 @@
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Application Engineering - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493222532) |
 | **95%** | FullStack | Junior Forward Deployed AI Engineer - Application Engineering - Remote - Latin America | Remoto | `React, IA/LLM` | [Candidatar-se](https://www.linkedin.com/jobs/view/4493234219) |
 | **95%** | Nava Tech for Business | Desenvolvedor Fullstack Java/Angular - Junior | Remoto | `TypeScript, SQL, Git` | [Candidatar-se](https://www.geekhunter.com.br/nava-technology-for-business-1/jobs/desenvolvedor-fullstack-java-angular---junior-1) |
-| **95%** | THS Tecnologia | CIENTISTA DE DADOS JÚNIOR - 100% HOME OFFICE | Remoto | `Python, SQL` | [Candidatar-se](https://www.linkedin.com/jobs/view/4500229925) |
 
 ---
 
