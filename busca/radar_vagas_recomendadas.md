@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/12/2026 às 07:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9512 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 28/12/2026 às 07:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9513 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | 99Freelas | App Mobile Offline-First (Android/iOS) + Painel Web de Gestão Industrial | Orçamento não informado · 16 propostas | 28/12 06:08 | [Ver projeto](https://www.99freelas.com.br/project/app-mobile-offline-first-android-ios-painel-web-de-gestao-industrial-807512) |
+| 70% | 99Freelas | App Mobile Offline-First (Android/iOS) + Painel Web de Gestão Industrial | Orçamento não informado · 17 propostas | 28/12 06:08 | [Ver projeto](https://www.99freelas.com.br/project/app-mobile-offline-first-android-ios-painel-web-de-gestao-industrial-807512) |
 | 75% | Freelancer.com | Build Multi-Tenant WhatsApp SaaS Platform | USD 200–300 (fixo) · 8 propostas | 28/12 04:44 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Build-Multi-Tenant-WhatsApp-SaaS) |
 | 95% | Workana | Automação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 23 propostas | 28/12 01:36 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-inteligentes-no-whatsapp-com-ia-1) |
 | 85% | Workana | Desenvolvimento de Ia Assistente para Apoio a Adolescentes em Atividades | USD 100 - 250 · 25 propostas | 28/12 00:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-assistente-para-apoio-a-adolescentes-em-atividades) |
