@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/12/2026 às 14:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9604 vagas | **Elegíveis (Score >= 60):** 246 vagas
+> **Última Atualização:** 28/12/2026 às 14:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9612 vagas | **Elegíveis (Score >= 60):** 246 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | Workana | Automatizacao de Respostas no Whatsapp com Inteligencia Artificial | USD 100 - 250 · 17 propostas | 28/12 14:40 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-64) |
 | 65% | 99Freelas | App Mobile Offline-First (Android/iOS) + Painel Web de Gestão Industrial | Orçamento não informado · 27 propostas | 28/12 06:08 | [Ver projeto](https://www.99freelas.com.br/project/app-mobile-offline-first-android-ios-painel-web-de-gestao-industrial-807512) |
 | 75% | Freelancer.com | Build Multi-Tenant WhatsApp SaaS Platform | USD 200–300 (fixo) · 8 propostas | 28/12 04:44 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Build-Multi-Tenant-WhatsApp-SaaS) |
 | 95% | Workana | Automação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 23 propostas | 28/12 01:36 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-inteligentes-no-whatsapp-com-ia-1) |
