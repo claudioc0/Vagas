@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/12/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9669 vagas | **Elegíveis (Score >= 60):** 249 vagas
+> **Última Atualização:** 28/12/2026 às 18:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9672 vagas | **Elegíveis (Score >= 60):** 249 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 95% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 28/12 17:47 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-30) |
 | 60% | Workana | Desenvolvimento e evolução de plataforma educacional Saas com Ia | USD 100 - 250 · 30 propostas | 28/12 15:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-evolucao-de-plataforma-educacional-saas-com-ia) |
 | 75% | Workana | Automatizacao de Respostas no Whatsapp com Inteligencia Artificial | USD 100 - 250 · 17 propostas | 28/12 14:40 | [Ver projeto](https://www.workana.com/job/automatizacao-de-respostas-no-whatsapp-com-inteligencia-artificial-64) |
 | 65% | 99Freelas | App Mobile Offline-First (Android/iOS) + Painel Web de Gestão Industrial | Orçamento não informado · 27 propostas | 28/12 06:08 | [Ver projeto](https://www.99freelas.com.br/project/app-mobile-offline-first-android-ios-painel-web-de-gestao-industrial-807512) |
@@ -107,7 +108,6 @@
 | 55% | Workana | Desenvolvimento, Correções e Otimização de Jogo Online Charatank 5.5 | USD 100 - 250 · 29 propostas | 26/12 00:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-correcoes-e-otimizacao-de-jogo-online-charatank-5-5) |
 | 80% | Workana | Desenvolvimento de Automação Inteligente de Atendimento com Ia no Whatsapp | USD 250 - 500 · 27 propostas | 26/12 00:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-inteligente-de-atendimento-com-ia-no-whatsapp) |
 | 85% | 99Freelas | OpenCode completo: configuração de agentes e modelos de IA | Orçamento não informado · 30 propostas | 25/12 20:33 | [Ver projeto](https://www.99freelas.com.br/project/opencode-completo-configuracao-de-agentes-e-modelos-de-ia-807157) |
-| 60% | 99Freelas | Desenvolvimento de assistente pessoal e comercial com inteligência artificial | Orçamento não informado · 28 propostas | 25/12 20:25 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-assistente-pessoal-e-comercial-com-inteligencia-artificial-807172) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
