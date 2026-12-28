@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/12/2026 às 02:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9476 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 28/12/2026 às 02:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9480 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 100% | Workana | Automação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 20 propostas | 28/12 01:36 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-inteligentes-no-whatsapp-com-ia-1) |
+| 95% | Workana | Automação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 23 propostas | 28/12 01:36 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-inteligentes-no-whatsapp-com-ia-1) |
 | 85% | Workana | Desenvolvimento de Ia Assistente para Apoio a Adolescentes em Atividades | USD 100 - 250 · 25 propostas | 28/12 00:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-assistente-para-apoio-a-adolescentes-em-atividades) |
 | 55% | Workana | Desenvolvimento de aplicativo para saúde, exercícios e perda de peso | USD 500 - 1.000 · 29 propostas | 27/12 22:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-para-saude-exercicios-e-perda-de-peso) |
 | 55% | Workana | Desenvolvimento de plataforma de jogos de cartas online multiplayer para mobile e web | USD 15 - 45 / hora (por hora) · 30 propostas | 27/12 21:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-jogos-de-cartas-online-multiplayer-para-mobile-e-web) |
