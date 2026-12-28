@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/12/2026 às 01:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9474 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 28/12/2026 às 01:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9476 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 100% | Workana | Automação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 13 propostas | 28/12 01:36 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-inteligentes-no-whatsapp-com-ia-1) |
 | 85% | Workana | Desenvolvimento de Ia Assistente para Apoio a Adolescentes em Atividades | USD 100 - 250 · 25 propostas | 28/12 00:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-assistente-para-apoio-a-adolescentes-em-atividades) |
 | 55% | Workana | Desenvolvimento de aplicativo para saúde, exercícios e perda de peso | USD 500 - 1.000 · 29 propostas | 27/12 22:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-para-saude-exercicios-e-perda-de-peso) |
 | 55% | Workana | Desenvolvimento de plataforma de jogos de cartas online multiplayer para mobile e web | USD 15 - 45 / hora (por hora) · 30 propostas | 27/12 21:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-jogos-de-cartas-online-multiplayer-para-mobile-e-web) |
@@ -107,7 +108,6 @@
 | 70% | Freelancer.com | Full-Stack Developer for Web, App & AI - 26/07/2026 09:22 EDT | USD 30–250 (fixo) · 28 propostas | 25/12 10:19 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Full-Stack-Developer-for-Web-40606054) |
 | 70% | Freelancer.com | Full-Stack Developer for Web, App & AI | USD 30–250 (fixo) · 23 propostas | 25/12 10:19 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Full-Stack-Developer-for-Web) |
 | 55% | Workana | Desenvolvimento de Plataforma Web de Gerenciamento de Futebol (Estilo Football Manager) | USD 250 - 500 · 30 propostas | 25/12 09:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-de-gerenciamento-de-futebol-estilo-football-manager) |
-| 55% | Freelancer.com | Premium Web Designer for Live Collaboration | USD 15–25 (por hora) · 29 propostas | 25/12 07:31 | [Ver projeto](https://www.freelancer.com/projects/animation/Premium-Web-Designer-for-Live) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
