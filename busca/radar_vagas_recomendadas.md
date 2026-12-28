@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 28/12/2026 às 04:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9490 vagas | **Elegíveis (Score >= 60):** 245 vagas
+> **Última Atualização:** 28/12/2026 às 04:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9497 vagas | **Elegíveis (Score >= 60):** 245 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | Freelancer.com | Build Multi-Tenant WhatsApp SaaS Platform | USD 200–300 (fixo) · 8 propostas | 28/12 04:44 | [Ver projeto](https://www.freelancer.com/projects/full-stack-development/Build-Multi-Tenant-WhatsApp-SaaS) |
 | 95% | Workana | Automação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 23 propostas | 28/12 01:36 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-inteligentes-no-whatsapp-com-ia-1) |
 | 85% | Workana | Desenvolvimento de Ia Assistente para Apoio a Adolescentes em Atividades | USD 100 - 250 · 25 propostas | 28/12 00:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-assistente-para-apoio-a-adolescentes-em-atividades) |
 | 55% | Workana | Desenvolvimento de aplicativo para saúde, exercícios e perda de peso | USD 500 - 1.000 · 29 propostas | 27/12 22:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-para-saude-exercicios-e-perda-de-peso) |
@@ -107,7 +108,6 @@
 | 70% | Freelancer.com | AI Business Development Partnership | USD 30–250 (fixo) · 24 propostas | 25/12 15:50 | [Ver projeto](https://www.freelancer.com/projects/mobile-app-development/Business-Development-Partnership) |
 | 70% | Freelancer.com | Full-Stack Developer for Web, App & AI - 26/07/2026 09:22 EDT | USD 30–250 (fixo) · 28 propostas | 25/12 10:19 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Full-Stack-Developer-for-Web-40606054) |
 | 70% | Freelancer.com | Full-Stack Developer for Web, App & AI | USD 30–250 (fixo) · 23 propostas | 25/12 10:19 | [Ver projeto](https://www.freelancer.com/projects/ai-automation/Full-Stack-Developer-for-Web) |
-| 55% | Workana | Desenvolvimento de Plataforma Web de Gerenciamento de Futebol (Estilo Football Manager) | USD 250 - 500 · 30 propostas | 25/12 09:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-web-de-gerenciamento-de-futebol-estilo-football-manager) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
