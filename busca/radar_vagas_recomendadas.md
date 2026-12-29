@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/12/2026 às 23:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9995 vagas | **Elegíveis (Score >= 60):** 252 vagas
+> **Última Atualização:** 29/12/2026 às 23:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9996 vagas | **Elegíveis (Score >= 60):** 252 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | 99Freelas | App de mobilidade com cashback | Orçamento não informado · 18 propostas | 29/12 23:00 | [Ver projeto](https://www.99freelas.com.br/project/app-de-mobilidade-com-cashback-807850) |
+| 55% | 99Freelas | App de mobilidade com cashback | Orçamento não informado · 22 propostas | 29/12 23:00 | [Ver projeto](https://www.99freelas.com.br/project/app-de-mobilidade-com-cashback-807850) |
 | 60% | Freelancer.com | Bulk Apollo.io and Hunter.io scraping | USD 250–750 (fixo) · 19 propostas | 29/12 17:13 | [Ver projeto](https://www.freelancer.com/projects/data-extraction/Bulk-Apollo-Hunter-scraping) |
 | 80% | Workana | Desenvolvimento de Ia para Automação de Atendimento no Whatsapp | USD 250 - 500 · 28 propostas | 29/12 17:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-automacao-de-atendimento-no-whatsapp) |
 | 90% | Freelancer.com | Claude Team Automation Setup | GBP 18–36 (por hora) · 2 propostas | 29/12 09:59 | [Ver projeto](https://www.freelancer.com/projects/ai-agents/Claude-Team-Automation-Setup) |
