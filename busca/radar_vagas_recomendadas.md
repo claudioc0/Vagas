@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/12/2026 às 23:01 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9994 vagas | **Elegíveis (Score >= 60):** 252 vagas
+> **Última Atualização:** 29/12/2026 às 23:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9995 vagas | **Elegíveis (Score >= 60):** 252 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | 99Freelas | App de mobilidade com cashback | Orçamento não informado · 18 propostas | 29/12 23:00 | [Ver projeto](https://www.99freelas.com.br/project/app-de-mobilidade-com-cashback-807850) |
 | 60% | Freelancer.com | Bulk Apollo.io and Hunter.io scraping | USD 250–750 (fixo) · 19 propostas | 29/12 17:13 | [Ver projeto](https://www.freelancer.com/projects/data-extraction/Bulk-Apollo-Hunter-scraping) |
 | 80% | Workana | Desenvolvimento de Ia para Automação de Atendimento no Whatsapp | USD 250 - 500 · 28 propostas | 29/12 17:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-automacao-de-atendimento-no-whatsapp) |
 | 90% | Freelancer.com | Claude Team Automation Setup | GBP 18–36 (por hora) · 2 propostas | 29/12 09:59 | [Ver projeto](https://www.freelancer.com/projects/ai-agents/Claude-Team-Automation-Setup) |
@@ -107,7 +108,6 @@
 | 85% | Workana | Implementação de Automação de Atendimento e Respostas com Ia | USD 100 - 250 · 27 propostas | 27/12 06:58 | [Ver projeto](https://www.workana.com/job/implementacao-de-automacao-de-atendimento-e-respostas-com-ia) |
 | 65% | Workana | Desenvolvedor Full-Stack (Next.js + Supabase) para Pwa de Gestão de Estoque | USD 250 - 500 · 30 propostas | 27/12 05:56 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-next-js-supabase-para-pwa-de-gestao-de-estoque) |
 | 100% | Workana | Automação de respostas no Whatsapp com Ia e integração de agenda | USD 100 - 250 · 13 propostas | 27/12 05:15 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-ia-e-integracao-de-agenda) |
-| 75% | Workana | Desenvolvimento de Plataforma Saas de Ia Conversacional para Voz e Texto | USD 100 - 250 · 30 propostas | 27/12 01:27 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-de-ia-conversacional-para-voz-e-texto) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
