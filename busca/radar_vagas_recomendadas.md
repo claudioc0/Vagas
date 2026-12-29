@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/12/2026 às 08:15 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 29/12/2026 às 08:30 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 9845 vagas | **Elegíveis (Score >= 60):** 249 vagas
 
 ---
@@ -107,7 +107,6 @@
 | 65% | Workana | Criação de automação de respostas e suporte para Whatsapp | USD 100 - 250 · 29 propostas | 27/12 00:58 | [Ver projeto](https://www.workana.com/job/criacao-de-automacao-de-respostas-e-suporte-para-whatsapp) |
 | 55% | Workana | Desenvolvimento de aplicativo de rastreamento veicular Gps para motos (Ios, Android e Web) | USD 500 - 1.000 · 25 propostas | 26/12 20:39 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-rastreamento-veicular-gps-para-motos-ios-android-e-web) |
 | 100% | Freelancer.com | AI Business Automation Web App | USD 15–25 (por hora) · 3 propostas | 26/12 13:49 | [Ver projeto](https://www.freelancer.com/projects/python/Business-Automation-Web-App) |
-| 60% | Freelancer.com | Expert Assistance with Saudi Government Platforms - 09/02/2026 05:33 EST | USD 250–750 (fixo) · 18 propostas | 26/12 08:21 | [Ver projeto](https://www.freelancer.com/projects/compliance/Expert-Assistance-with-Saudi-Government-40216425) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
