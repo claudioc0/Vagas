@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/12/2026 às 00:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9796 vagas | **Elegíveis (Score >= 60):** 249 vagas
+> **Última Atualização:** 29/12/2026 às 01:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9804 vagas | **Elegíveis (Score >= 60):** 249 vagas
 
 ---
 
@@ -78,9 +78,9 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 80% | Workana | Desenvolvimento de Bot de Ofertas Shopee para Telegram com Links de Afiliado | USD 100 - 250 · 27 propostas | 29/12 00:39 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-ofertas-shopee-para-telegram-com-links-de-afiliado) |
+| 80% | Workana | Desenvolvimento de Bot de Ofertas Shopee para Telegram com Links de Afiliado | USD 100 - 250 · 30 propostas | 29/12 00:39 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-ofertas-shopee-para-telegram-com-links-de-afiliado) |
 | 70% | 99Freelas | Agente de IA para atendimento no WhatsApp | Orçamento não informado · 26 propostas | 29/12 00:10 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-para-atendimento-no-whatsapp-807671) |
-| 65% | Freelancer.com | sell websites and ai reception | USD 250–750 (fixo) · 20 propostas | 29/12 00:07 | [Ver projeto](https://www.freelancer.com/projects/sales/sell-websites-reception) |
+| 60% | Freelancer.com | sell websites and ai reception | USD 250–750 (fixo) · 21 propostas | 29/12 00:07 | [Ver projeto](https://www.freelancer.com/projects/sales/sell-websites-reception) |
 | 85% | Workana | Desenvolvimento e implantação de agente de Ia no Whatsapp integrado a sistema interno | USD 500 - 1.000 · 24 propostas | 28/12 19:40 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-implantacao-de-agente-de-ia-no-whatsapp-integrado-a-sistema-interno) |
 | 95% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 28/12 17:47 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-30) |
 | 60% | Workana | Desenvolvimento e evolução de plataforma educacional Saas com Ia | USD 100 - 250 · 30 propostas | 28/12 15:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-evolucao-de-plataforma-educacional-saas-com-ia) |
