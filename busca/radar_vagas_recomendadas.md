@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 29/12/2026 às 02:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9817 vagas | **Elegíveis (Score >= 60):** 249 vagas
+> **Última Atualização:** 29/12/2026 às 02:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 9819 vagas | **Elegíveis (Score >= 60):** 249 vagas
 
 ---
 
@@ -78,8 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 85% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 250 - 500 · 15 propostas | 29/12 02:05 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-31) |
-| 90% | Workana | Automação de Criação e Publicação de Conteúdos Digitais com Ia | USD 100 - 250 · 18 propostas | 29/12 01:47 | [Ver projeto](https://www.workana.com/job/automacao-de-criacao-e-publicacao-de-conteudos-digitais-com-ia) |
+| 85% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 250 - 500 · 20 propostas | 29/12 02:05 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-31) |
+| 85% | Workana | Automação de Criação e Publicação de Conteúdos Digitais com Ia | USD 100 - 250 · 23 propostas | 29/12 01:47 | [Ver projeto](https://www.workana.com/job/automacao-de-criacao-e-publicacao-de-conteudos-digitais-com-ia) |
 | 80% | Workana | Desenvolvimento de Bot de Ofertas Shopee para Telegram com Links de Afiliado | USD 100 - 250 · 30 propostas | 29/12 00:39 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-ofertas-shopee-para-telegram-com-links-de-afiliado) |
 | 70% | 99Freelas | Agente de IA para atendimento no WhatsApp | Orçamento não informado · 26 propostas | 29/12 00:10 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-para-atendimento-no-whatsapp-807671) |
 | 60% | Freelancer.com | sell websites and ai reception | USD 250–750 (fixo) · 25 propostas | 29/12 00:07 | [Ver projeto](https://www.freelancer.com/projects/sales/sell-websites-reception) |
