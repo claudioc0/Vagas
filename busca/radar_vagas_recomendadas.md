@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/12/2026 às 02:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10014 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 30/12/2026 às 02:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10015 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 90% | Freelancer.com | Lucky Jet Telegram Predictor Bot | USD 15–25 (por hora) · 0 propostas | 30/12 02:15 | [Ver projeto](https://www.freelancer.com/projects/api-integration/Lucky-Jet-Telegram-Predictor-Bot) |
 | 65% | Workana | Auditoria técnica e homologação de plataforma Saas imobiliária | USD 500 - 1.000 · 29 propostas | 30/12 00:37 | [Ver projeto](https://www.workana.com/job/auditoria-tecnica-e-homologacao-de-plataforma-saas-imobiliaria) |
 | 55% | 99Freelas | App de mobilidade com cashback | Orçamento não informado · 30 propostas | 29/12 23:00 | [Ver projeto](https://www.99freelas.com.br/project/app-de-mobilidade-com-cashback-807850) |
 | 55% | Workana | Criação de Landing Page de Alta Conversão com Integração a N8n e Crm | USD 100 - 250 · 30 propostas | 29/12 22:15 | [Ver projeto](https://www.workana.com/job/criacao-de-landing-page-de-alta-conversao-com-integracao-a-n8n-e-crm) |
@@ -107,7 +108,6 @@
 | 55% | Workana | Automacao de Publicacao em Redes Sociais e Integracao Lastlink | USD 100 - 250 · 28 propostas | 27/12 15:46 | [Ver projeto](https://www.workana.com/job/automacao-de-publicacao-em-redes-sociais-e-integracao-lastlink) |
 | 65% | 99Freelas | Web app educativo de jogos do SAEB para o 9º ano, com áudio e ranking | Orçamento não informado · 25 propostas | 27/12 13:51 | [Ver projeto](https://www.99freelas.com.br/project/web-app-educativo-de-jogos-do-saeb-para-o-9-ordm-ano-com-audio-e-ranking-807378) |
 | 75% | Workana | Desenvolvimento de Gerador de Conteúdo e Roteiros com Ia Personalizada | USD 100 - 250 · 30 propostas | 27/12 10:58 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-gerador-de-conteudo-e-roteiros-com-ia-personalizada) |
-| 85% | Workana | Implementação de Automação de Atendimento e Respostas com Ia | USD 100 - 250 · 27 propostas | 27/12 06:58 | [Ver projeto](https://www.workana.com/job/implementacao-de-automacao-de-atendimento-e-respostas-com-ia) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
