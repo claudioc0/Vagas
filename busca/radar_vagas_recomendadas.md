@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/12/2026 às 21:15 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 30/12/2026 às 21:30 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 10175 vagas | **Elegíveis (Score >= 60):** 254 vagas
 
 ---
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Workana | Desenvolvimento de aplicativo de criptomoedas com integração de cartões virtuais | USD 100 - 250 · 13 propostas | 30/12 19:03 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-criptomoedas-com-integracao-de-cartoes-virtuais) |
+| 60% | Workana | Desenvolvimento de aplicativo de criptomoedas com integração de cartões virtuais | USD 100 - 250 · 14 propostas | 30/12 19:03 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-criptomoedas-com-integracao-de-cartoes-virtuais) |
 | 70% | Freelancer.com | Registered Nurse to Create One AI Agent Clinical Task Package (Paid Sample) | USD 25–55 (por hora) · 30 propostas | 30/12 18:08 | [Ver projeto](https://www.freelancer.com/projects/ai-agent-swarms/Registered-Nurse-Create-One-Agent) |
 | 80% | Freelancer.com | US Attorney to Create One AI Agent Legal Task Package (Paid Sample) | USD 25–50 (por hora) · 27 propostas | 30/12 18:08 | [Ver projeto](https://www.freelancer.com/projects/corporate-law/Attorney-Create-One-Agent-Legal) |
 | 80% | Workana | Desenvolvimento de Painel Web para Automação de Afiliados Shopee, Telegram e Whatsapp | USD 100 - 250 · 29 propostas | 30/12 16:53 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-painel-web-para-automacao-de-afiliados-shopee-telegram-e-whatsapp) |
