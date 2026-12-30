@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/12/2026 às 08:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10060 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 30/12/2026 às 08:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10061 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -79,7 +79,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 70% | Freelancer.com | Furniture Showcase Website with AI | AUD 1500–3000 (fixo) · 4 propostas | 30/12 05:45 | [Ver projeto](https://www.freelancer.com/projects/web-development/Furniture-Showcase-Website-with) |
-| 95% | Workana | Desenvolvimento de automação com Inteligência Artificial para Whatsapp (Receitas de Salgados) | USD 100 - 250 · 21 propostas | 30/12 05:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-inteligencia-artificial-para-whatsapp-receitas-de-salgados) |
+| 95% | Workana | Desenvolvimento de automação com Inteligência Artificial para Whatsapp (Receitas de Salgados) | USD 100 - 250 · 22 propostas | 30/12 05:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-inteligencia-artificial-para-whatsapp-receitas-de-salgados) |
 | 90% | Freelancer.com | Lucky Jet Telegram Predictor Bot | USD 15–25 (por hora) · 0 propostas | 30/12 02:15 | [Ver projeto](https://www.freelancer.com/projects/api-integration/Lucky-Jet-Telegram-Predictor-Bot) |
 | 65% | Workana | Auditoria técnica e homologação de plataforma Saas imobiliária | USD 500 - 1.000 · 29 propostas | 30/12 00:37 | [Ver projeto](https://www.workana.com/job/auditoria-tecnica-e-homologacao-de-plataforma-saas-imobiliaria) |
 | 55% | 99Freelas | App de mobilidade com cashback | Orçamento não informado · 30 propostas | 29/12 23:00 | [Ver projeto](https://www.99freelas.com.br/project/app-de-mobilidade-com-cashback-807850) |
