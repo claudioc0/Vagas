@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/12/2026 às 16:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10126 vagas | **Elegíveis (Score >= 60):** 254 vagas
+> **Última Atualização:** 30/12/2026 às 17:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10130 vagas | **Elegíveis (Score >= 60):** 254 vagas
 
 ---
 
@@ -78,6 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 90% | Workana | Desenvolvimento de Painel Web para Automação de Afiliados Shopee, Telegram e Whatsapp | USD 100 - 250 · 9 propostas | 30/12 16:53 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-painel-web-para-automacao-de-afiliados-shopee-telegram-e-whatsapp) |
+| 85% | Workana | Desenvolvimento de aplicativo para atendimento a clientes via Whatsapp | USD 250 - 500 · 16 propostas | 30/12 16:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-para-atendimento-a-clientes-via-whatsapp) |
 | 85% | 99Freelas | Automação de processos e agentes de IA - n8n, APIs e WhatsApp | Orçamento não informado · 12 propostas | 30/12 15:38 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-processos-e-agentes-de-ia-n8n-apis-e-whatsapp-807976) |
 | 65% | Freelancer.com | Regional Business Development Partners – Commission-Based Opportunity | USD 250–750 (fixo) · 15 propostas | 30/12 13:37 | [Ver projeto](https://www.freelancer.com/projects/business-development/Regional-Business-Development-Partners) |
 | 70% | Freelancer.com | Furniture Showcase Website with AI | AUD 1500–3000 (fixo) · 4 propostas | 30/12 05:45 | [Ver projeto](https://www.freelancer.com/projects/web-development/Furniture-Showcase-Website-with) |
@@ -106,8 +108,6 @@
 | 85% | Workana | Desenvolvimento de Ia Assistente para Apoio a Adolescentes em Atividades | USD 100 - 250 · 25 propostas | 28/12 00:41 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-assistente-para-apoio-a-adolescentes-em-atividades) |
 | 55% | Workana | Desenvolvimento de aplicativo para saúde, exercícios e perda de peso | USD 500 - 1.000 · 29 propostas | 27/12 22:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-para-saude-exercicios-e-perda-de-peso) |
 | 55% | Workana | Desenvolvimento de plataforma de jogos de cartas online multiplayer para mobile e web | USD 15 - 45 / hora (por hora) · 30 propostas | 27/12 21:14 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-de-jogos-de-cartas-online-multiplayer-para-mobile-e-web) |
-| 55% | Workana | Desenvolvimento de Plataforma e Aplicativo de Truco Online Multiplayer | USD 1.000 - 3.000 · 25 propostas | 27/12 19:07 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-e-aplicativo-de-truco-online-multiplayer) |
-| 95% | Workana | Desenvolvimento de Plataforma Saas com Agente de Ia para Whatsapp | USD 500 - 1.000 · 29 propostas | 27/12 17:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-com-agente-de-ia-para-whatsapp) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
