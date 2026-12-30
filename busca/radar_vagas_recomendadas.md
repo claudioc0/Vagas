@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/12/2026 às 14:15 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 30/12/2026 às 14:30 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 10105 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | Freelancer.com | Regional Business Development Partners – Commission-Based Opportunity | USD 250–750 (fixo) · 7 propostas | 30/12 13:37 | [Ver projeto](https://www.freelancer.com/projects/business-development/Regional-Business-Development-Partners) |
+| 65% | Freelancer.com | Regional Business Development Partners – Commission-Based Opportunity | USD 250–750 (fixo) · 12 propostas | 30/12 13:37 | [Ver projeto](https://www.freelancer.com/projects/business-development/Regional-Business-Development-Partners) |
 | 70% | Freelancer.com | Furniture Showcase Website with AI | AUD 1500–3000 (fixo) · 4 propostas | 30/12 05:45 | [Ver projeto](https://www.freelancer.com/projects/web-development/Furniture-Showcase-Website-with) |
 | 95% | Workana | Desenvolvimento de automação com Inteligência Artificial para Whatsapp (Receitas de Salgados) | USD 100 - 250 · 30 propostas | 30/12 05:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-inteligencia-artificial-para-whatsapp-receitas-de-salgados) |
 | 90% | Freelancer.com | Lucky Jet Telegram Predictor Bot | USD 15–25 (por hora) · 0 propostas | 30/12 02:15 | [Ver projeto](https://www.freelancer.com/projects/api-integration/Lucky-Jet-Telegram-Predictor-Bot) |
