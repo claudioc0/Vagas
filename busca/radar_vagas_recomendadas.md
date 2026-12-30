@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/12/2026 às 05:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10049 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 30/12/2026 às 06:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10050 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -79,6 +79,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 70% | Freelancer.com | Furniture Showcase Website with AI | AUD 1500–3000 (fixo) · 4 propostas | 30/12 05:45 | [Ver projeto](https://www.freelancer.com/projects/web-development/Furniture-Showcase-Website-with) |
+| 100% | Workana | Desenvolvimento de automação com Inteligência Artificial para Whatsapp (Receitas de Salgados) | USD 100 - 250 · 18 propostas | 30/12 05:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-inteligencia-artificial-para-whatsapp-receitas-de-salgados) |
 | 90% | Freelancer.com | Lucky Jet Telegram Predictor Bot | USD 15–25 (por hora) · 0 propostas | 30/12 02:15 | [Ver projeto](https://www.freelancer.com/projects/api-integration/Lucky-Jet-Telegram-Predictor-Bot) |
 | 65% | Workana | Auditoria técnica e homologação de plataforma Saas imobiliária | USD 500 - 1.000 · 29 propostas | 30/12 00:37 | [Ver projeto](https://www.workana.com/job/auditoria-tecnica-e-homologacao-de-plataforma-saas-imobiliaria) |
 | 55% | 99Freelas | App de mobilidade com cashback | Orçamento não informado · 30 propostas | 29/12 23:00 | [Ver projeto](https://www.99freelas.com.br/project/app-de-mobilidade-com-cashback-807850) |
@@ -107,7 +108,6 @@
 | 95% | Workana | Desenvolvimento de Plataforma Saas com Agente de Ia para Whatsapp | USD 500 - 1.000 · 29 propostas | 27/12 17:26 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-plataforma-saas-com-agente-de-ia-para-whatsapp) |
 | 75% | 99Freelas | Desenvolvimento de Agente de IA Operacional por Voz — Gestão Empresarial In | Orçamento não informado · 20 propostas | 27/12 16:15 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-agente-de-ia-operacional-por-voz-mdash-gestao-empresarial-in-807397) |
 | 55% | Workana | Automacao de Publicacao em Redes Sociais e Integracao Lastlink | USD 100 - 250 · 28 propostas | 27/12 15:46 | [Ver projeto](https://www.workana.com/job/automacao-de-publicacao-em-redes-sociais-e-integracao-lastlink) |
-| 65% | 99Freelas | Web app educativo de jogos do SAEB para o 9º ano, com áudio e ranking | Orçamento não informado · 25 propostas | 27/12 13:51 | [Ver projeto](https://www.99freelas.com.br/project/web-app-educativo-de-jogos-do-saeb-para-o-9-ordm-ano-com-audio-e-ranking-807378) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
