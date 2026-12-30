@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/12/2026 às 00:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 9999 vagas | **Elegíveis (Score >= 60):** 252 vagas
+> **Última Atualização:** 30/12/2026 às 00:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10001 vagas | **Elegíveis (Score >= 60):** 252 vagas
 
 ---
 
@@ -78,7 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 55% | 99Freelas | App de mobilidade com cashback | Orçamento não informado · 28 propostas | 29/12 23:00 | [Ver projeto](https://www.99freelas.com.br/project/app-de-mobilidade-com-cashback-807850) |
+| 55% | 99Freelas | App de mobilidade com cashback | Orçamento não informado · 29 propostas | 29/12 23:00 | [Ver projeto](https://www.99freelas.com.br/project/app-de-mobilidade-com-cashback-807850) |
+| 60% | Workana | Criação de Landing Page de Alta Conversão com Integração a N8n e Crm | USD 100 - 250 · 17 propostas | 29/12 22:15 | [Ver projeto](https://www.workana.com/job/criacao-de-landing-page-de-alta-conversao-com-integracao-a-n8n-e-crm) |
 | 60% | Freelancer.com | Bulk Apollo.io and Hunter.io scraping | USD 250–750 (fixo) · 19 propostas | 29/12 17:13 | [Ver projeto](https://www.freelancer.com/projects/data-extraction/Bulk-Apollo-Hunter-scraping) |
 | 80% | Workana | Desenvolvimento de Ia para Automação de Atendimento no Whatsapp | USD 250 - 500 · 28 propostas | 29/12 17:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-automacao-de-atendimento-no-whatsapp) |
 | 90% | Freelancer.com | Claude Team Automation Setup | GBP 18–36 (por hora) · 2 propostas | 29/12 09:59 | [Ver projeto](https://www.freelancer.com/projects/ai-agents/Claude-Team-Automation-Setup) |
@@ -107,7 +108,6 @@
 | 75% | Workana | Desenvolvimento de Gerador de Conteúdo e Roteiros com Ia Personalizada | USD 100 - 250 · 30 propostas | 27/12 10:58 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-gerador-de-conteudo-e-roteiros-com-ia-personalizada) |
 | 85% | Workana | Implementação de Automação de Atendimento e Respostas com Ia | USD 100 - 250 · 27 propostas | 27/12 06:58 | [Ver projeto](https://www.workana.com/job/implementacao-de-automacao-de-atendimento-e-respostas-com-ia) |
 | 65% | Workana | Desenvolvedor Full-Stack (Next.js + Supabase) para Pwa de Gestão de Estoque | USD 250 - 500 · 30 propostas | 27/12 05:56 | [Ver projeto](https://www.workana.com/job/desenvolvedor-full-stack-next-js-supabase-para-pwa-de-gestao-de-estoque) |
-| 100% | Workana | Automação de respostas no Whatsapp com Ia e integração de agenda | USD 100 - 250 · 13 propostas | 27/12 05:15 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-ia-e-integracao-de-agenda) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
