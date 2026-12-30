@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/12/2026 às 18:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10154 vagas | **Elegíveis (Score >= 60):** 254 vagas
+> **Última Atualização:** 30/12/2026 às 18:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10157 vagas | **Elegíveis (Score >= 60):** 254 vagas
 
 ---
 
@@ -79,8 +79,8 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 70% | Freelancer.com | Registered Nurse to Create One AI Agent Clinical Task Package (Paid Sample) | USD 25–55 (por hora) · 24 propostas | 30/12 18:08 | [Ver projeto](https://www.freelancer.com/projects/ai-agent-swarms/Registered-Nurse-Create-One-Agent) |
-| 80% | Freelancer.com | US Attorney to Create One AI Agent Legal Task Package (Paid Sample) | USD 25–50 (por hora) · 22 propostas | 30/12 18:08 | [Ver projeto](https://www.freelancer.com/projects/corporate-law/Attorney-Create-One-Agent-Legal) |
-| 80% | Workana | Desenvolvimento de Painel Web para Automação de Afiliados Shopee, Telegram e Whatsapp | USD 100 - 250 · 24 propostas | 30/12 16:53 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-painel-web-para-automacao-de-afiliados-shopee-telegram-e-whatsapp) |
+| 80% | Freelancer.com | US Attorney to Create One AI Agent Legal Task Package (Paid Sample) | USD 25–50 (por hora) · 23 propostas | 30/12 18:08 | [Ver projeto](https://www.freelancer.com/projects/corporate-law/Attorney-Create-One-Agent-Legal) |
+| 80% | Workana | Desenvolvimento de Painel Web para Automação de Afiliados Shopee, Telegram e Whatsapp | USD 100 - 250 · 26 propostas | 30/12 16:53 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-painel-web-para-automacao-de-afiliados-shopee-telegram-e-whatsapp) |
 | 80% | Workana | Desenvolvimento de aplicativo para atendimento a clientes via Whatsapp | USD 250 - 500 · 28 propostas | 30/12 16:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-para-atendimento-a-clientes-via-whatsapp) |
 | 85% | 99Freelas | Automação de processos e agentes de IA - n8n, APIs e WhatsApp | Orçamento não informado · 12 propostas | 30/12 15:38 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-processos-e-agentes-de-ia-n8n-apis-e-whatsapp-807976) |
 | 65% | Freelancer.com | Regional Business Development Partners – Commission-Based Opportunity | USD 250–750 (fixo) · 15 propostas | 30/12 13:37 | [Ver projeto](https://www.freelancer.com/projects/business-development/Regional-Business-Development-Partners) |
