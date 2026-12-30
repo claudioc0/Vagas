@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 30/12/2026 às 17:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10136 vagas | **Elegíveis (Score >= 60):** 254 vagas
+> **Última Atualização:** 30/12/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10141 vagas | **Elegíveis (Score >= 60):** 254 vagas
 
 ---
 
@@ -79,7 +79,7 @@
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
 | 85% | Workana | Desenvolvimento de Painel Web para Automação de Afiliados Shopee, Telegram e Whatsapp | USD 100 - 250 · 19 propostas | 30/12 16:53 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-painel-web-para-automacao-de-afiliados-shopee-telegram-e-whatsapp) |
-| 80% | Workana | Desenvolvimento de aplicativo para atendimento a clientes via Whatsapp | USD 250 - 500 · 21 propostas | 30/12 16:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-para-atendimento-a-clientes-via-whatsapp) |
+| 80% | Workana | Desenvolvimento de aplicativo para atendimento a clientes via Whatsapp | USD 250 - 500 · 28 propostas | 30/12 16:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-para-atendimento-a-clientes-via-whatsapp) |
 | 85% | 99Freelas | Automação de processos e agentes de IA - n8n, APIs e WhatsApp | Orçamento não informado · 12 propostas | 30/12 15:38 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-processos-e-agentes-de-ia-n8n-apis-e-whatsapp-807976) |
 | 65% | Freelancer.com | Regional Business Development Partners – Commission-Based Opportunity | USD 250–750 (fixo) · 15 propostas | 30/12 13:37 | [Ver projeto](https://www.freelancer.com/projects/business-development/Regional-Business-Development-Partners) |
 | 70% | Freelancer.com | Furniture Showcase Website with AI | AUD 1500–3000 (fixo) · 4 propostas | 30/12 05:45 | [Ver projeto](https://www.freelancer.com/projects/web-development/Furniture-Showcase-Website-with) |
