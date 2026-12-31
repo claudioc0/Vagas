@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 31/12/2026 às 15:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10252 vagas | **Elegíveis (Score >= 60):** 254 vagas
+> **Última Atualização:** 31/12/2026 às 15:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10255 vagas | **Elegíveis (Score >= 60):** 254 vagas
 
 ---
 
@@ -106,7 +106,6 @@
 | 60% | Freelancer.com | sell websites and ai reception | USD 250–750 (fixo) · 30 propostas | 29/12 00:07 | [Ver projeto](https://www.freelancer.com/projects/sales/sell-websites-reception) |
 | 85% | Workana | Desenvolvimento e implantação de agente de Ia no Whatsapp integrado a sistema interno | USD 500 - 1.000 · 24 propostas | 28/12 19:40 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-implantacao-de-agente-de-ia-no-whatsapp-integrado-a-sistema-interno) |
 | 95% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 28/12 17:47 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-30) |
-| 60% | Workana | Desenvolvimento e evolução de plataforma educacional Saas com Ia | USD 100 - 250 · 30 propostas | 28/12 15:20 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-evolucao-de-plataforma-educacional-saas-com-ia) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
