@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 31/12/2026 às 17:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10272 vagas | **Elegíveis (Score >= 60):** 254 vagas
+> **Última Atualização:** 31/12/2026 às 18:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10273 vagas | **Elegíveis (Score >= 60):** 254 vagas
 
 ---
 
@@ -105,7 +105,6 @@
 | 70% | 99Freelas | Agente de IA para atendimento no WhatsApp | Orçamento não informado · 26 propostas | 29/12 00:10 | [Ver projeto](https://www.99freelas.com.br/project/agente-de-ia-para-atendimento-no-whatsapp-807671) |
 | 60% | Freelancer.com | sell websites and ai reception | USD 250–750 (fixo) · 30 propostas | 29/12 00:07 | [Ver projeto](https://www.freelancer.com/projects/sales/sell-websites-reception) |
 | 85% | Workana | Desenvolvimento e implantação de agente de Ia no Whatsapp integrado a sistema interno | USD 500 - 1.000 · 24 propostas | 28/12 19:40 | [Ver projeto](https://www.workana.com/job/desenvolvimento-e-implantacao-de-agente-de-ia-no-whatsapp-integrado-a-sistema-interno) |
-| 95% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 100 - 250 · 29 propostas | 28/12 17:47 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-30) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
