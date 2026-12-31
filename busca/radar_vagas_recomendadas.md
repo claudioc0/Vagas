@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 31/12/2026 às 22:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10293 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 31/12/2026 às 23:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10294 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 80% | Workana | Consultoria e Implementação de Agentes de Ia (Chatgpt, Claude, Gemini) | USD 100 - 250 · 9 propostas | 31/12 22:53 | [Ver projeto](https://www.workana.com/job/consultoria-e-implementacao-de-agentes-de-ia-chatgpt-claude-gemini) |
 | 70% | 99Freelas | Criação de Sites Modernos e Rápidos com IA | Orçamento não informado · 2 propostas | 31/12 21:43 | [Ver projeto](https://www.99freelas.com.br/project/criacao-de-sites-modernos-e-rapidos-com-ia-808129) |
 | 75% | 99Freelas | N8n IA WhatsApp 24h Google Agenda | Orçamento não informado · 13 propostas | 31/12 20:42 | [Ver projeto](https://www.99freelas.com.br/project/n8n-ia-whatsapp-24h-google-agenda-808125) |
 | 65% | Freelancer.com | need communication engineer to connect terrestrial network data with non terrestrial network e.g. Orbit network. CanadaTronix Automation based on Canada, Toronto ON | CAD 250–750 (fixo) · 3 propostas | 31/12 19:24 | [Ver projeto](https://www.freelancer.com/projects/wireless/need-communication-engineer-connect) |
