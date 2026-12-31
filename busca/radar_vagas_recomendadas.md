@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 31/12/2026 às 10:45 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 31/12/2026 às 11:01 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 10240 vagas | **Elegíveis (Score >= 60):** 254 vagas
 
 ---
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | 99Freelas | Dramas em AI para vender no telegram ou em outras plataformas dme interess. | Orçamento não informado · 15 propostas | 31/12 04:59 | [Ver projeto](https://www.99freelas.com.br/project/dramas-em-ai-para-vender-no-telegram-ou-em-outras-plataformas-dme-interess-808058) |
+| 65% | 99Freelas | Dramas em AI para vender no telegram ou em outras plataformas dme interess. | Orçamento não informado · 16 propostas | 31/12 04:59 | [Ver projeto](https://www.99freelas.com.br/project/dramas-em-ai-para-vender-no-telegram-ou-em-outras-plataformas-dme-interess-808058) |
 | 70% | 99Freelas | Consultoria para automação de processos com IA na plataforma Adapta | Orçamento não informado · 28 propostas | 31/12 01:33 | [Ver projeto](https://www.99freelas.com.br/project/consultoria-para-automacao-de-processos-com-ia-na-plataforma-adapta-808040) |
 | 70% | Workana | Desenvolvimento de Agentes de Ia para Gestao de Midia Paga em Saas | USD 100 - 250 · 30 propostas | 30/12 22:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agentes-de-ia-para-gestao-de-midia-paga-em-saas) |
 | 60% | Workana | Desenvolvimento de aplicativo de criptomoedas com integração de cartões virtuais | USD 100 - 250 · 14 propostas | 30/12 19:03 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-criptomoedas-com-integracao-de-cartoes-virtuais) |
