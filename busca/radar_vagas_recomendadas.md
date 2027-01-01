@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/01/2027 às 23:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10396 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 01/01/2027 às 23:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10398 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 100% | Workana | Desenvolvimento de Sistema de Atendimento com Ia para Whatsapp | USD 100 - 250 · 13 propostas | 01/01 22:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-com-ia-para-whatsapp) |
+| 100% | Workana | Desenvolvimento de Sistema de Atendimento com Ia para Whatsapp | USD 100 - 250 · 14 propostas | 01/01 22:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-com-ia-para-whatsapp) |
 | 85% | 99Freelas | Desenvolvimento de automação web 24/7 — Smiles/GOL + Integração com sistema | Orçamento não informado · 26 propostas | 01/01 19:55 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-automacao-web-24-7-mdash-smiles-gol-integracao-com-sistema-808188) |
 | 85% | 99Freelas | Automação web 24/7 para Smiles/GOL e integração com sistema | Orçamento não informado · 27 propostas | 01/01 19:55 | [Ver projeto](https://www.99freelas.com.br/project/automacao-web-24-7-para-smiles-gol-e-integracao-com-sistema-808188) |
 | 95% | Workana | Automatizacao de Atendimento no Whatsapp com Inteligencia Artificial | USD 100 - 250 · 29 propostas | 01/01 19:29 | [Ver projeto](https://www.workana.com/job/automatizacao-de-atendimento-no-whatsapp-com-inteligencia-artificial) |
@@ -105,7 +105,6 @@
 | 95% | Workana | Desenvolvimento de automação com Inteligência Artificial para Whatsapp (Receitas de Salgados) | USD 100 - 250 · 30 propostas | 30/12 05:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-inteligencia-artificial-para-whatsapp-receitas-de-salgados) |
 | 90% | Freelancer.com | Lucky Jet Telegram Predictor Bot | USD 15–25 (por hora) · 0 propostas | 30/12 02:15 | [Ver projeto](https://www.freelancer.com/projects/api-integration/Lucky-Jet-Telegram-Predictor-Bot) |
 | 65% | Workana | Auditoria técnica e homologação de plataforma Saas imobiliária | USD 500 - 1.000 · 29 propostas | 30/12 00:37 | [Ver projeto](https://www.workana.com/job/auditoria-tecnica-e-homologacao-de-plataforma-saas-imobiliaria) |
-| 55% | 99Freelas | App de mobilidade com cashback | Orçamento não informado · 30 propostas | 29/12 23:00 | [Ver projeto](https://www.99freelas.com.br/project/app-de-mobilidade-com-cashback-807850) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
