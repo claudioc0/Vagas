@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/01/2027 às 14:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10346 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 01/01/2027 às 14:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10348 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -78,7 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 90% | Workana | Automação de Whatsapp e Sistema de Atendimento para Lanchonete | USD 250 - 500 · 23 propostas | 01/01 12:59 | [Ver projeto](https://www.workana.com/job/automacao-de-whatsapp-e-sistema-de-atendimento-para-lanchonete) |
+| 70% | Workana | Implantação e Configuração em Nuvem de Sistema Web Interno (Docker, Supabase, Fly.io) | USD 250 - 500 · 13 propostas | 01/01 14:00 | [Ver projeto](https://www.workana.com/job/implantacao-e-configuracao-em-nuvem-de-sistema-web-interno-docker-supabase-fly-io) |
+| 90% | Workana | Automação de Whatsapp e Sistema de Atendimento para Lanchonete | USD 250 - 500 · 26 propostas | 01/01 12:59 | [Ver projeto](https://www.workana.com/job/automacao-de-whatsapp-e-sistema-de-atendimento-para-lanchonete) |
 | 75% | Freelancer.com | Build AI Companion App for Devices | USD 3000–5000 (fixo) · 17 propostas | 01/01 04:25 | [Ver projeto](https://www.freelancer.com/projects/ai-app-development/Build-Companion-App-for-Devices) |
 | 70% | Workana | Consultoria e Implementação de Agentes de Ia (Chatgpt, Claude, Gemini) | USD 100 - 250 · 30 propostas | 31/12 22:53 | [Ver projeto](https://www.workana.com/job/consultoria-e-implementacao-de-agentes-de-ia-chatgpt-claude-gemini) |
 | 70% | 99Freelas | Criação de Sites Modernos e Rápidos com IA | Orçamento não informado · 2 propostas | 31/12 21:43 | [Ver projeto](https://www.99freelas.com.br/project/criacao-de-sites-modernos-e-rapidos-com-ia-808129) |
