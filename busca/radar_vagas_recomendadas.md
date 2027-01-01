@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/01/2027 às 15:45 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 01/01/2027 às 16:00 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 10354 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
@@ -78,13 +78,13 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Workana | Implantação e Configuração em Nuvem de Sistema Web Interno (Docker, Supabase, Fly.io) | USD 250 - 500 · 24 propostas | 01/01 14:00 | [Ver projeto](https://www.workana.com/job/implantacao-e-configuracao-em-nuvem-de-sistema-web-interno-docker-supabase-fly-io) |
+| 65% | Workana | Implantação e Configuração em Nuvem de Sistema Web Interno (Docker, Supabase, Fly.io) | USD 250 - 500 · 25 propostas | 01/01 14:00 | [Ver projeto](https://www.workana.com/job/implantacao-e-configuracao-em-nuvem-de-sistema-web-interno-docker-supabase-fly-io) |
 | 90% | Workana | Automação de Whatsapp e Sistema de Atendimento para Lanchonete | USD 250 - 500 · 29 propostas | 01/01 12:59 | [Ver projeto](https://www.workana.com/job/automacao-de-whatsapp-e-sistema-de-atendimento-para-lanchonete) |
 | 75% | Freelancer.com | Build AI Companion App for Devices | USD 3000–5000 (fixo) · 17 propostas | 01/01 04:25 | [Ver projeto](https://www.freelancer.com/projects/ai-app-development/Build-Companion-App-for-Devices) |
 | 70% | Workana | Consultoria e Implementação de Agentes de Ia (Chatgpt, Claude, Gemini) | USD 100 - 250 · 30 propostas | 31/12 22:53 | [Ver projeto](https://www.workana.com/job/consultoria-e-implementacao-de-agentes-de-ia-chatgpt-claude-gemini) |
 | 70% | 99Freelas | Criação de Sites Modernos e Rápidos com IA | Orçamento não informado · 2 propostas | 31/12 21:43 | [Ver projeto](https://www.99freelas.com.br/project/criacao-de-sites-modernos-e-rapidos-com-ia-808129) |
 | 75% | 99Freelas | N8n IA WhatsApp 24h Google Agenda | Orçamento não informado · 13 propostas | 31/12 20:42 | [Ver projeto](https://www.99freelas.com.br/project/n8n-ia-whatsapp-24h-google-agenda-808125) |
-| 65% | Freelancer.com | need communication engineer to connect terrestrial network data with non terrestrial network e.g. Orbit network. CanadaTronix Automation based on Canada, Toronto ON | CAD 250–750 (fixo) · 8 propostas | 31/12 19:24 | [Ver projeto](https://www.freelancer.com/projects/wireless/need-communication-engineer-connect) |
+| 65% | Freelancer.com | need communication engineer to connect terrestrial network data with non terrestrial network e.g. Orbit network. CanadaTronix Automation based on Canada, Toronto ON | CAD 250–750 (fixo) · 9 propostas | 31/12 19:24 | [Ver projeto](https://www.freelancer.com/projects/wireless/need-communication-engineer-connect) |
 | 65% | 99Freelas | Dramas em AI para vender no telegram ou em outras plataformas dme interess. | Orçamento não informado · 16 propostas | 31/12 04:59 | [Ver projeto](https://www.99freelas.com.br/project/dramas-em-ai-para-vender-no-telegram-ou-em-outras-plataformas-dme-interess-808058) |
 | 70% | 99Freelas | Consultoria para automação de processos com IA na plataforma Adapta | Orçamento não informado · 28 propostas | 31/12 01:33 | [Ver projeto](https://www.99freelas.com.br/project/consultoria-para-automacao-de-processos-com-ia-na-plataforma-adapta-808040) |
 | 70% | Workana | Desenvolvimento de Agentes de Ia para Gestao de Midia Paga em Saas | USD 100 - 250 · 30 propostas | 30/12 22:02 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-agentes-de-ia-para-gestao-de-midia-paga-em-saas) |
