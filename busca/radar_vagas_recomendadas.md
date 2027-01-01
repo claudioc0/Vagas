@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/01/2027 às 02:00 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10306 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 01/01/2027 às 02:15 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10307 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -103,7 +103,6 @@
 | 90% | Freelancer.com | Claude Team Automation Setup | GBP 18–36 (por hora) · 2 propostas | 29/12 09:59 | [Ver projeto](https://www.freelancer.com/projects/ai-agents/Claude-Team-Automation-Setup) |
 | 75% | Freelancer.com | Microsoft 365 Automation Expert | GBP 18–36 (por hora) · 16 propostas | 29/12 09:29 | [Ver projeto](https://www.freelancer.com/projects/microsoft-365/Microsoft-Automation-Expert) |
 | 70% | 99Freelas | Trabalho em dersemvolvimento web crio sites para empresas | Orçamento não informado · 5 propostas | 29/12 04:53 | [Ver projeto](https://www.99freelas.com.br/project/trabalho-em-dersemvolvimento-web-crio-sites-para-empresas-807711) |
-| 80% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 250 - 500 · 27 propostas | 29/12 02:05 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-31) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
