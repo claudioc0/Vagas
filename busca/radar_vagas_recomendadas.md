@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/01/2027 às 01:45 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 01/01/2027 às 02:00 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 10306 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | Workana | Consultoria e Implementação de Agentes de Ia (Chatgpt, Claude, Gemini) | USD 100 - 250 · 28 propostas | 31/12 22:53 | [Ver projeto](https://www.workana.com/job/consultoria-e-implementacao-de-agentes-de-ia-chatgpt-claude-gemini) |
+| 70% | Workana | Consultoria e Implementação de Agentes de Ia (Chatgpt, Claude, Gemini) | USD 100 - 250 · 29 propostas | 31/12 22:53 | [Ver projeto](https://www.workana.com/job/consultoria-e-implementacao-de-agentes-de-ia-chatgpt-claude-gemini) |
 | 70% | 99Freelas | Criação de Sites Modernos e Rápidos com IA | Orçamento não informado · 2 propostas | 31/12 21:43 | [Ver projeto](https://www.99freelas.com.br/project/criacao-de-sites-modernos-e-rapidos-com-ia-808129) |
 | 75% | 99Freelas | N8n IA WhatsApp 24h Google Agenda | Orçamento não informado · 13 propostas | 31/12 20:42 | [Ver projeto](https://www.99freelas.com.br/project/n8n-ia-whatsapp-24h-google-agenda-808125) |
 | 65% | Freelancer.com | need communication engineer to connect terrestrial network data with non terrestrial network e.g. Orbit network. CanadaTronix Automation based on Canada, Toronto ON | CAD 250–750 (fixo) · 5 propostas | 31/12 19:24 | [Ver projeto](https://www.freelancer.com/projects/wireless/need-communication-engineer-connect) |
@@ -104,7 +104,6 @@
 | 75% | Freelancer.com | Microsoft 365 Automation Expert | GBP 18–36 (por hora) · 16 propostas | 29/12 09:29 | [Ver projeto](https://www.freelancer.com/projects/microsoft-365/Microsoft-Automation-Expert) |
 | 70% | 99Freelas | Trabalho em dersemvolvimento web crio sites para empresas | Orçamento não informado · 5 propostas | 29/12 04:53 | [Ver projeto](https://www.99freelas.com.br/project/trabalho-em-dersemvolvimento-web-crio-sites-para-empresas-807711) |
 | 80% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 250 - 500 · 27 propostas | 29/12 02:05 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-31) |
-| 85% | Workana | Automação de Criação e Publicação de Conteúdos Digitais com Ia | USD 100 - 250 · 30 propostas | 29/12 01:47 | [Ver projeto](https://www.workana.com/job/automacao-de-criacao-e-publicacao-de-conteudos-digitais-com-ia) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
