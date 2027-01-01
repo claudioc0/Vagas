@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/01/2027 às 18:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10375 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 01/01/2027 às 19:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10377 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 60% | Freelancer.com | Build or Upgrade Your .NET Software | USD 250–750 (fixo) · 14 propostas | 01/01 18:28 | [Ver projeto](https://www.freelancer.com/projects/dot-net/Build-Upgrade-Your-NET-Software) |
+| 60% | Freelancer.com | Build or Upgrade Your .NET Software | USD 250–750 (fixo) · 16 propostas | 01/01 18:28 | [Ver projeto](https://www.freelancer.com/projects/dot-net/Build-Upgrade-Your-NET-Software) |
 | 75% | Workana | Desenvolvimento de sistema web de gestão empresarial e operacional com Ia | USD 250 - 500 · 22 propostas | 01/01 18:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-de-gestao-empresarial-e-operacional-com-ia) |
 | 65% | Workana | Implantação e Configuração em Nuvem de Sistema Web Interno (Docker, Supabase, Fly.io) | USD 250 - 500 · 30 propostas | 01/01 14:00 | [Ver projeto](https://www.workana.com/job/implantacao-e-configuracao-em-nuvem-de-sistema-web-interno-docker-supabase-fly-io) |
 | 90% | Workana | Automação de Whatsapp e Sistema de Atendimento para Lanchonete | USD 250 - 500 · 29 propostas | 01/01 12:59 | [Ver projeto](https://www.workana.com/job/automacao-de-whatsapp-e-sistema-de-atendimento-para-lanchonete) |
