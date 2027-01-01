@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/01/2027 às 09:15 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 01/01/2027 às 09:30 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 10333 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
@@ -102,7 +102,6 @@
 | 60% | Freelancer.com | Bulk Apollo.io and Hunter.io scraping | USD 250–750 (fixo) · 19 propostas | 29/12 17:13 | [Ver projeto](https://www.freelancer.com/projects/data-extraction/Bulk-Apollo-Hunter-scraping) |
 | 80% | Workana | Desenvolvimento de Ia para Automação de Atendimento no Whatsapp | USD 250 - 500 · 28 propostas | 29/12 17:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-automacao-de-atendimento-no-whatsapp) |
 | 90% | Freelancer.com | Claude Team Automation Setup | GBP 18–36 (por hora) · 2 propostas | 29/12 09:59 | [Ver projeto](https://www.freelancer.com/projects/ai-agents/Claude-Team-Automation-Setup) |
-| 75% | Freelancer.com | Microsoft 365 Automation Expert | GBP 18–36 (por hora) · 16 propostas | 29/12 09:29 | [Ver projeto](https://www.freelancer.com/projects/microsoft-365/Microsoft-Automation-Expert) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
