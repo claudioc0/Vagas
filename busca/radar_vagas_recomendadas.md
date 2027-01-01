@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/01/2027 às 00:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 01/01/2027 às 00:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 10300 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
@@ -105,7 +105,6 @@
 | 70% | 99Freelas | Trabalho em dersemvolvimento web crio sites para empresas | Orçamento não informado · 5 propostas | 29/12 04:53 | [Ver projeto](https://www.99freelas.com.br/project/trabalho-em-dersemvolvimento-web-crio-sites-para-empresas-807711) |
 | 80% | Workana | Automação de Respostas no Whatsapp com Inteligência Artificial | USD 250 - 500 · 27 propostas | 29/12 02:05 | [Ver projeto](https://www.workana.com/job/automacao-de-respostas-no-whatsapp-com-inteligencia-artificial-31) |
 | 85% | Workana | Automação de Criação e Publicação de Conteúdos Digitais com Ia | USD 100 - 250 · 30 propostas | 29/12 01:47 | [Ver projeto](https://www.workana.com/job/automacao-de-criacao-e-publicacao-de-conteudos-digitais-com-ia) |
-| 80% | Workana | Desenvolvimento de Bot de Ofertas Shopee para Telegram com Links de Afiliado | USD 100 - 250 · 30 propostas | 29/12 00:39 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-bot-de-ofertas-shopee-para-telegram-com-links-de-afiliado) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
