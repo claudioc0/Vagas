@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/01/2027 às 04:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10315 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 01/01/2027 às 04:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10316 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 75% | Freelancer.com | Build AI Companion App for Devices | USD 3000–5000 (fixo) · 17 propostas | 01/01 04:25 | [Ver projeto](https://www.freelancer.com/projects/ai-app-development/Build-Companion-App-for-Devices) |
 | 70% | Workana | Consultoria e Implementação de Agentes de Ia (Chatgpt, Claude, Gemini) | USD 100 - 250 · 30 propostas | 31/12 22:53 | [Ver projeto](https://www.workana.com/job/consultoria-e-implementacao-de-agentes-de-ia-chatgpt-claude-gemini) |
 | 70% | 99Freelas | Criação de Sites Modernos e Rápidos com IA | Orçamento não informado · 2 propostas | 31/12 21:43 | [Ver projeto](https://www.99freelas.com.br/project/criacao-de-sites-modernos-e-rapidos-com-ia-808129) |
 | 75% | 99Freelas | N8n IA WhatsApp 24h Google Agenda | Orçamento não informado · 13 propostas | 31/12 20:42 | [Ver projeto](https://www.99freelas.com.br/project/n8n-ia-whatsapp-24h-google-agenda-808125) |
