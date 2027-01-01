@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/01/2027 às 17:00 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 01/01/2027 às 17:15 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 10357 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 65% | Workana | Implantação e Configuração em Nuvem de Sistema Web Interno (Docker, Supabase, Fly.io) | USD 250 - 500 · 28 propostas | 01/01 14:00 | [Ver projeto](https://www.workana.com/job/implantacao-e-configuracao-em-nuvem-de-sistema-web-interno-docker-supabase-fly-io) |
+| 65% | Workana | Implantação e Configuração em Nuvem de Sistema Web Interno (Docker, Supabase, Fly.io) | USD 250 - 500 · 30 propostas | 01/01 14:00 | [Ver projeto](https://www.workana.com/job/implantacao-e-configuracao-em-nuvem-de-sistema-web-interno-docker-supabase-fly-io) |
 | 90% | Workana | Automação de Whatsapp e Sistema de Atendimento para Lanchonete | USD 250 - 500 · 29 propostas | 01/01 12:59 | [Ver projeto](https://www.workana.com/job/automacao-de-whatsapp-e-sistema-de-atendimento-para-lanchonete) |
 | 75% | Freelancer.com | Build AI Companion App for Devices | USD 3000–5000 (fixo) · 17 propostas | 01/01 04:25 | [Ver projeto](https://www.freelancer.com/projects/ai-app-development/Build-Companion-App-for-Devices) |
 | 70% | Workana | Consultoria e Implementação de Agentes de Ia (Chatgpt, Claude, Gemini) | USD 100 - 250 · 30 propostas | 31/12 22:53 | [Ver projeto](https://www.workana.com/job/consultoria-e-implementacao-de-agentes-de-ia-chatgpt-claude-gemini) |
@@ -101,8 +101,6 @@
 | 65% | Workana | Auditoria técnica e homologação de plataforma Saas imobiliária | USD 500 - 1.000 · 29 propostas | 30/12 00:37 | [Ver projeto](https://www.workana.com/job/auditoria-tecnica-e-homologacao-de-plataforma-saas-imobiliaria) |
 | 55% | 99Freelas | App de mobilidade com cashback | Orçamento não informado · 30 propostas | 29/12 23:00 | [Ver projeto](https://www.99freelas.com.br/project/app-de-mobilidade-com-cashback-807850) |
 | 55% | Workana | Criação de Landing Page de Alta Conversão com Integração a N8n e Crm | USD 100 - 250 · 30 propostas | 29/12 22:15 | [Ver projeto](https://www.workana.com/job/criacao-de-landing-page-de-alta-conversao-com-integracao-a-n8n-e-crm) |
-| 60% | Freelancer.com | Bulk Apollo.io and Hunter.io scraping | USD 250–750 (fixo) · 19 propostas | 29/12 17:13 | [Ver projeto](https://www.freelancer.com/projects/data-extraction/Bulk-Apollo-Hunter-scraping) |
-| 80% | Workana | Desenvolvimento de Ia para Automação de Atendimento no Whatsapp | USD 250 - 500 · 28 propostas | 29/12 17:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-automacao-de-atendimento-no-whatsapp) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
