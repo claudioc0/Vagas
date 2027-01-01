@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/01/2027 às 09:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10333 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 01/01/2027 às 10:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10335 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -101,7 +101,6 @@
 | 55% | Workana | Criação de Landing Page de Alta Conversão com Integração a N8n e Crm | USD 100 - 250 · 30 propostas | 29/12 22:15 | [Ver projeto](https://www.workana.com/job/criacao-de-landing-page-de-alta-conversao-com-integracao-a-n8n-e-crm) |
 | 60% | Freelancer.com | Bulk Apollo.io and Hunter.io scraping | USD 250–750 (fixo) · 19 propostas | 29/12 17:13 | [Ver projeto](https://www.freelancer.com/projects/data-extraction/Bulk-Apollo-Hunter-scraping) |
 | 80% | Workana | Desenvolvimento de Ia para Automação de Atendimento no Whatsapp | USD 250 - 500 · 28 propostas | 29/12 17:09 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-ia-para-automacao-de-atendimento-no-whatsapp) |
-| 90% | Freelancer.com | Claude Team Automation Setup | GBP 18–36 (por hora) · 2 propostas | 29/12 09:59 | [Ver projeto](https://www.freelancer.com/projects/ai-agents/Claude-Team-Automation-Setup) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
