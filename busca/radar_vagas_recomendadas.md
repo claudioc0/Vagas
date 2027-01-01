@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/01/2027 às 22:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10390 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 01/01/2027 às 22:28 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10391 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 100% | Workana | Desenvolvimento de Sistema de Atendimento com Ia para Whatsapp | USD 100 - 250 · 9 propostas | 01/01 22:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-com-ia-para-whatsapp) |
 | 85% | 99Freelas | Desenvolvimento de automação web 24/7 — Smiles/GOL + Integração com sistema | Orçamento não informado · 26 propostas | 01/01 19:55 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-automacao-web-24-7-mdash-smiles-gol-integracao-com-sistema-808188) |
 | 95% | Workana | Automatizacao de Atendimento no Whatsapp com Inteligencia Artificial | USD 100 - 250 · 29 propostas | 01/01 19:29 | [Ver projeto](https://www.workana.com/job/automatizacao-de-atendimento-no-whatsapp-com-inteligencia-artificial) |
 | 55% | Freelancer.com | Build or Upgrade Your .NET Software | USD 250–750 (fixo) · 22 propostas | 01/01 18:28 | [Ver projeto](https://www.freelancer.com/projects/dot-net/Build-Upgrade-Your-NET-Software) |
