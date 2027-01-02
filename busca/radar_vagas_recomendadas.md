@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/01/2027 às 02:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10406 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 02/01/2027 às 02:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10408 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -78,7 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 80% | Workana | Automação e Criação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 21 propostas | 02/01 00:28 | [Ver projeto](https://www.workana.com/job/automacao-e-criacao-de-respostas-inteligentes-no-whatsapp-com-ia) |
+| 90% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial e Transbordo Humano | USD 100 - 250 · 5 propostas | 02/01 02:38 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-e-transbordo-humano) |
+| 80% | Workana | Automação e Criação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 23 propostas | 02/01 00:28 | [Ver projeto](https://www.workana.com/job/automacao-e-criacao-de-respostas-inteligentes-no-whatsapp-com-ia) |
 | 95% | Workana | Desenvolvimento de Sistema de Atendimento com Ia para Whatsapp | USD 100 - 250 · 27 propostas | 01/01 22:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-com-ia-para-whatsapp) |
 | 85% | 99Freelas | Desenvolvimento de automação web 24/7 — Smiles/GOL + Integração com sistema | Orçamento não informado · 26 propostas | 01/01 19:55 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-automacao-web-24-7-mdash-smiles-gol-integracao-com-sistema-808188) |
 | 85% | 99Freelas | Automação web 24/7 para Smiles/GOL e integração com sistema | Orçamento não informado · 27 propostas | 01/01 19:55 | [Ver projeto](https://www.99freelas.com.br/project/automacao-web-24-7-para-smiles-gol-e-integracao-com-sistema-808188) |
