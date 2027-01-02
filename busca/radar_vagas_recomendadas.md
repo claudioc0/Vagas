@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/01/2027 às 14:15 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10451 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 02/01/2027 às 14:30 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10452 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -78,8 +78,8 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 70% | Workana | Erp e Crm integrados para corretora de planos de saúde com automação de Whatsapp | USD 250 - 500 · 18 propostas | 02/01 13:14 | [Ver projeto](https://www.workana.com/job/erp-e-crm-integrados-para-corretora-de-planos-de-saude-com-automacao-de-whatsapp) |
-| 55% | Workana | Desenvolvimento de aplicativo de bate-papo para Android e Ios com anúncios | USD 500 - 1.000 · 23 propostas | 02/01 12:17 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-bate-papo-para-android-e-ios-com-anuncios) |
+| 65% | Workana | Erp e Crm integrados para corretora de planos de saúde com automação de Whatsapp | USD 250 - 500 · 21 propostas | 02/01 13:14 | [Ver projeto](https://www.workana.com/job/erp-e-crm-integrados-para-corretora-de-planos-de-saude-com-automacao-de-whatsapp) |
+| 55% | Workana | Desenvolvimento de aplicativo de bate-papo para Android e Ios com anúncios | USD 500 - 1.000 · 27 propostas | 02/01 12:17 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-bate-papo-para-android-e-ios-com-anuncios) |
 | 60% | Freelancer.com | Multi-Brand Outreach & Automation Manager | USD 30–250 (fixo) · 15 propostas | 02/01 07:59 | [Ver projeto](https://www.freelancer.com/projects/automation/Multi-Brand-Outreach-Automation-Manager) |
 | 65% | Freelancer.com | Full-Stack MERN Web App Feature Development & REST API Integration | USD 250–750 (fixo) · 28 propostas | 02/01 03:14 | [Ver projeto](https://www.freelancer.com/projects/react-js/Full-Stack-MERN-Web-App) |
 | 80% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial e Transbordo Humano | USD 100 - 250 · 30 propostas | 02/01 02:38 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-e-transbordo-humano) |
