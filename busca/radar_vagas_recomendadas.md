@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/01/2027 às 00:30 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10399 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 02/01/2027 às 00:45 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10400 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -78,11 +78,12 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 95% | Workana | Desenvolvimento de Sistema de Atendimento com Ia para Whatsapp | USD 100 - 250 · 22 propostas | 01/01 22:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-com-ia-para-whatsapp) |
+| 85% | Workana | Automação e Criação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 14 propostas | 02/01 00:28 | [Ver projeto](https://www.workana.com/job/automacao-e-criacao-de-respostas-inteligentes-no-whatsapp-com-ia) |
+| 95% | Workana | Desenvolvimento de Sistema de Atendimento com Ia para Whatsapp | USD 100 - 250 · 24 propostas | 01/01 22:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-com-ia-para-whatsapp) |
 | 85% | 99Freelas | Desenvolvimento de automação web 24/7 — Smiles/GOL + Integração com sistema | Orçamento não informado · 26 propostas | 01/01 19:55 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-automacao-web-24-7-mdash-smiles-gol-integracao-com-sistema-808188) |
 | 85% | 99Freelas | Automação web 24/7 para Smiles/GOL e integração com sistema | Orçamento não informado · 27 propostas | 01/01 19:55 | [Ver projeto](https://www.99freelas.com.br/project/automacao-web-24-7-para-smiles-gol-e-integracao-com-sistema-808188) |
 | 95% | Workana | Automatizacao de Atendimento no Whatsapp com Inteligencia Artificial | USD 100 - 250 · 29 propostas | 01/01 19:29 | [Ver projeto](https://www.workana.com/job/automatizacao-de-atendimento-no-whatsapp-com-inteligencia-artificial) |
-| 55% | Freelancer.com | Build or Upgrade Your .NET Software | USD 250–750 (fixo) · 23 propostas | 01/01 18:28 | [Ver projeto](https://www.freelancer.com/projects/dot-net/Build-Upgrade-Your-NET-Software) |
+| 55% | Freelancer.com | Build or Upgrade Your .NET Software | USD 250–750 (fixo) · 24 propostas | 01/01 18:28 | [Ver projeto](https://www.freelancer.com/projects/dot-net/Build-Upgrade-Your-NET-Software) |
 | 75% | Workana | Desenvolvimento de sistema web de gestão empresarial e operacional com Ia | USD 250 - 500 · 30 propostas | 01/01 18:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-de-gestao-empresarial-e-operacional-com-ia) |
 | 65% | Workana | Implantação e Configuração em Nuvem de Sistema Web Interno (Docker, Supabase, Fly.io) | USD 250 - 500 · 30 propostas | 01/01 14:00 | [Ver projeto](https://www.workana.com/job/implantacao-e-configuracao-em-nuvem-de-sistema-web-interno-docker-supabase-fly-io) |
 | 90% | Workana | Automação de Whatsapp e Sistema de Atendimento para Lanchonete | USD 250 - 500 · 29 propostas | 01/01 12:59 | [Ver projeto](https://www.workana.com/job/automacao-de-whatsapp-e-sistema-de-atendimento-para-lanchonete) |
@@ -104,7 +105,6 @@
 | 70% | Freelancer.com | Furniture Showcase Website with AI | AUD 1500–3000 (fixo) · 4 propostas | 30/12 05:45 | [Ver projeto](https://www.freelancer.com/projects/web-development/Furniture-Showcase-Website-with) |
 | 95% | Workana | Desenvolvimento de automação com Inteligência Artificial para Whatsapp (Receitas de Salgados) | USD 100 - 250 · 30 propostas | 30/12 05:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-inteligencia-artificial-para-whatsapp-receitas-de-salgados) |
 | 90% | Freelancer.com | Lucky Jet Telegram Predictor Bot | USD 15–25 (por hora) · 0 propostas | 30/12 02:15 | [Ver projeto](https://www.freelancer.com/projects/api-integration/Lucky-Jet-Telegram-Predictor-Bot) |
-| 65% | Workana | Auditoria técnica e homologação de plataforma Saas imobiliária | USD 500 - 1.000 · 29 propostas | 30/12 00:37 | [Ver projeto](https://www.workana.com/job/auditoria-tecnica-e-homologacao-de-plataforma-saas-imobiliaria) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
