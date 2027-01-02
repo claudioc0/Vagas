@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/01/2027 às 01:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 02/01/2027 às 01:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 10405 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
