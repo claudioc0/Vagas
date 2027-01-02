@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/01/2027 às 07:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10423 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 02/01/2027 às 08:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10425 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -78,6 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| 60% | Freelancer.com | Multi-Brand Outreach & Automation Manager | USD 30–250 (fixo) · 15 propostas | 02/01 07:59 | [Ver projeto](https://www.freelancer.com/projects/automation/Multi-Brand-Outreach-Automation-Manager) |
 | 65% | Freelancer.com | Full-Stack MERN Web App Feature Development & REST API Integration | USD 250–750 (fixo) · 28 propostas | 02/01 03:14 | [Ver projeto](https://www.freelancer.com/projects/react-js/Full-Stack-MERN-Web-App) |
 | 85% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial e Transbordo Humano | USD 100 - 250 · 17 propostas | 02/01 02:38 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-e-transbordo-humano) |
 | 55% | 99Freelas | Desenvolvimento de jogo para telefone | Orçamento não informado · 23 propostas | 02/01 01:06 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-jogo-para-telefone-808231) |
@@ -86,7 +87,7 @@
 | 85% | 99Freelas | Desenvolvimento de automação web 24/7 — Smiles/GOL + Integração com sistema | Orçamento não informado · 26 propostas | 01/01 19:55 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-automacao-web-24-7-mdash-smiles-gol-integracao-com-sistema-808188) |
 | 85% | 99Freelas | Automação web 24/7 para Smiles/GOL e integração com sistema | Orçamento não informado · 27 propostas | 01/01 19:55 | [Ver projeto](https://www.99freelas.com.br/project/automacao-web-24-7-para-smiles-gol-e-integracao-com-sistema-808188) |
 | 95% | Workana | Automatizacao de Atendimento no Whatsapp com Inteligencia Artificial | USD 100 - 250 · 29 propostas | 01/01 19:29 | [Ver projeto](https://www.workana.com/job/automatizacao-de-atendimento-no-whatsapp-com-inteligencia-artificial) |
-| 55% | Freelancer.com | Build or Upgrade Your .NET Software | USD 250–750 (fixo) · 28 propostas | 01/01 18:28 | [Ver projeto](https://www.freelancer.com/projects/dot-net/Build-Upgrade-Your-NET-Software) |
+| 55% | Freelancer.com | Build or Upgrade Your .NET Software | USD 250–750 (fixo) · 29 propostas | 01/01 18:28 | [Ver projeto](https://www.freelancer.com/projects/dot-net/Build-Upgrade-Your-NET-Software) |
 | 75% | Workana | Desenvolvimento de sistema web de gestão empresarial e operacional com Ia | USD 250 - 500 · 30 propostas | 01/01 18:04 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-web-de-gestao-empresarial-e-operacional-com-ia) |
 | 65% | Workana | Implantação e Configuração em Nuvem de Sistema Web Interno (Docker, Supabase, Fly.io) | USD 250 - 500 · 30 propostas | 01/01 14:00 | [Ver projeto](https://www.workana.com/job/implantacao-e-configuracao-em-nuvem-de-sistema-web-interno-docker-supabase-fly-io) |
 | 90% | Workana | Automação de Whatsapp e Sistema de Atendimento para Lanchonete | USD 250 - 500 · 29 propostas | 01/01 12:59 | [Ver projeto](https://www.workana.com/job/automacao-de-whatsapp-e-sistema-de-atendimento-para-lanchonete) |
