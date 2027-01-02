@@ -1,7 +1,7 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/01/2027 às 12:45 (Executado via GitHub Actions / Go Engine)
-> **Total no Banco:** 10446 vagas | **Elegíveis (Score >= 60):** 253 vagas
+> **Última Atualização:** 02/01/2027 às 13:00 (Executado via GitHub Actions / Go Engine)
+> **Total no Banco:** 10447 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
 
@@ -81,7 +81,7 @@
 | 60% | Workana | Desenvolvimento de aplicativo de bate-papo para Android e Ios com anúncios | USD 500 - 1.000 · 18 propostas | 02/01 12:17 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-bate-papo-para-android-e-ios-com-anuncios) |
 | 60% | Freelancer.com | Multi-Brand Outreach & Automation Manager | USD 30–250 (fixo) · 15 propostas | 02/01 07:59 | [Ver projeto](https://www.freelancer.com/projects/automation/Multi-Brand-Outreach-Automation-Manager) |
 | 65% | Freelancer.com | Full-Stack MERN Web App Feature Development & REST API Integration | USD 250–750 (fixo) · 28 propostas | 02/01 03:14 | [Ver projeto](https://www.freelancer.com/projects/react-js/Full-Stack-MERN-Web-App) |
-| 80% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial e Transbordo Humano | USD 100 - 250 · 29 propostas | 02/01 02:38 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-e-transbordo-humano) |
+| 80% | Workana | Automação de Atendimento no Whatsapp com Inteligência Artificial e Transbordo Humano | USD 100 - 250 · 30 propostas | 02/01 02:38 | [Ver projeto](https://www.workana.com/job/automacao-de-atendimento-no-whatsapp-com-inteligencia-artificial-e-transbordo-humano) |
 | 55% | 99Freelas | Desenvolvimento de jogo para telefone | Orçamento não informado · 29 propostas | 02/01 01:06 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-jogo-para-telefone-808231) |
 | 80% | Workana | Automação e Criação de Respostas Inteligentes no Whatsapp com Ia | USD 100 - 250 · 30 propostas | 02/01 00:28 | [Ver projeto](https://www.workana.com/job/automacao-e-criacao-de-respostas-inteligentes-no-whatsapp-com-ia) |
 | 95% | Workana | Desenvolvimento de Sistema de Atendimento com Ia para Whatsapp | USD 100 - 250 · 27 propostas | 01/01 22:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-com-ia-para-whatsapp) |
