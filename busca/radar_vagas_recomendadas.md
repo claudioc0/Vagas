@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/01/2027 às 13:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 02/01/2027 às 13:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 10449 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 75% | Workana | Erp e Crm integrados para corretora de planos de saúde com automação de Whatsapp | USD 250 - 500 · 9 propostas | 02/01 13:14 | [Ver projeto](https://www.workana.com/job/erp-e-crm-integrados-para-corretora-de-planos-de-saude-com-automacao-de-whatsapp) |
+| 70% | Workana | Erp e Crm integrados para corretora de planos de saúde com automação de Whatsapp | USD 250 - 500 · 11 propostas | 02/01 13:14 | [Ver projeto](https://www.workana.com/job/erp-e-crm-integrados-para-corretora-de-planos-de-saude-com-automacao-de-whatsapp) |
 | 60% | Workana | Desenvolvimento de aplicativo de bate-papo para Android e Ios com anúncios | USD 500 - 1.000 · 20 propostas | 02/01 12:17 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-de-bate-papo-para-android-e-ios-com-anuncios) |
 | 60% | Freelancer.com | Multi-Brand Outreach & Automation Manager | USD 30–250 (fixo) · 15 propostas | 02/01 07:59 | [Ver projeto](https://www.freelancer.com/projects/automation/Multi-Brand-Outreach-Automation-Manager) |
 | 65% | Freelancer.com | Full-Stack MERN Web App Feature Development & REST API Integration | USD 250–750 (fixo) · 28 propostas | 02/01 03:14 | [Ver projeto](https://www.freelancer.com/projects/react-js/Full-Stack-MERN-Web-App) |
@@ -107,7 +107,6 @@
 | 80% | Workana | Desenvolvimento de Painel Web para Automação de Afiliados Shopee, Telegram e Whatsapp | USD 100 - 250 · 29 propostas | 30/12 16:53 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-painel-web-para-automacao-de-afiliados-shopee-telegram-e-whatsapp) |
 | 80% | Workana | Desenvolvimento de aplicativo para atendimento a clientes via Whatsapp | USD 250 - 500 · 28 propostas | 30/12 16:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-para-atendimento-a-clientes-via-whatsapp) |
 | 85% | 99Freelas | Automação de processos e agentes de IA - n8n, APIs e WhatsApp | Orçamento não informado · 12 propostas | 30/12 15:38 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-processos-e-agentes-de-ia-n8n-apis-e-whatsapp-807976) |
-| 65% | Freelancer.com | Regional Business Development Partners – Commission-Based Opportunity | USD 250–750 (fixo) · 16 propostas | 30/12 13:37 | [Ver projeto](https://www.freelancer.com/projects/business-development/Regional-Business-Development-Partners) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
