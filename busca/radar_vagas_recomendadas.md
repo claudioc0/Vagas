@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 02/01/2027 às 05:30 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 02/01/2027 às 05:45 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 10417 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
@@ -105,8 +105,6 @@
 | 80% | Workana | Desenvolvimento de aplicativo para atendimento a clientes via Whatsapp | USD 250 - 500 · 28 propostas | 30/12 16:45 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-aplicativo-para-atendimento-a-clientes-via-whatsapp) |
 | 85% | 99Freelas | Automação de processos e agentes de IA - n8n, APIs e WhatsApp | Orçamento não informado · 12 propostas | 30/12 15:38 | [Ver projeto](https://www.99freelas.com.br/project/automacao-de-processos-e-agentes-de-ia-n8n-apis-e-whatsapp-807976) |
 | 65% | Freelancer.com | Regional Business Development Partners – Commission-Based Opportunity | USD 250–750 (fixo) · 16 propostas | 30/12 13:37 | [Ver projeto](https://www.freelancer.com/projects/business-development/Regional-Business-Development-Partners) |
-| 70% | Freelancer.com | Furniture Showcase Website with AI | AUD 1500–3000 (fixo) · 4 propostas | 30/12 05:45 | [Ver projeto](https://www.freelancer.com/projects/web-development/Furniture-Showcase-Website-with) |
-| 95% | Workana | Desenvolvimento de automação com Inteligência Artificial para Whatsapp (Receitas de Salgados) | USD 100 - 250 · 30 propostas | 30/12 05:42 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-automacao-com-inteligencia-artificial-para-whatsapp-receitas-de-salgados) |
 
 ---
 *(Relatório gerado automaticamente pelo motor de alta performance em Go)*
