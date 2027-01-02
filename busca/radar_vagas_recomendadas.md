@@ -1,6 +1,6 @@
 # 🎯 Radar Automatizado de Vagas Tech (Go Engine)
 
-> **Última Atualização:** 01/01/2027 às 23:45 (Executado via GitHub Actions / Go Engine)
+> **Última Atualização:** 02/01/2027 às 00:00 (Executado via GitHub Actions / Go Engine)
 > **Total no Banco:** 10399 vagas | **Elegíveis (Score >= 60):** 253 vagas
 
 ---
@@ -78,7 +78,7 @@
 
 | Fit | Plataforma | Projeto | Orçamento e propostas | Publicado | Link |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 100% | Workana | Desenvolvimento de Sistema de Atendimento com Ia para Whatsapp | USD 100 - 250 · 17 propostas | 01/01 22:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-com-ia-para-whatsapp) |
+| 100% | Workana | Desenvolvimento de Sistema de Atendimento com Ia para Whatsapp | USD 100 - 250 · 20 propostas | 01/01 22:13 | [Ver projeto](https://www.workana.com/job/desenvolvimento-de-sistema-de-atendimento-com-ia-para-whatsapp) |
 | 85% | 99Freelas | Desenvolvimento de automação web 24/7 — Smiles/GOL + Integração com sistema | Orçamento não informado · 26 propostas | 01/01 19:55 | [Ver projeto](https://www.99freelas.com.br/project/desenvolvimento-de-automacao-web-24-7-mdash-smiles-gol-integracao-com-sistema-808188) |
 | 85% | 99Freelas | Automação web 24/7 para Smiles/GOL e integração com sistema | Orçamento não informado · 27 propostas | 01/01 19:55 | [Ver projeto](https://www.99freelas.com.br/project/automacao-web-24-7-para-smiles-gol-e-integracao-com-sistema-808188) |
 | 95% | Workana | Automatizacao de Atendimento no Whatsapp com Inteligencia Artificial | USD 100 - 250 · 29 propostas | 01/01 19:29 | [Ver projeto](https://www.workana.com/job/automatizacao-de-atendimento-no-whatsapp-com-inteligencia-artificial) |
